@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keeper Security: Vault First or PAM First? | Nordfield</title>
+    <meta name="description" content="Keeper sells password management, KeeperPAM, Secrets Manager and self-managed Keeper. Decide by identity type, then let the certification list filter the rest.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F4F4F2;
+            --paper:#FFFFFF;
+            --ink:#141414;
+            --grey:#82827C;
+            --line:#DADAD4;
+            --accent:#E4342A;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Inter',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            line-height:1.1;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1100px; margin:0 auto; padding:0 40px; }
+        .eyebrow {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+        }
+        header {
+            border-bottom:1px solid var(--line);
+            background:rgba(244,244,242,.92);
+            backdrop-filter:blur(8px);
+            position:sticky;
+            top:0;
+            z-index:99;
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:84px; }
+        .logo {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:700;
+            font-size:22px;
+            letter-spacing:-0.03em;
+            text-decoration:none;
+            color:var(--ink);
+        }
+        .logo span { color:var(--accent); }
+        .nav-links a {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            font-weight:500;
+            letter-spacing:.04em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:var(--ink);
+            margin-left:34px;
+            padding-bottom:4px;
+            border-bottom:1px solid transparent;
+            transition:.2s;
+        }
+        .nav-links a:hover { border-color:var(--ink); }
+
+        article { max-width:760px; margin:0 auto; padding:80px 0 0; }
+        .top-meta {
+            display:flex;
+            justify-content:space-between;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:30px;
+        }
+        article h1 { font-size:52px; margin-bottom:28px; }
+        article p { font-size:17.5px; color:var(--grey); margin-bottom:22px; }
+        article h2 { font-size:28px; margin:44px 0 16px; color:var(--ink); }
+        article h3 { font-size:20px; margin:0 0 12px; }
+        article strong { color:var(--ink); }
+        article ul { margin:0 0 22px 20px; }
+        article li { margin-bottom:10px; font-size:16.5px; color:var(--grey); }
+
+        .note {
+            border-left:2px solid var(--accent);
+            padding:8px 0 8px 26px;
+            margin:32px 0;
+        }
+        .note h4 { font-family:'Space Grotesk',sans-serif; font-size:16px; margin-bottom:8px; }
+        .note p { margin:0; font-size:16px; }
+
+        table { width:100%; border-collapse:collapse; margin:30px 0; }
+        th,td { padding:15px 14px; text-align:left; font-size:15px; border-bottom:1px solid var(--line); }
+        th {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            color:var(--grey);
+            border-bottom:1px solid var(--ink);
+        }
+        th a, td a { color:inherit; text-decoration:none; border-bottom:1px solid var(--line); }
+        th a:hover, td a:hover { border-color:var(--accent); color:var(--accent); }
+
+        .verdict {
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            padding:40px 0;
+            margin:44px 0;
+        }
+        .verdict h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+            margin-bottom:14px;
+        }
+        .verdict .n {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:52px;
+            font-weight:500;
+            letter-spacing:-0.03em;
+        }
+        .verdict .n b { color:var(--accent); font-weight:500; }
+        .verdict p { font-size:17px; color:var(--ink); margin:16px 0 0; }
+
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:0;
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            margin:44px 0;
+        }
+        .pros,.cons { padding:34px 30px; }
+        .pros { border-right:1px solid var(--line); }
+        .pros h3,.cons h3 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.12em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+            color:var(--grey);
+        }
+        .pros li,.cons li { margin-left:18px; font-size:15.5px; margin-bottom:9px; }
+
+        .cta { border:1px solid var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--grey); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Space Grotesk',sans-serif;
+            font-size:14px;
+            font-weight:600;
+            letter-spacing:.06em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:#fff;
+            background:var(--ink);
+            padding:17px 40px;
+            transition:.25s;
+        }
+        .btn:hover { background:var(--accent); }
+
+        .related { margin:0 auto 80px; max-width:760px; }
+        .related h2 {
+            font-size:22px;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:8px;
+        }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            text-decoration:none;
+            color:var(--ink);
+            padding:20px 0;
+            border-bottom:1px solid var(--line);
+            transition:.2s;
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            font-size:17px;
+        }
+        .related a:hover { padding-left:12px; color:var(--accent); }
+        .related a span { color:var(--grey); font-weight:400; font-size:13px; }
+
+        footer { border-top:1px solid var(--ink); padding:56px 0 32px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:44px; }
+        .foot-col h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+        }
+        .foot-col p { color:var(--grey); font-size:14.5px; max-width:320px; }
+        .foot-col a {
+            display:block;
+            text-decoration:none;
+            color:var(--grey);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:.2s;
+        }
+        .foot-col a:hover { color:var(--ink); }
+        .copyright { color:var(--grey); font-size:13px; border-top:1px solid var(--line); padding-top:24px; }
+
+        @media(max-width:768px){
+            .container{padding:0 24px;}
+            article h1{font-size:36px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .pros{border-right:none;border-bottom:1px solid var(--line);}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+        }
+        @media(max-width:560px){
+            .foot-grid{grid-template-columns:1fr;}
+            .related a span{display:none;}
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Nord<span>field</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="top-meta">
+        <span class="eyebrow">Software</span>
+        <span class="eyebrow">20 September 2026</span>
+    </div>
+    <h1>Keeper Security: Vault First or PAM First?</h1>
+        <p>Keeper's homepage leads with privileged access management and FedRAMP High, which is the right pitch for a federal agency and the wrong one for a five-person studio that simply needs to stop sharing logins in a spreadsheet. The same catalogue serves both, split across password management, KeeperPAM, Secrets Manager, Endpoint Privilege Manager, KeeperDB and a self-managed edition. The first decision is not which product — it is which identity you are trying to control.</p>
+        <h2>Four Products, Four Different Buyers</h2>
+        <table>
+            <thead><tr><th>Product</th><th>Who actually buys it</th><th>The trigger</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Personal and Family</td><td>Households, freelancers</td><td>Shared logins and a breach you read about</td></tr>
+            <tr>
+            <td>Business and Enterprise password management</td><td>Teams of any size</td><td>Staff turnover and shared credentials</td></tr>
+            <tr>
+            <td>KeeperPAM</td><td>Infrastructure and operations teams</td><td>Standing admin access and no audit trail</td></tr>
+            <tr>
+            <td>Secrets Manager, KeeperDB, Endpoint Privilege Manager</td><td>Platform and database teams</td><td>Machine identities and database sessions</td></tr>
+            <tr>
+            <td>Self-Managed Keeper</td><td>Regulated or air-gapped environments</td><td>Data must not leave your infrastructure</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=065b2bhjMivLq8vWMagK8Zl5Mh5b6EdhD7W5OOVWPAP2UWfaF2e9S1YM46VywHEZF0gS4azbg6usdtt4ZxXFgaRk_b1j_bSTWMGUctig_c_c&new=https%3A%2F%2Fwww.keepersecurity.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Keepersecurity</a>.</p>
+        <h2>The Question That Sorts the Catalogue</h2>
+        <p>Ask what is being protected, not who is logging in. A human typing a password needs a vault with sharing, rotation and a breach check. A service account presenting a key needs a secrets manager. An administrator opening a production database needs a session that is recorded, limited in time and revocable. Those are three different products and three different budgets, and most failed evaluations start with one of them and end up comparing features that belong to the others.</p>
+        <h2>Just-in-Time Access Is the Feature to Evaluate</h2>
+        <p>The detail that separates KeeperPAM from a password vault is the removal of standing privilege: access granted just in time, elevation controls, session control and full audit trails across admins, workloads and service accounts. The practical test in a trial is simple — can you prove, after the fact, who opened which session and what they did in it, without asking the administrator to volunteer the information? If the answer is a spreadsheet and a memory, the product is not doing the job you are buying it for.</p>
+        <h2>KeeperAI and What Automatic Termination Means</h2>
+        <p>KeeperAI is described as analysing privileged activity and classifying risk in real time, automatically ending high-risk sessions and generating encrypted, forensic-ready summaries. For a buyer, that translates into one question worth asking in a demo: what counts as high-risk, and who configures it? A system that terminates sessions on a rule you did not write will eventually terminate one you needed, and the difference between a useful feature and a support ticket is how much of that logic you can inspect and tune.</p>
+        <h2>Certifications as a Procurement Filter</h2>
+        <p>The compliance list is long — FedRAMP High, GovRAMP High, FIPS 140-3, ISO 27001, 27017 and 27018, SOC 2, HIPAA, GDPR, FDA 21 CFR Part 11, CMMC Level 1, PCI DSS Level 1 — and it is best used as a filter rather than as a score. If you sell to a federal agency, FedRAMP High ends the conversation early. If you handle patient data, HIPAA is the gate. If you take card payments, PCI DSS Level 1 matters more than the rest combined. Everything else on the list is reassurance you can quote to your own security team.</p>
+        <h2>What a Trial Should Prove</h2>
+        <p>Keeper runs a free trial and the site is explicit that personal, business and MSP trials are separate journeys. Use the trial to test three things rather than to browse: import your existing vault, provision one privileged account through PAM, and run a report. The architecture claim — zero trust, zero knowledge, end-to-end encryption decrypted at device and record level — is not something a buyer can verify, but the operational claims are, and a trial that never runs a report tells you nothing about the audit trail you are paying for.</p>
+        <h2>What to Skip</h2>
+        <p>Skip the PAM evaluation if you have no standing privilege to remove; a vault with rotation and sharing is cheaper and enough. Skip Secrets Manager until you have machine identities to manage. Skip the competitive comparison pages until you have a shortlist, because they are written to flatter the reader's current vendor choice. And skip the enterprise tier for a team that has not yet imported a single vault — migration, not features, is what slows adoption.</p>
+        <h2>Self-Managed Keeper, and Who It Is For</h2>
+        <p>Self-Managed Keeper runs on your own infrastructure, and it exists for organisations that cannot accept a cloud vault regardless of how many attestations it holds: defence contractors, some health systems, anyone with a residency clause written into a contract. The trade is operational — you own patching, backup and availability. Choose it because a clause requires it, not because it sounds more secure, since the cloud edition carries the FedRAMP and ISO attestations your auditors will ask about.</p>
+        <h2>The Numbers They Quote</h2>
+        <p>150 plus countries served, 100,000 plus business customers, five million people secured, plus analyst placements: the 2026 Gartner Magic Quadrant for PAM, an EMA overall leader position, seven consecutive years as a G2 enterprise leader and five on GigaOm. Those figures answer a legitimate procurement question — will this vendor still exist in three years. They do not answer whether the product fits your team, and no quadrant placement ever has.</p>
+        <h2>The Order to Evaluate In</h2>
+        <ul>
+            <li>Run the free dark web scan for the personal case, or the business equivalent for a team.</li>
+            <li>Write down every identity you have: humans, service accounts, admins, databases.</li>
+            <li>Pick the one product that covers the largest group of those identities first.</li>
+            <li>Only then test PAM, and judge it on the audit report rather than the dashboard.</li>
+        </ul>
+        <blockquote><p>A password manager protects a login. A PAM platform protects the ability to prove what happened after it.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Start with the identities you actually have, not the product with the strongest headline. Vaults for humans, secrets managers for machines, PAM for administrators and sessions, self-managed for data that cannot leave the building — and the certification list only matters to the extent it matches the compliance you are already being audited against.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=065b2bhjMivLq8vWMagK8Zl5Mh5b6EdhD7W5OOVWPAP2UWfaF2e9S1YM46VywHEZF0gS4azbg6usdtt4ZxXFgaRk_b1j_bSTWMGUctig_c_c&new=https%3A%2F%2Fwww.keepersecurity.com%2F" target="_blank" rel="sponsored nofollow noopener">Start a Keeper Trial</a></p>
+        </div>
+        <p>Product names, certifications and trial paths above were taken from the site at the time of writing; editions and compliance scopes change, so confirm the current specification with the vendor before you commit.</p>
+        <p style="font-size:13px;color:#888;">Keepersecurity 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=065b2bhjMivLq8vWMagK8Zl5Mh5b6EdhD7W5OOVWPAP2UWfaF2e9S1YM46VywHEZF0gS4azbg6usdtt4ZxXFgaRk_b1j_bSTWMGUctig_c_c&new=https%3A%2F%2Fwww.keepersecurity.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Nordfield</h4>
+                <p>Considered, independent reviews for modern living. Written in Konstanz, read around the world.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Workspace</a>
+                <a href="../index.html#reads">Wardrobe</a>
+                <a href="../index.html#reads">Technology</a>
+                <a href="../index.html#reads">Living</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Nordfield. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexander Wang Canada: Sets, Singles and the Cost of Each Bet | Nordfield</title>
+    <meta name="description" content="The crystal beltloop pieces form a set; the blazer dress and pre-styled mini are single bets. What each approach costs and how to choose between them.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F4F4F2;
+            --paper:#FFFFFF;
+            --ink:#141414;
+            --grey:#82827C;
+            --line:#DADAD4;
+            --accent:#E4342A;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Inter',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            line-height:1.1;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1100px; margin:0 auto; padding:0 40px; }
+        .eyebrow {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+        }
+        header {
+            border-bottom:1px solid var(--line);
+            background:rgba(244,244,242,.92);
+            backdrop-filter:blur(8px);
+            position:sticky;
+            top:0;
+            z-index:99;
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:84px; }
+        .logo {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:700;
+            font-size:22px;
+            letter-spacing:-0.03em;
+            text-decoration:none;
+            color:var(--ink);
+        }
+        .logo span { color:var(--accent); }
+        .nav-links a {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            font-weight:500;
+            letter-spacing:.04em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:var(--ink);
+            margin-left:34px;
+            padding-bottom:4px;
+            border-bottom:1px solid transparent;
+            transition:.2s;
+        }
+        .nav-links a:hover { border-color:var(--ink); }
+
+        article { max-width:760px; margin:0 auto; padding:80px 0 0; }
+        .top-meta {
+            display:flex;
+            justify-content:space-between;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:30px;
+        }
+        article h1 { font-size:52px; margin-bottom:28px; }
+        article p { font-size:17.5px; color:var(--grey); margin-bottom:22px; }
+        article h2 { font-size:28px; margin:44px 0 16px; color:var(--ink); }
+        article h3 { font-size:20px; margin:0 0 12px; }
+        article strong { color:var(--ink); }
+        article ul { margin:0 0 22px 20px; }
+        article li { margin-bottom:10px; font-size:16.5px; color:var(--grey); }
+
+        .note {
+            border-left:2px solid var(--accent);
+            padding:8px 0 8px 26px;
+            margin:32px 0;
+        }
+        .note h4 { font-family:'Space Grotesk',sans-serif; font-size:16px; margin-bottom:8px; }
+        .note p { margin:0; font-size:16px; }
+
+        table { width:100%; border-collapse:collapse; margin:30px 0; }
+        th,td { padding:15px 14px; text-align:left; font-size:15px; border-bottom:1px solid var(--line); }
+        th {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            color:var(--grey);
+            border-bottom:1px solid var(--ink);
+        }
+        th a, td a { color:inherit; text-decoration:none; border-bottom:1px solid var(--line); }
+        th a:hover, td a:hover { border-color:var(--accent); color:var(--accent); }
+
+        .verdict {
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            padding:40px 0;
+            margin:44px 0;
+        }
+        .verdict h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+            margin-bottom:14px;
+        }
+        .verdict .n {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:52px;
+            font-weight:500;
+            letter-spacing:-0.03em;
+        }
+        .verdict .n b { color:var(--accent); font-weight:500; }
+        .verdict p { font-size:17px; color:var(--ink); margin:16px 0 0; }
+
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:0;
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            margin:44px 0;
+        }
+        .pros,.cons { padding:34px 30px; }
+        .pros { border-right:1px solid var(--line); }
+        .pros h3,.cons h3 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.12em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+            color:var(--grey);
+        }
+        .pros li,.cons li { margin-left:18px; font-size:15.5px; margin-bottom:9px; }
+
+        .cta { border:1px solid var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--grey); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Space Grotesk',sans-serif;
+            font-size:14px;
+            font-weight:600;
+            letter-spacing:.06em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:#fff;
+            background:var(--ink);
+            padding:17px 40px;
+            transition:.25s;
+        }
+        .btn:hover { background:var(--accent); }
+
+        .related { margin:0 auto 80px; max-width:760px; }
+        .related h2 {
+            font-size:22px;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:8px;
+        }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            text-decoration:none;
+            color:var(--ink);
+            padding:20px 0;
+            border-bottom:1px solid var(--line);
+            transition:.2s;
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            font-size:17px;
+        }
+        .related a:hover { padding-left:12px; color:var(--accent); }
+        .related a span { color:var(--grey); font-weight:400; font-size:13px; }
+
+        footer { border-top:1px solid var(--ink); padding:56px 0 32px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:44px; }
+        .foot-col h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+        }
+        .foot-col p { color:var(--grey); font-size:14.5px; max-width:320px; }
+        .foot-col a {
+            display:block;
+            text-decoration:none;
+            color:var(--grey);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:.2s;
+        }
+        .foot-col a:hover { color:var(--ink); }
+        .copyright { color:var(--grey); font-size:13px; border-top:1px solid var(--line); padding-top:24px; }
+
+        @media(max-width:768px){
+            .container{padding:0 24px;}
+            article h1{font-size:36px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .pros{border-right:none;border-bottom:1px solid var(--line);}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+        }
+        @media(max-width:560px){
+            .foot-grid{grid-template-columns:1fr;}
+            .related a span{display:none;}
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Nord<span>field</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="top-meta">
+        <span class="eyebrow">Lifestyle</span>
+        <span class="eyebrow">13 November 2026</span>
+    </div>
+    <h1>Alexander Wang Canada: Sets, Singles and the Cost of Each Bet</h1>
+        <p>Two shoppers can spend the same money on alexanderwang.com and leave with wardrobes that have almost nothing in common, because this store sells sets as readily as it sells single garments. One route is the crystal beltloop story — cropped blazer, tailored pant and mini skort, three pieces sharing one detail, each sold on its own. The other is the single-piece route: the tweed blazer dress or the pre-styled scarf bustier mini, where one garment is the whole outfit. Nearly every purchase decision here is a vote for one philosophy or the other, and the prices are honest about which one costs more to execute.</p>
+        <h2>The Set Argument</h2>
+        <p>The set is the more expensive route and also the more flexible one. The <strong>crystal beltloop cropped blazer</strong> at <strong>$1,295</strong> and the <strong>crystal beltloop mid-rise tailored pant</strong> at <strong>$1,195</strong> are cut to be worn together, and the <strong>crystal beltloop mid-rise mini skort</strong> at <strong>$795</strong> extends the same detail into warm weather. Bought as a pair, the jacket and trouser cost <strong>$2,490</strong> — roughly two single-piece dresses — but they break apart: the blazer over a slip dress is evening, the trouser with a knit is a workday, and the two together are a suit without the ceremony of one.</p>
+        <p>What makes the set worth its price is that the cropped length is doing structural work. A jacket that ends above the hip raises the visual waist, which is why the matching trouser reads as intentional rather than as a pair of trousers that happen to match. That effect does not survive substitution: put the same jacket over a wide skirt and the proportion changes completely. So the set is not a bundle discount, it is a proportion — and you either want that proportion or you do not.</p>
+        <h2>The Single-Piece Argument</h2>
+        <p>The <strong>tweed blazer dress</strong> at <strong>$1,195</strong> and the <strong>pre-styled scarf bustier mini dress</strong> at <strong>$850</strong> take the opposite position: no decisions, no layering, no matching. The tweed one is the tailored version and the more versatile of the two, because a blazer dress can be worn with tights and boots or with nothing else depending on the season. The pre-styled mini is the candid one — the styling is already done, which is either the most efficient thing in the range or the least personal, depending on how you dress.</p>
+        <h2>What Each Route Costs</h2>
+        <table>
+            <thead><tr><th>Route</th><th>Pieces</th><th>Cost</th><th>What you get</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Full set</td><td>Cropped blazer + tailored pant</td><td>$2,490</td><td>A suit that separates into evening and workday</td></tr>
+            <tr>
+            <td>Set, warm weather</td><td>Mini skort + silk cami shirt top</td><td>$1,290</td><td>The same detail in a lighter register</td></tr>
+            <tr>
+            <td>Single piece</td><td>Tweed blazer dress</td><td>$1,195</td><td>One garment, no layering decisions</td></tr>
+            <tr>
+            <td>Single piece</td><td>Pre-styled mini dress</td><td>$850</td><td>The styling is already done</td></tr>
+            <tr>
+            <td>Drape alternative</td><td>Asymmetric drape midi dress</td><td>$695</td><td>Movement instead of structure</td></tr>
+            <tr>
+            <td>Denim base</td><td>Float relaxed jean + oversized hoodie</td><td>$1,290</td><td>The layer the tailoring sits over</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=59a4dXQ_bPnzi3df4_aRxHDV2EDUQb_b6zwWW9dhq0Pep7K1927iPE5YOYqBOjRNzxthP0AJXEd5K8UdJ3quAadJW20UTftMlzX33xcHw_c_c&new=https%3A%2F%2Fwww.alexanderwang.com%2Fen-ca" target="_blank" rel="sponsored nofollow noopener">Shop Alexanderwang</a>.</p>
+        <h2>Drape Sits Between the Two</h2>
+        <p>The <strong>asymmetric drape midi dress</strong> at <strong>$695</strong>, the <strong>draped capelet shirt</strong> at <strong>$595</strong> and the <strong>polo dress with heat pressed skirt</strong> at <strong>$795</strong> are neither a set nor a single statement — they are the soft register, and they are the cheapest way into the brand's evening side. The drape midi costs less than the mini skort alone, and it does a job the tailoring cannot: it moves. If the plan is one dress for dinners rather than a wardrobe for offices, this is where the money goes, and the <strong>polo dress</strong> at <strong>$795</strong> is the daytime version of the same idea.</p>
+        <h2>Denim Belongs to Both Routes</h2>
+        <p>The <strong>float mid-rise relaxed crystal hotfix belt loop jean</strong> at <strong>$595</strong> and the <strong>brushed denim oversized hoodie</strong> at <strong>$695</strong> carry the crystal detail into the casual half, which is what allows an expensive tailored piece to be worn on an ordinary day. The jean is a relaxed leg on a mid rise and is cut to sit under the cropped blazer; the hoodie is the deliberately oversized layer that makes the whole silhouette look chosen. Between them they cost about the same as the tweed blazer dress, and they will be worn several times a week rather than a few times a season — which is the comparison worth making before you commit to a single piece.</p>
+        <h2>How to Decide in Five Questions</h2>
+        <ul>
+            <li>Do you dress for other people most days? If yes, the cropped tailoring set earns its $2,490.</li>
+            <li>Do you dress for evenings and events? The drape midi at $695 or the blazer dress at $1,195 does more per dollar.</li>
+            <li>Do you want no decisions in the morning? A single piece — and the tweed blazer dress is the more useful of the two.</li>
+            <li>Is the outfit for warm weather? The mini skort at $795 with the silk top at $495 keeps the crystal story without the jacket.</li>
+            <li>Is the budget in the hundreds rather than the thousands? Start at the denim and the $495 tops, not at the tailoring.</li>
+        </ul>
+        <blockquote><p>A set costs roughly two single pieces. What you are buying with the difference is the ability to break it in half on a Tuesday.</p></blockquote>
+        <h2>The Lowest Price and What It Means</h2>
+        <p>The page lists prices from <strong>$175</strong> up to <strong>$1,295</strong>, and the floor is worth knowing about even though the range above it is where the design lives. A <strong>$175</strong> entry point means the crystal story is testable for the price of a dinner: wear the cheapest piece once or twice before deciding whether the cropped tailoring is for you. Prices are shown in the currency of the region you select, so if you are shopping from Canada, set the Location and Language selectors first and confirm the figure and the delivery terms you are actually being offered.</p>
+        <h2>The Short Version</h2>
+        <p>Decide which bet you are making before you decide which garment. The set is for people who dress for work and want one proportion repeated; the single piece is for people who want the outfit settled before they leave the house; the drape is for evenings. All three routes share the same crystal vocabulary, which is why a piece from one can live with a piece from another — and why the first purchase matters more than the third.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=59a4dXQ_bPnzi3df4_aRxHDV2EDUQb_b6zwWW9dhq0Pep7K1927iPE5YOYqBOjRNzxthP0AJXEd5K8UdJ3quAadJW20UTftMlzX33xcHw_c_c&new=https%3A%2F%2Fwww.alexanderwang.com%2Fen-ca" target="_blank" rel="sponsored nofollow noopener">Shop Alexander Wang</a></p>
+        </div>
+        <p>Piece names and prices were read from alexanderwang.com, along with the Location and Language selectors and the stated complimentary standard shipping on U.S. orders. Regional pricing and stock change, so confirm the current listing for Canada before ordering.</p>
+        <p style="font-size:13px;color:#888;">Alexanderwang 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=59a4dXQ_bPnzi3df4_aRxHDV2EDUQb_b6zwWW9dhq0Pep7K1927iPE5YOYqBOjRNzxthP0AJXEd5K8UdJ3quAadJW20UTftMlzX33xcHw_c_c&new=https%3A%2F%2Fwww.alexanderwang.com%2Fen-ca" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Nordfield</h4>
+                <p>Considered, independent reviews for modern living. Written in Konstanz, read around the world.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Workspace</a>
+                <a href="../index.html#reads">Wardrobe</a>
+                <a href="../index.html#reads">Technology</a>
+                <a href="../index.html#reads">Living</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Nordfield. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

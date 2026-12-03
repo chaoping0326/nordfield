@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AM Nutrition : quelle whey choisir entre Essential, Isolate et Clear | Nordfield</title>
+    <meta name="description" content="Whey Essential à 22,90 €, Clear Whey à 34,90 €, Isolate à 42,90 € : comment choisir chez AM Nutrition, quels formats sont rentables et quoi éviter.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F4F4F2;
+            --paper:#FFFFFF;
+            --ink:#141414;
+            --grey:#82827C;
+            --line:#DADAD4;
+            --accent:#E4342A;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Inter',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            line-height:1.1;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1100px; margin:0 auto; padding:0 40px; }
+        .eyebrow {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+        }
+        header {
+            border-bottom:1px solid var(--line);
+            background:rgba(244,244,242,.92);
+            backdrop-filter:blur(8px);
+            position:sticky;
+            top:0;
+            z-index:99;
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:84px; }
+        .logo {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:700;
+            font-size:22px;
+            letter-spacing:-0.03em;
+            text-decoration:none;
+            color:var(--ink);
+        }
+        .logo span { color:var(--accent); }
+        .nav-links a {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            font-weight:500;
+            letter-spacing:.04em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:var(--ink);
+            margin-left:34px;
+            padding-bottom:4px;
+            border-bottom:1px solid transparent;
+            transition:.2s;
+        }
+        .nav-links a:hover { border-color:var(--ink); }
+
+        article { max-width:760px; margin:0 auto; padding:80px 0 0; }
+        .top-meta {
+            display:flex;
+            justify-content:space-between;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:30px;
+        }
+        article h1 { font-size:52px; margin-bottom:28px; }
+        article p { font-size:17.5px; color:var(--grey); margin-bottom:22px; }
+        article h2 { font-size:28px; margin:44px 0 16px; color:var(--ink); }
+        article h3 { font-size:20px; margin:0 0 12px; }
+        article strong { color:var(--ink); }
+        article ul { margin:0 0 22px 20px; }
+        article li { margin-bottom:10px; font-size:16.5px; color:var(--grey); }
+
+        .note {
+            border-left:2px solid var(--accent);
+            padding:8px 0 8px 26px;
+            margin:32px 0;
+        }
+        .note h4 { font-family:'Space Grotesk',sans-serif; font-size:16px; margin-bottom:8px; }
+        .note p { margin:0; font-size:16px; }
+
+        table { width:100%; border-collapse:collapse; margin:30px 0; }
+        th,td { padding:15px 14px; text-align:left; font-size:15px; border-bottom:1px solid var(--line); }
+        th {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            color:var(--grey);
+            border-bottom:1px solid var(--ink);
+        }
+        th a, td a { color:inherit; text-decoration:none; border-bottom:1px solid var(--line); }
+        th a:hover, td a:hover { border-color:var(--accent); color:var(--accent); }
+
+        .verdict {
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            padding:40px 0;
+            margin:44px 0;
+        }
+        .verdict h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+            margin-bottom:14px;
+        }
+        .verdict .n {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:52px;
+            font-weight:500;
+            letter-spacing:-0.03em;
+        }
+        .verdict .n b { color:var(--accent); font-weight:500; }
+        .verdict p { font-size:17px; color:var(--ink); margin:16px 0 0; }
+
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:0;
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            margin:44px 0;
+        }
+        .pros,.cons { padding:34px 30px; }
+        .pros { border-right:1px solid var(--line); }
+        .pros h3,.cons h3 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.12em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+            color:var(--grey);
+        }
+        .pros li,.cons li { margin-left:18px; font-size:15.5px; margin-bottom:9px; }
+
+        .cta { border:1px solid var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--grey); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Space Grotesk',sans-serif;
+            font-size:14px;
+            font-weight:600;
+            letter-spacing:.06em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:#fff;
+            background:var(--ink);
+            padding:17px 40px;
+            transition:.25s;
+        }
+        .btn:hover { background:var(--accent); }
+
+        .related { margin:0 auto 80px; max-width:760px; }
+        .related h2 {
+            font-size:22px;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:8px;
+        }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            text-decoration:none;
+            color:var(--ink);
+            padding:20px 0;
+            border-bottom:1px solid var(--line);
+            transition:.2s;
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            font-size:17px;
+        }
+        .related a:hover { padding-left:12px; color:var(--accent); }
+        .related a span { color:var(--grey); font-weight:400; font-size:13px; }
+
+        footer { border-top:1px solid var(--ink); padding:56px 0 32px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:44px; }
+        .foot-col h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+        }
+        .foot-col p { color:var(--grey); font-size:14.5px; max-width:320px; }
+        .foot-col a {
+            display:block;
+            text-decoration:none;
+            color:var(--grey);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:.2s;
+        }
+        .foot-col a:hover { color:var(--ink); }
+        .copyright { color:var(--grey); font-size:13px; border-top:1px solid var(--line); padding-top:24px; }
+
+        @media(max-width:768px){
+            .container{padding:0 24px;}
+            article h1{font-size:36px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .pros{border-right:none;border-bottom:1px solid var(--line);}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+        }
+        @media(max-width:560px){
+            .foot-grid{grid-template-columns:1fr;}
+            .related a span{display:none;}
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Nord<span>field</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="top-meta">
+        <span class="eyebrow">Supplements</span>
+        <span class="eyebrow">1 November 2026</span>
+    </div>
+    <h1>AM Nutrition : quelle whey choisir entre Essential, Isolate et Clear</h1>
+        <p>Chez AM Nutrition, quatre whey cohabitent dans la même collection et trois d'entre elles se ressemblent sur la fiche produit. Les prix affichés donnent déjà une bonne partie de la réponse : <strong>22,90 €</strong> pour la PURE Whey Essential, <strong>29,90 €</strong> pour la PURE Whey Protéine, <strong>34,90 €</strong> pour la PURE Clear Whey et <strong>42,90 €</strong> pour la PURE Whey Isolate. Quatre produits, quatre usages, et un écart de vingt euros qui n'a rien à voir avec la qualité.</p>
+        <h2>Essential, Protéine, Isolate : la vraie différence</h2>
+        <p>La Whey Essential est l'entrée de gamme de la marque : à partir de 22,90 €, avec 314 avis publiés sur la fiche. C'est le format à choisir si vous consommez une à deux shakers par jour et que vous voulez surtout du volume. La PURE Whey Protéine, à 29,90 €, joue une carte différente — un produit plus travaillé sur le goût et la texture, avec un avis client qui insiste précisément là-dessus : la saveur chocolat n'est pas écœurante et la poudre se dissout sans grumeaux.</p>
+        <p>L'Isolate, à 42,90 €, est la référence de la gamme avec 2 250 avis, soit le plus gros volume de tout le catalogue. C'est le choix des pratiquants qui digèrent mal les concentrés ou qui veulent une portion plus propre en glucides et en lipides. Si votre budget le permet et que vous prenez de la whey quotidiennement, l'écart de prix se justifie ; si c'est deux fois par semaine, l'Essential fait le travail.</p>
+        <h2>Clear Whey : pour qui, et surtout quand</h2>
+        <p>La PURE Clear Whey, à 34,90 €, est une boisson protéinée translucide plutôt qu'un shaker crémeux, et 523 avis la placent juste derrière l'Isolate en popularité. C'est le format à acheter en été ou pour les séances où un shaker épais passe mal. Ce n'est pas un substitut de whey classique : on ne la mélange pas au lait, on la boit comme une boisson.</p>
+        <h2>Le reste du catalogue, par usage</h2>
+        <p>Le site classe ses produits en quatre familles — Santé, Nutrition sportive, Sèche et Packs promotionnels — et les incontournables couvrent les besoins de base sans exagération.</p>
+        <ul>
+            <li><strong>PURE Créatine monohydrate en gélules</strong> à partir de 14,90 € — 358 avis, le meilleur rapport simplicité prix.</li>
+            <li><strong>PURE Magnésium Bisglycinate</strong> à partir de 16,90 € — 98 avis, la case récupération.</li>
+            <li><strong>PURE Collagène marin Naticol®</strong> à partir de 25,90 € — 217 avis, plutôt articulations et peau.</li>
+            <li><strong>PURE Clear Whey</strong> à partir de 34,90 € — le format boisson pour l'été.</li>
+            <li><strong>PURE Whey Isolate</strong> à partir de 42,90 € — 2 250 avis, le pilier de la gamme.</li>
+        </ul>
+        <table>
+            <thead><tr><th>Produit</th><th>Prix de départ</th><th>Pour qui</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>PURE Whey Essential</td><td>22,90 €</td><td>Premier achat, usage quotidien simple</td></tr>
+            <tr>
+            <td>PURE Créatine monohydrate en gélules</td><td>14,90 €</td><td>Force et répétitions, sans poudre à doser</td></tr>
+            <tr>
+            <td>PURE Magnésium Bisglycinate</td><td>16,90 €</td><td>Sommeil et récupération</td></tr>
+            <tr>
+            <td>PURE Collagène marin Naticol®</td><td>25,90 €</td><td>Objectif articulations ou peau</td></tr>
+            <tr>
+            <td>PURE Whey Protéine</td><td>29,90 €</td><td>Ceux qui sont sensibles au goût et à la texture</td></tr>
+            <tr>
+            <td>PURE Clear Whey</td><td>34,90 €</td><td>Boisson protéinée légère, saison chaude</td></tr>
+            <tr>
+            <td>PURE Whey Isolate</td><td>42,90 €</td><td>Usage intensif, digestion exigeante</td></tr>
+            <tr>
+            <td>PURE Multivitamines</td><td>60 €</td><td>Couverture générale, un seul produit</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=0a78l8L9NDSRrYk_b_bFAWG_bubVDS_aTa2COS0Npdu3r6ODBPTZKzPZGN22PPihxVeVZZFe_bala4YqZXfl2Kr85WvtvN4MY2XO0jEmaEQ_c_c&new=https%3A%2F%2Fwww.amnutrition.fr" target="_blank" rel="sponsored nofollow noopener">Shop Amnutrition</a>.</p>
+        <h2>Packs et promotions : quand le calcul bascule</h2>
+        <p>La marque agrandit régulièrement ses remises — jusqu'à -20 % affichés sur les incontournables, et une opération du type -15 % sur tout avec un code additionnel dès 80 € d'achat. Deux règles suffisent pour ne pas se tromper. D'abord, ne jamais acheter un pack uniquement pour le pourcentage : un pack de créatine et de whey n'a de sens que si vous consommez les deux au même rythme. Ensuite, partir des prix de départ indiqués ici, car un pack remisé sur un prix déjà remisé n'apporte parfois rien de plus.</p>
+        <p>La livraison est offerte dès 49 €, et l'expédition est annoncée sous 24 à 48 heures. C'est le seuil à regarder avant d'ajouter un produit au panier : un pot de créatine seul reste sous le seuil, un pot de whey plus un magnésium le dépassent presque toujours. La marque précise aussi une fabrication française, ce qui explique en partie une partie des prix.</p>
+        <blockquote><p>Excellent produit, validé à 100 %.</p></blockquote>
+        <h2>Les engagements, lus froidement</h2>
+        <p>Trois engagements sont affichés : la qualité, la transparence et le 100 % clean. Le seul qui se vérifie concrètement est le deuxième — la marque publie la composition détaillée et les certificats d'analyse sur chaque fiche produit. C'est ce document qu'il faut ouvrir avant un premier achat, surtout pour un produit comme le collagène ou l'ashwagandha, où les dosages varient beaucoup d'une marque à l'autre.</p>
+        <p>Le troisième engagement, l'absence d'ingrédients marketing comme les colorants, se traduit par des goûts moins spectaculaires. Si vous cherchez une saveur très sucrée, ce n'est pas ici que vous la trouverez ; les avis publiés sur la whey protéine vont d'ailleurs dans ce sens, en soulignant justement une saveur chocolat moins sucrée que la moyenne.</p>
+        <h2>Ce qu'il vaut mieux éviter</h2>
+        <p>Trois erreurs reviennent souvent. Acheter l'Isolate en premier alors qu'un concentré suffirait. Multiplier les références — whey, créatine, magnésium, collagène, multivitamines — au lieu de tenir trois produits pendant deux mois. Et acheter un pack de sèche sans avoir une diète construite, parce que la catégorie Sèche ne remplace pas l'alimentation.</p>
+        <p>Un dernier point sur les avis : le site affiche plus de 7 400 avis au total, et les commentaires publiés citent souvent la livraison rapide et le respect des délais. C'est cohérent avec l'expédition annoncée sous 24 à 48 heures, mais cela signifie aussi que les avis portent autant sur la logistique que sur les produits eux-mêmes.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=0a78l8L9NDSRrYk_b_bFAWG_bubVDS_aTa2COS0Npdu3r6ODBPTZKzPZGN22PPihxVeVZZFe_bala4YqZXfl2Kr85WvtvN4MY2XO0jEmaEQ_c_c&new=https%3A%2F%2Fwww.amnutrition.fr" target="_blank" rel="sponsored nofollow noopener">Découvrir AM Nutrition</a></p>
+        </div>
+        <p>Pour un premier panier, la combinaison la plus rationnelle reste une Whey Essential ou une Whey Protéine selon votre tolérance, une créatine en gélules et un magnésium. Ajoutez l'Isolate plus tard, si vous en prenez tous les jours, et la Clear Whey seulement si vous savez déjà que les shakers épais ne passent pas. Les prix et les remises affichés sur le site restent la référence au moment de commander.</p>
+        <p style="font-size:13px;color:#888;">Amnutrition 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=0a78l8L9NDSRrYk_b_bFAWG_bubVDS_aTa2COS0Npdu3r6ODBPTZKzPZGN22PPihxVeVZZFe_bala4YqZXfl2Kr85WvtvN4MY2XO0jEmaEQ_c_c&new=https%3A%2F%2Fwww.amnutrition.fr" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Nordfield</h4>
+                <p>Considered, independent reviews for modern living. Written in Konstanz, read around the world.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Workspace</a>
+                <a href="../index.html#reads">Wardrobe</a>
+                <a href="../index.html#reads">Technology</a>
+                <a href="../index.html#reads">Living</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Nordfield. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

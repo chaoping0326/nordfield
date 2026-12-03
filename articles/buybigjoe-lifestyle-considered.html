@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Big Joe Bean Bags: Measure the Floor Before the Cover | Nordfield</title>
+    <meta name="description" content="A Big Joe is bought by footprint: 5, 7 or 8 feet decides the room, the cover decides the room it suits. Sizes, covers and prices in one order.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F4F4F2;
+            --paper:#FFFFFF;
+            --ink:#141414;
+            --grey:#82827C;
+            --line:#DADAD4;
+            --accent:#E4342A;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Inter',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            line-height:1.1;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1100px; margin:0 auto; padding:0 40px; }
+        .eyebrow {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+        }
+        header {
+            border-bottom:1px solid var(--line);
+            background:rgba(244,244,242,.92);
+            backdrop-filter:blur(8px);
+            position:sticky;
+            top:0;
+            z-index:99;
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:84px; }
+        .logo {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:700;
+            font-size:22px;
+            letter-spacing:-0.03em;
+            text-decoration:none;
+            color:var(--ink);
+        }
+        .logo span { color:var(--accent); }
+        .nav-links a {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            font-weight:500;
+            letter-spacing:.04em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:var(--ink);
+            margin-left:34px;
+            padding-bottom:4px;
+            border-bottom:1px solid transparent;
+            transition:.2s;
+        }
+        .nav-links a:hover { border-color:var(--ink); }
+
+        article { max-width:760px; margin:0 auto; padding:80px 0 0; }
+        .top-meta {
+            display:flex;
+            justify-content:space-between;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:30px;
+        }
+        article h1 { font-size:52px; margin-bottom:28px; }
+        article p { font-size:17.5px; color:var(--grey); margin-bottom:22px; }
+        article h2 { font-size:28px; margin:44px 0 16px; color:var(--ink); }
+        article h3 { font-size:20px; margin:0 0 12px; }
+        article strong { color:var(--ink); }
+        article ul { margin:0 0 22px 20px; }
+        article li { margin-bottom:10px; font-size:16.5px; color:var(--grey); }
+
+        .note {
+            border-left:2px solid var(--accent);
+            padding:8px 0 8px 26px;
+            margin:32px 0;
+        }
+        .note h4 { font-family:'Space Grotesk',sans-serif; font-size:16px; margin-bottom:8px; }
+        .note p { margin:0; font-size:16px; }
+
+        table { width:100%; border-collapse:collapse; margin:30px 0; }
+        th,td { padding:15px 14px; text-align:left; font-size:15px; border-bottom:1px solid var(--line); }
+        th {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            color:var(--grey);
+            border-bottom:1px solid var(--ink);
+        }
+        th a, td a { color:inherit; text-decoration:none; border-bottom:1px solid var(--line); }
+        th a:hover, td a:hover { border-color:var(--accent); color:var(--accent); }
+
+        .verdict {
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            padding:40px 0;
+            margin:44px 0;
+        }
+        .verdict h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+            margin-bottom:14px;
+        }
+        .verdict .n {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:52px;
+            font-weight:500;
+            letter-spacing:-0.03em;
+        }
+        .verdict .n b { color:var(--accent); font-weight:500; }
+        .verdict p { font-size:17px; color:var(--ink); margin:16px 0 0; }
+
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:0;
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            margin:44px 0;
+        }
+        .pros,.cons { padding:34px 30px; }
+        .pros { border-right:1px solid var(--line); }
+        .pros h3,.cons h3 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.12em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+            color:var(--grey);
+        }
+        .pros li,.cons li { margin-left:18px; font-size:15.5px; margin-bottom:9px; }
+
+        .cta { border:1px solid var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--grey); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Space Grotesk',sans-serif;
+            font-size:14px;
+            font-weight:600;
+            letter-spacing:.06em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:#fff;
+            background:var(--ink);
+            padding:17px 40px;
+            transition:.25s;
+        }
+        .btn:hover { background:var(--accent); }
+
+        .related { margin:0 auto 80px; max-width:760px; }
+        .related h2 {
+            font-size:22px;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:8px;
+        }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            text-decoration:none;
+            color:var(--ink);
+            padding:20px 0;
+            border-bottom:1px solid var(--line);
+            transition:.2s;
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            font-size:17px;
+        }
+        .related a:hover { padding-left:12px; color:var(--accent); }
+        .related a span { color:var(--grey); font-weight:400; font-size:13px; }
+
+        footer { border-top:1px solid var(--ink); padding:56px 0 32px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:44px; }
+        .foot-col h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+        }
+        .foot-col p { color:var(--grey); font-size:14.5px; max-width:320px; }
+        .foot-col a {
+            display:block;
+            text-decoration:none;
+            color:var(--grey);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:.2s;
+        }
+        .foot-col a:hover { color:var(--ink); }
+        .copyright { color:var(--grey); font-size:13px; border-top:1px solid var(--line); padding-top:24px; }
+
+        @media(max-width:768px){
+            .container{padding:0 24px;}
+            article h1{font-size:36px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .pros{border-right:none;border-bottom:1px solid var(--line);}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+        }
+        @media(max-width:560px){
+            .foot-grid{grid-template-columns:1fr;}
+            .related a span{display:none;}
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Nord<span>field</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="top-meta">
+        <span class="eyebrow">Lifestyle</span>
+        <span class="eyebrow">24 November 2026</span>
+    </div>
+    <h1>Big Joe Bean Bags: Measure the Floor Before the Cover</h1>
+        <p>A bean bag is a floor-plan purchase before it is a comfort purchase. Five feet, seven feet and eight feet are not three versions of the same seat; they are three different rooms. Buy the eight-footer for a corner that turns out to be four feet wide and the bag spends its life wedged, half flattened, in a space it never fitted. So the order that works is dull but reliable: decide the floor area first, choose the cover second, and let the price fall out of those two answers.</p>
+        <h2>Footprint First: 5, 7 or 8 Feet</h2>
+        <p>The <strong>Fuf 5Ft Foam Bean Bag</strong> at <strong>$124.99</strong> is the one that fits a bedroom, a small flat corner or a den where the bag has to be pushed aside. The <strong>Fuf 7Ft Foam Bean Bag</strong> at <strong>$184.99</strong> is the living-room size: one adult can lie back on it and two can sit on it without arguing about space. The <strong>Fuf 8Ft Giant Bean Bag</strong> at <strong>$209.99</strong> is furniture, not a cushion — it needs a wall behind it and roughly the floor space of a small sofa, and it is the only one of the three that two adults can genuinely share.</p>
+        <h2>Then the Cover, Which Sets the Room</h2>
+        <p>The cover is where the range stops being about size. <strong>Corded plush</strong> is the softest family and the one the biggest colour list sits on — Vanilla Latte, Moss Green, Midnight Blue, Black Licorice and Deep Terracotta are all corded plush. <strong>Cloudweave</strong>, seen on Merlot, is the softer, quieter option for a room that is already busy. <strong>Textured boucle</strong>, on Sandstone, is the one that reads as upholstery rather than as a bean bag. <strong>Soft vegan leather</strong>, on Coffee, is the only one of the four that wipes clean, which makes it the sensible choice in a house with pets or small children.</p>
+        <table>
+            <thead><tr><th>Cover</th><th>Feel</th><th>Where it belongs</th><th>Seen at</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Corded plush</td><td>Deep pile, soft, widest colour range</td><td>Living room, den, bedroom</td><td>$209.99 – $262.49</td></tr>
+            <tr>
+            <td>Cloudweave</td><td>Softer and quieter surface</td><td>Rooms that are already patterned</td><td>Merlot</td></tr>
+            <tr>
+            <td>Textured boucle</td><td>Reads like upholstery</td><td>A room with real furniture in it</td><td>Sandstone</td></tr>
+            <tr>
+            <td>Soft vegan leather</td><td>Wipe-clean, structured</td><td>Houses with pets or children</td><td>Coffee</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3fa9G0FuGUUd2p3FsxC4sJkFuuxYSU44rQB_bs1Jd2XNBlKLl6rx8Ya4PX3N3a_b6Jt2RfLgFjzErVLeWv1Z6pqIW3q0mXEDYrKOaliQ_c_c&new=https%3A%2F%2Fbuybigjoe.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Buybigjoe</a>.</p>
+        <h2>What the Sizes Actually Cost</h2>
+        <p>The three Fuf sizes run <strong>$124.99</strong>, <strong>$184.99</strong> and <strong>$209.99</strong>, and the plush covers sit around the same money as the 8Ft shell — <strong>$209.99</strong> for Vanilla Latte, <strong>$262.49</strong> for Moss Green. That spread is the useful number: the step from 5Ft to 8Ft is smaller than the step from one cover family to another, so if the room allows the bigger bag, size is the cheaper upgrade. Pick the footprint you can live with, then decide whether the cover is worth the difference.</p>
+        <h2>The Lounger Is a Different Purchase</h2>
+        <p>The <strong>Modora Lounger and Ottoman Bundle</strong> at <strong>$249.99</strong> is not a bean bag with a different name. It is a seat with a shape, and the ottoman is the part that makes it work — the bundle exists because the two pieces are designed together. If the goal is a chair for reading or for a desk corner, this is the line to look at. If the goal is something to fall into after work, the Fuf bags do that better and cheaper, and the lounger will feel too upright.</p>
+        <h2>Thirty Years Is the Real Claim</h2>
+        <p>The homepage marks <strong>30 years</strong> of Big Joe, and that anniversary is the most concrete thing on the page: a bean bag is a product people re-buy, and three decades of making them is an argument about how the filling behaves after a year of use. It also explains the shape of the range — the Fuf line, the loungers, and the modular sectional are three answers to the same question, arrived at over a long time rather than in one season.</p>
+        <h2>The Sectional Is a Room Project</h2>
+        <p>The <strong>Averra 4 Piece Modular Sectional Sofa</strong> is priced at <strong>$1,499.99</strong> against a regular <strong>$1,874.99</strong>, and it belongs in a different conversation from the bean bags. Modular means the room can be rearranged without buying again, which is the whole point — but it also means delivery, access and floor space all have to be checked before the order, not after. Nothing about a sectional is an impulse buy, and the discount does not make it one.</p>
+        <h2>The Order That Fits a Room</h2>
+        <ul>
+            <li>Measure the floor where the bag will actually live, not the floor of the room.</li>
+            <li>Choose the size first: 5Ft at $124.99 for a corner, 7Ft at $184.99 for a living room, 8Ft at $209.99 for a shared seat.</li>
+            <li>Choose the cover by household: corded plush for softness, soft vegan leather for pets and children.</li>
+            <li>Check the cart's free-shipping line before checkout and let it decide whether a second small item belongs in the order.</li>
+            <li>Buy the Modora bundle at $249.99 only if you want a shaped seat with an ottoman, not a bag.</li>
+            <li>Leave the sectional for a planned purchase at $1,499.99, with the delivery route checked first.</li>
+        </ul>
+        <h2>Sale Season, Read Carefully</h2>
+        <p>The site runs an early Black Friday event with savings advertised up to <strong>35% off</strong>, and taxes and shipping are calculated at checkout rather than shown on the product page. Both facts point the same way: compare the cart total, not the badge. A 35% claim on a colourway you did not want is not a saving, and a bag that is a size too big is the most expensive way to buy the cheaper square foot.</p>
+        <blockquote><p>Measure the floor, then buy the bag. The cover is a decision about the room; the size is a decision about whether the bag has anywhere to be.</p></blockquote>
+        <h2>What Not to Buy First</h2>
+        <p>Three orders that usually end badly. The 8Ft giant in a room without a free wall, where it never fully expands. A second bag before the first has been sat on for a month, because the filling needs use to settle into shape. And the sectional bought on the strength of the discount alone, without checking the door widths and the delivery slot. The bean bags are the low-risk part of this store; the furniture is where planning earns its keep.</p>
+        <h2>The Short Version</h2>
+        <p>Footprint, then cover, then price. The <strong>5Ft</strong> at <strong>$124.99</strong> for a corner, the <strong>7Ft</strong> at <strong>$184.99</strong> for a living room, the <strong>8Ft</strong> at <strong>$209.99</strong> for two people. Corded plush if the room wants softness, soft vegan leather if the house is messy. The lounger bundle and the sectional are separate purchases for separate rooms.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3fa9G0FuGUUd2p3FsxC4sJkFuuxYSU44rQB_bs1Jd2XNBlKLl6rx8Ya4PX3N3a_b6Jt2RfLgFjzErVLeWv1Z6pqIW3q0mXEDYrKOaliQ_c_c&new=https%3A%2F%2Fbuybigjoe.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Big Joe</a></p>
+        </div>
+        <p>Sizes, cover names and prices were read from the Big Joe store when this was written. Colours, sale terms and stock move with the season, and shipping is calculated at checkout, so confirm the total before ordering.</p>
+        <p style="font-size:13px;color:#888;">Buybigjoe 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3fa9G0FuGUUd2p3FsxC4sJkFuuxYSU44rQB_bs1Jd2XNBlKLl6rx8Ya4PX3N3a_b6Jt2RfLgFjzErVLeWv1Z6pqIW3q0mXEDYrKOaliQ_c_c&new=https%3A%2F%2Fbuybigjoe.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Nordfield</h4>
+                <p>Considered, independent reviews for modern living. Written in Konstanz, read around the world.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Workspace</a>
+                <a href="../index.html#reads">Wardrobe</a>
+                <a href="../index.html#reads">Technology</a>
+                <a href="../index.html#reads">Living</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Nordfield. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Fewer, Better Pieces Edit: Johnnie-O | Nordfield</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#F4F4F2; --paper:#FFFFFF; --ink:#141414; --grey:#82827C; --line:#DADAD4; --accent:#E4342A; }
+        html { -webkit-font-smoothing:antialiased; }
+        body { font-family:'Inter',sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Space Grotesk',sans-serif; font-weight:500; line-height:1.1; letter-spacing:-0.02em; }
+        .container { max-width:1100px; margin:0 auto; padding:0 40px; }
+        .eyebrow { font-family:'Space Grotesk',sans-serif; font-size:12px; font-weight:600; letter-spacing:.18em; text-transform:uppercase; color:var(--grey); }
+        header { border-bottom:1px solid var(--line); background:rgba(244,244,242,.92); backdrop-filter:blur(8px); position:sticky; top:0; z-index:99; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:84px; }
+        .logo { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:22px; letter-spacing:-0.03em; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--accent); }
+        .nav-links a { font-family:'Space Grotesk',sans-serif; font-size:13px; font-weight:500; letter-spacing:.04em; text-transform:uppercase; text-decoration:none; color:var(--ink); margin-left:34px; padding-bottom:4px; border-bottom:1px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--ink); }
+        article { max-width:760px; margin:0 auto; padding:80px 0 0; }
+        .top-meta { display:flex; justify-content:space-between; border-bottom:1px solid var(--ink); padding-bottom:14px; margin-bottom:30px; }
+        article h1 { font-size:52px; margin-bottom:28px; }
+        article p { font-size:17.5px; color:var(--grey); margin-bottom:22px; }
+        article h2 { font-size:28px; margin:44px 0 16px; color:var(--ink); }
+        article strong { color:var(--ink); }
+        article ul { margin:0 0 22px 20px; } article li { margin-bottom:10px; font-size:16.5px; color:var(--grey); }
+        article a { color:var(--ink); text-decoration:none; border-bottom:1px solid var(--ink); }
+        article a:hover { color:var(--accent); border-color:var(--accent); }
+        .note { border-left:2px solid var(--accent); padding:8px 0 8px 26px; margin:32px 0; }
+        .note h4 { font-family:'Space Grotesk',sans-serif; font-size:16px; margin-bottom:8px; }
+        .note p { margin:0; font-size:16px; }
+        table { width:100%; border-collapse:collapse; margin:30px 0; }
+        th,td { padding:15px 14px; text-align:left; font-size:15px; border-bottom:1px solid var(--line); }
+        th { font-family:'Space Grotesk',sans-serif; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--grey); border-bottom:1px solid var(--ink); }
+        tr.total td { font-family:'Space Grotesk',sans-serif; font-weight:500; color:var(--ink); border-bottom:none; }
+        td a { color:var(--ink); text-decoration:none; border-bottom:1px solid var(--line); }
+        .verdict { border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); padding:40px 0; margin:44px 0; }
+        .verdict h4 { font-family:'Space Grotesk',sans-serif; font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--grey); margin-bottom:14px; }
+        .verdict .n { font-family:'Space Grotesk',sans-serif; font-size:52px; font-weight:500; letter-spacing:-0.03em; }
+        .verdict .n b { color:var(--accent); font-weight:500; }
+        .verdict p { font-size:17px; color:var(--ink); margin:16px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:0; border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); margin:44px 0; }
+        .pros,.cons { padding:34px 30px; }
+        .pros { border-right:1px solid var(--line); }
+        .pros h3,.cons h3 { font-family:'Space Grotesk',sans-serif; font-size:13px; letter-spacing:.12em; text-transform:uppercase; margin-bottom:18px; color:var(--grey); }
+        .pros li,.cons li { margin-left:18px; font-size:15.5px; margin-bottom:9px; }
+        .cta { border:1px solid var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--grey); font-size:15px; margin-bottom:26px; }
+        .btn { display:inline-block; font-family:'Space Grotesk',sans-serif; font-size:14px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; text-decoration:none; color:#fff; background:var(--ink); padding:17px 40px; transition:.25s; }
+        .btn:hover { background:var(--accent); }
+        .related { margin:0 auto 80px; max-width:760px; }
+        .related h2 { font-size:22px; border-bottom:1px solid var(--ink); padding-bottom:14px; margin-bottom:8px; }
+        .related a { display:flex; justify-content:space-between; text-decoration:none; color:var(--ink); padding:20px 0; border-bottom:1px solid var(--line); transition:.2s; font-family:'Space Grotesk',sans-serif; font-weight:500; font-size:17px; }
+        .related a:hover { padding-left:12px; color:var(--accent); }
+        .related a span { color:var(--grey); font-weight:400; font-size:13px; }
+        footer { border-top:1px solid var(--ink); padding:56px 0 32px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:44px; }
+        .foot-col h4 { font-family:'Space Grotesk',sans-serif; font-size:13px; letter-spacing:.1em; text-transform:uppercase; margin-bottom:18px; }
+        .foot-col p { color:var(--grey); font-size:14.5px; max-width:320px; }
+        .foot-col a { display:block; text-decoration:none; color:var(--grey); font-size:14.5px; margin-bottom:10px; transition:.2s; }
+        .foot-col a:hover { color:var(--ink); }
+        .copyright { color:var(--grey); font-size:13px; border-top:1px solid var(--line); padding-top:24px; }
+        @media(max-width:768px){ .container{padding:0 24px;} article h1{font-size:36px;} article h2{font-size:23px;} .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:1px solid var(--line);} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} .related a span{display:none;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Nord<span>field</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="top-meta">
+        <span class="eyebrow">Wardrobe</span>
+        <span class="eyebrow">31 October 2026</span>
+    </div>
+    <h1>The Fewer, Better Pieces Edit: Johnnie-O</h1>
+        <p>Every wardrobe edit is a subtraction problem first. Johnnie-O makes that harder than most, because the catalogue is unusually even: a $138 henley, flannels at $168, shackets from $168 to $368, a $248 quilted chore coat, and one $1,298 Italian wool jacket at the very top. Very little in that range photographs badly.</p>
+        <p>A brand this consistent makes it easy to buy the same good idea four times. So the question is not which Johnnie-O piece is best &mdash; several are good &mdash; but which smallest set can stand as the only set. Everything below was chosen at full price, and the pieces I would not buy are listed with the same care as the ones I would. The whole range is on <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5e59dI24OqJIDQSFof1CYBUJLROtUEaaMKoiMTH9BOulBlt952SD5_adfE_adDQPz1RLsDmEl4ksp3urXDOQdgzwaLaZN785_aY_bNn4UQ_c_c&new=https%3A%2F%2Fjohnnie-o.com" target="_blank" rel="sponsored nofollow noopener">johnnie-o.com</a> if you want to check the ladder yourself.</p>
+
+    <h2>The Test I Applied</h2>
+    <p>Three questions, written down before I opened the page, and no piece was allowed to fail two.</p>
+    <ul>
+        <li><strong>Does it work with one pair of jeans?</strong> A piece that needs a specific trouser is an outfit, not a wardrobe.</li>
+        <li><strong>Will it be worn thirty times before spring?</strong> This is frequency, not quality. A $188 shirt worn twice a season costs more per wear than a $248 coat worn daily.</li>
+        <li><strong>Would I buy it with no reason attached?</strong> No threshold, no occasion, no discount.</li>
+    </ul>
+    <p>The third question eliminated the most. The only offer on the Johnnie-O homepage is free shipping on US orders over $150, which is a reason to combine an order, not a reason to add a piece. That is a healthy place for a brand to sit: there is nothing to wait for.</p>
+
+    <h2>The Four That Do the Work</h2>
+    <p>Four pieces, three layers and one bottom. This is the point where a capsule wardrobe usually starts sounding like a uniform, so it is worth being specific about what each piece is replacing.</p>
+    <p><strong>Quilted Chore Coat (Russet), $248.</strong> The colour does the work a logo would otherwise do. Russet can be the only colour you wear from October to April and still look deliberate. The coat also reads better over a shirt than over a suit, which is the correct brief for most weeks. It replaces a denim jacket and a light parka at once. Of everything here, this is the piece I would keep if I could keep one.</p>
+    <p><strong>Fleece Tech Hoodie (Navy), $198.</strong> Expensive for a hoodie, and still the best value on the list, because a hoodie is a frequency purchase rather than an occasion purchase. If it is the layer you reach for four mornings a week, $198 divides into a small number; a $98 hoodie worn on Saturdays does not. Navy, because it sits under the chore coat without competing with the russet.</p>
+    <p><strong>Lodge Shirt, $188.</strong> Five colourways are listed &mdash; Downhill Pane, Cabin Check, Labrador Tartan, Yule Tartan and Sequoia Twill Solid &mdash; and the discipline is to pick exactly one. Two tartans is buying the same shirt twice. This is the piece that makes a plain jean and a plain coat look like a decision rather than a default, and it is the item most likely to be worn to dinner.</p>
+    <p><strong>Laguna Jean (Ocean Wash), $148.</strong> One wash, mid-blue, which is the only denim that sits comfortably with russet, navy and tartan. A second wash is a hobby, not a wardrobe. If you already own a mid-blue jean you like, skip this piece; the capsule still works, because it was built around a bottom rather than a top.</p>
+    <table>
+        <tr><th>Piece</th><th>Price</th><th>Role</th><th>What it replaces</th></tr>
+        <tr><td><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5e59dI24OqJIDQSFof1CYBUJLROtUEaaMKoiMTH9BOulBlt952SD5_adfE_adDQPz1RLsDmEl4ksp3urXDOQdgzwaLaZN785_aY_bNn4UQ_c_c&new=https%3A%2F%2Fjohnnie-o.com" target="_blank" rel="sponsored nofollow noopener">Quilted Chore Coat</a> (Russet)</td><td>$248</td><td>Outer layer</td><td>A denim jacket and a light parka</td></tr>
+        <tr><td>Fleece Tech Hoodie (Navy)</td><td>$198</td><td>Middle layer</td><td>Two ordinary hoodies</td></tr>
+        <tr><td>Lodge Shirt</td><td>$188</td><td>The visible layer</td><td>A shirt and a jumper</td></tr>
+        <tr><td>Laguna Jean (Ocean Wash)</td><td>$148</td><td>The bottom</td><td>Two pairs of jeans</td></tr>
+        <tr class="total"><td>Four pieces</td><td>$782</td><td>Three layers</td><td>Almost a whole season</td></tr>
+    </table>
+    <p>$782 is not a small number, but it buys a complete autumn and winter wardrobe for someone who does not need to dress formally. Add shoes and you are finished.</p>
+
+    <h2>What I Would Not Buy</h2>
+    <p>This is the more useful half. Johnnie-O sells several pieces that are individually good and collectively one decision made three times.</p>
+    <ul>
+        <li><strong>Sherpa Lined Shacket, $368.</strong> It occupies the same slot as the chore coat and costs $120 more. If you want a shacket rather than a coat, buy this one and not the chore coat. Buying both is buying a coat twice.</li>
+        <li><strong>Jersey Hooded Shacket, $218.</strong> The fleece hoodie is $20 less and does the same job with less structure. One hooded layer is enough.</li>
+        <li><strong>Brushed Shammy Shacket, $188, and Stowe Quilt Shacket, $168.</strong> Two mid-priced shackets $20 apart, both within $50 of the Lodge Shirt. In a small wardrobe they blur into each other. Pick one, or none, and stop looking.</li>
+        <li><strong>Performance Flannel, $168.</strong> Six colourways of a shirt the Lodge Shirt already covers at $188. If you chose the Lodge, this purchase is done.</li>
+        <li><strong>Snap Button Down, $168&ndash;$178.</strong> The same slot again, with a collar detail that only matters if you own nothing else with a collar.</li>
+        <li><strong>Cove Striped Cotton Henley, $138.</strong> A good base layer, and the one most people already own three of.</li>
+    </ul>
+    <p>None of these are bad pieces. They are simply decisions the four above already made.</p>
+
+    <h2>The $1,298 Question</h2>
+    <p>The Italian Wool Jacket (Navy) costs $516 more than the other four pieces combined. It is the only item here that asks a real question rather than a small one.</p>
+    <p>The case for it is straightforward. If outerwear is genuinely what you wear &mdash; six months of the year, over everything, indoors and out &mdash; then a navy wool jacket is the object a small wardrobe is built around, and this is the version of that object Johnnie-O sells.</p>
+    <p>The case against is equally straightforward: it does not add a layer, it replaces one. Owning this and the chore coat means owning two dark outer layers and wearing one. So the test is not whether $1,298 is fair. It is which single outer layer you want for the next several winters. If the answer is wool, buy the jacket and skip the chore coat and every shacket on this page. If the answer is "something I can also walk the dog in", the four-piece list is the better wardrobe and the jacket is a want with a good argument behind it.</p>
+    <div class="note"><h4>One purchase, not two</h4><p>A capsule fails when it turns into a museum. If two pieces in your closet do the same job, one of them is decoration &mdash; and a closet is a poor place to keep decoration.</p></div>
+
+    <h2>Fit, Shipping and the $150 Line</h2>
+    <p>Two practical notes. Johnnie-O runs a Big &amp; Tall line alongside the main range &mdash; the Performance Flannel and the Flame Stitch 1/4 Zip both appear in Big &amp; Tall versions at $188 and $158 &mdash; so the fit question can be answered before ordering rather than after. There is also a Custom Shop, which is worth ignoring on a first purchase: you cannot know what to alter until you have worn the piece once.</p>
+    <p>The second note is the $2 problem. US orders over $150 ship free, and the Laguna Jean is $148. Bought alone it lands under the threshold; bought with anything else on this list it clears it comfortably. That is not a reason to add a henley. It is a reason to order the jean second.</p>
+    <p>There is no percentage discount on the homepage to wait for. As of writing, the shipping threshold is the only promotion, which makes the timing question easy: buy when you need the layer, not when the page tells you to.</p>
+
+    <h2>Cost Per Wear, Roughly</h2>
+    <p>The arithmetic is unglamorous and it decides most of the arguments in this piece. A $198 hoodie worn four days a week from October to March is roughly $1.90 a wear. A $1,298 jacket worn twice a week over the same months is roughly $25. Both figures are defensible; only one suits a person who spends their week indoors.</p>
+    <p>The only honest input to that division is how you actually dress, which is why the four-piece list is deliberately boring: it assumes a normal week, not a photoshoot.</p>
+
+    <div class="verdict">
+        <h4>Verdict</h4>
+        <div class="n"><b>8.7</b> / 10</div>
+        <p>Four pieces, three layers, one palette, $782. The chore coat and the fleece hoodie earn their price outright; the Lodge Shirt and the Laguna Jean are what make the other two look intentional. What keeps it from a nine is the overlap: almost every other item on the page is a version of a decision already made.</p>
+    </div>
+
+    <div class="pros-cons">
+        <div class="pros"><h3>Strengths</h3><ul><li>Three layers from four pieces</li><li>One palette, no orphan items</li><li>A complete season for $782</li></ul></div>
+        <div class="cons"><h3>Weaknesses</h3><ul><li>The catalogue invites duplicates</li><li>The $1,298 jacket sits far outside the list</li><li>Fit is unknown until tried</li></ul></div>
+    </div>
+
+    <div class="cta">
+        <h3>Where to buy</h3>
+        <p>We link to the official Johnnie-O store only. Full price, thirty days of wear, then an opinion.</p>
+        <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5e59dI24OqJIDQSFof1CYBUJLROtUEaaMKoiMTH9BOulBlt952SD5_adfE_adDQPz1RLsDmEl4ksp3urXDOQdgzwaLaZN785_aY_bNn4UQ_c_c&new=https%3A%2F%2Fjohnnie-o.com" target="_blank" class="btn" rel="sponsored nofollow noopener">Shop the Johnnie-O Range</a>
+    </div>
+</article>
+<div class="related">
+    <h2>Read next</h2>
+    <a href="fewer-better-clothes.html">A Case for Fewer, Better Clothes <span>Wardrobe</span></a>
+    <a href="white-sneakers-review.html">White Sneakers, Reviewed Like Objects <span>Wardrobe</span></a>
+    <a href="minimalist-desk-setup.html">The Minimalist Desk Setup That Actually Works <span>Workspace</span></a>
+</div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Nordfield</h4>
+                <p>Considered, independent reviews for modern living. Written in Konstanz, read around the world.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Workspace</a>
+                <a href="../index.html#reads">Wardrobe</a>
+                <a href="../index.html#reads">Technology</a>
+                <a href="../index.html#reads">Living</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Nordfield. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexander Wang は「丈」で選ぶ：価格表を読み替える買い方と着回しの順番 | Nordfield</title>
+    <meta name="description" content="アレクサンダー・ワンの一覧を丈で三つに分けると、買う順番が見えてきます。クロップ丈の仕立て、ドレープ、一着完結の価格帯と、日本から注文する前に確認したい地域設定まで整理します。クロップ丈が最も高く、デニムが最も働く理由も含めて、最初の一着から順に説明します。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F4F4F2;
+            --paper:#FFFFFF;
+            --ink:#141414;
+            --grey:#82827C;
+            --line:#DADAD4;
+            --accent:#E4342A;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Inter',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            line-height:1.1;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1100px; margin:0 auto; padding:0 40px; }
+        .eyebrow {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+        }
+        header {
+            border-bottom:1px solid var(--line);
+            background:rgba(244,244,242,.92);
+            backdrop-filter:blur(8px);
+            position:sticky;
+            top:0;
+            z-index:99;
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:84px; }
+        .logo {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:700;
+            font-size:22px;
+            letter-spacing:-0.03em;
+            text-decoration:none;
+            color:var(--ink);
+        }
+        .logo span { color:var(--accent); }
+        .nav-links a {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            font-weight:500;
+            letter-spacing:.04em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:var(--ink);
+            margin-left:34px;
+            padding-bottom:4px;
+            border-bottom:1px solid transparent;
+            transition:.2s;
+        }
+        .nav-links a:hover { border-color:var(--ink); }
+
+        article { max-width:760px; margin:0 auto; padding:80px 0 0; }
+        .top-meta {
+            display:flex;
+            justify-content:space-between;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:30px;
+        }
+        article h1 { font-size:52px; margin-bottom:28px; }
+        article p { font-size:17.5px; color:var(--grey); margin-bottom:22px; }
+        article h2 { font-size:28px; margin:44px 0 16px; color:var(--ink); }
+        article h3 { font-size:20px; margin:0 0 12px; }
+        article strong { color:var(--ink); }
+        article ul { margin:0 0 22px 20px; }
+        article li { margin-bottom:10px; font-size:16.5px; color:var(--grey); }
+
+        .note {
+            border-left:2px solid var(--accent);
+            padding:8px 0 8px 26px;
+            margin:32px 0;
+        }
+        .note h4 { font-family:'Space Grotesk',sans-serif; font-size:16px; margin-bottom:8px; }
+        .note p { margin:0; font-size:16px; }
+
+        table { width:100%; border-collapse:collapse; margin:30px 0; }
+        th,td { padding:15px 14px; text-align:left; font-size:15px; border-bottom:1px solid var(--line); }
+        th {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            color:var(--grey);
+            border-bottom:1px solid var(--ink);
+        }
+        th a, td a { color:inherit; text-decoration:none; border-bottom:1px solid var(--line); }
+        th a:hover, td a:hover { border-color:var(--accent); color:var(--accent); }
+
+        .verdict {
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            padding:40px 0;
+            margin:44px 0;
+        }
+        .verdict h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+            margin-bottom:14px;
+        }
+        .verdict .n {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:52px;
+            font-weight:500;
+            letter-spacing:-0.03em;
+        }
+        .verdict .n b { color:var(--accent); font-weight:500; }
+        .verdict p { font-size:17px; color:var(--ink); margin:16px 0 0; }
+
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:0;
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            margin:44px 0;
+        }
+        .pros,.cons { padding:34px 30px; }
+        .pros { border-right:1px solid var(--line); }
+        .pros h3,.cons h3 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.12em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+            color:var(--grey);
+        }
+        .pros li,.cons li { margin-left:18px; font-size:15.5px; margin-bottom:9px; }
+
+        .cta { border:1px solid var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--grey); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Space Grotesk',sans-serif;
+            font-size:14px;
+            font-weight:600;
+            letter-spacing:.06em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:#fff;
+            background:var(--ink);
+            padding:17px 40px;
+            transition:.25s;
+        }
+        .btn:hover { background:var(--accent); }
+
+        .related { margin:0 auto 80px; max-width:760px; }
+        .related h2 {
+            font-size:22px;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:8px;
+        }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            text-decoration:none;
+            color:var(--ink);
+            padding:20px 0;
+            border-bottom:1px solid var(--line);
+            transition:.2s;
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            font-size:17px;
+        }
+        .related a:hover { padding-left:12px; color:var(--accent); }
+        .related a span { color:var(--grey); font-weight:400; font-size:13px; }
+
+        footer { border-top:1px solid var(--ink); padding:56px 0 32px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:44px; }
+        .foot-col h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+        }
+        .foot-col p { color:var(--grey); font-size:14.5px; max-width:320px; }
+        .foot-col a {
+            display:block;
+            text-decoration:none;
+            color:var(--grey);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:.2s;
+        }
+        .foot-col a:hover { color:var(--ink); }
+        .copyright { color:var(--grey); font-size:13px; border-top:1px solid var(--line); padding-top:24px; }
+
+        @media(max-width:768px){
+            .container{padding:0 24px;}
+            article h1{font-size:36px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .pros{border-right:none;border-bottom:1px solid var(--line);}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+        }
+        @media(max-width:560px){
+            .foot-grid{grid-template-columns:1fr;}
+            .related a span{display:none;}
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Nord<span>field</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="top-meta">
+        <span class="eyebrow">Lifestyle</span>
+        <span class="eyebrow">11 November 2026</span>
+    </div>
+    <h1>Alexander Wang は「丈」で選ぶ：価格表を読み替える買い方と着回しの順番</h1>
+        <p>この店の値札は、布の量と手間を測っている。一覧の価格は $175 から $1,295 まで開いているが、その差は素材の格ではなく、一着が体のどこまでを覆い、どれだけの仕立てを要するかで決まる。最初に決めるべきは「何を買うか」ではなく「どの丈が自分の一週間に合うか」だ。</p>
+        <h2>まず丈で三つに分ける</h2>
+        <p>腰の上で終わる仕立てが一つ目で、<strong>クロップドブレザー</strong> $1,295、<strong>テーラードパンツ</strong> $1,195、<strong>ミニスコート</strong> $795、<strong>ピンストライプのスコート</strong> $525 が入る。二つ目は布が落ちるもので、<strong>アシンメトリードレープミディドレス</strong> $695、<strong>ケープレットシャツ</strong> $595、<strong>ポロドレス</strong> $795。三つ目は一着で完結する服で、<strong>ツイードブレザードレス</strong> $1,195 と<strong>プリスタイルドスカーフビスチェミニドレス</strong> $850 になる。</p>
+        <p>三つは好みの違いではなく、着替えの考え方の違いだ。クロップ丈はウエストで服を終わらせ、ドレープは布の動きで終わらせ、一着完結は朝の判断そのものを消す。値段は、それぞれが必要とする手間の量に対応している。</p>
+        <h2>クロップ丈が一番高い理由</h2>
+        <p>最も高い二点はどちらもクロップ丈の仕立てだ。腰の上で終わるジャケットには視覚的なウエストを上げる効果があり、太めのパンツを合わせても意図的に見える。<strong>$1,295</strong> のブレザーは単体でも、<strong>$1,195</strong> のパンツと組でも成立し、スリップドレスに羽織れば夜の服になる。この切り替えの多さが値段の根拠だ。</p>
+        <h2>丈と価格の対応</h2>
+        <table>
+            <thead><tr><th>丈</th><th>主なアイテム</th><th>価格帯</th><th>着る場面</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>クロップ丈</td><td>クロップドブレザー、テーラードパンツ、ミニスコート</td><td>$525〜$1,295</td><td>仕事、会食、人に会う日</td></tr>
+            <tr>
+            <td>ドレープ</td><td>アシンメトリーミディ、ケープレットシャツ、ポロドレス</td><td>$595〜$795</td><td>夜、旅行、寒暖差のある日</td></tr>
+            <tr>
+            <td>一着完結</td><td>ツイードブレザードレス、プリスタイルドミニ</td><td>$850〜$1,195</td><td>一着で決めたい日</td></tr>
+            <tr>
+            <td>デニム</td><td>フロートジーン、オーバーサイズフーディ</td><td>$595〜$695</td><td>週末、移動日</td></tr>
+            <tr>
+            <td>トップス</td><td>シルクカミシャツトップ、クリスタルツイストトップ</td><td>$495〜$695</td><td>仕立ての下に重ねる</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=cfc8zdjEkzv3yOPG29MoQihdysbogG98qiDy_bLBLxyWEgZVQxHHQFWS1f7gtBH928FFISoWyA3BniFW_b8RE7LwiFYi0z0srgCOOcuQ_c_c&new=https%3A%2F%2Fwww.alexanderwang.com%2Fjp-ja%2F" target="_blank" rel="sponsored nofollow noopener">Shop Alexanderwang</a>.</p>
+        <h2>夜はドレープか、整った一着か</h2>
+        <p>夜の答えは二つある。<strong>アシンメトリードレープミディドレス</strong> $695 は柔らかい方で、構造を保つ手間がいらない。<strong>ツイードブレザードレス</strong> $1,195 は仕立ての方で、上を選ぶ必要がない。<strong>プリスタイルドミニ</strong> $850 はスタイリングが済んでいるので、残る判断は靴だけになる。</p>
+        <h2>デニムは値段の割によく働く</h2>
+        <p><strong>フロートジーン</strong> $595 と<strong>起毛デニムのオーバーサイズフーディ</strong> $695 は、クリスタルを平日に下ろすための二点だ。ジーンはクロップドブレザーの下に収まる幅で作られ、フーディは意図的に大きいので、シルエットが選んだ結果に見える。二点でツイードブレザードレスとほぼ同じ金額になる。</p>
+        <h2>買う順番</h2>
+        <ul>
+            <li>フロートジーン $595。合わせられる回数が最も多い。</li>
+            <li>クロップドブレザー $1,295。仕事着で着る日が多い人向け。夜中心ならドレープミディ $695 を先に。</li>
+            <li>テーラードパンツ $1,195。ブレザーを上着からスーツに変える一点。</li>
+            <li>夜のトップス。シルクカミシャツトップ $495 か、クリスタルツイストトップ $695。</li>
+            <li>ミニスコート $795 とスコート $525 は、暖かい季節の追加。</li>
+        </ul>
+        <h2>注文前に確認すること</h2>
+        <p>見るべきは二点だ。一つはページ隅の国と言語のセレクターで、通貨、配送条件、在庫は選んだ地域に従って変わる。日本から注文するなら、地域を設定してから価格を見たい。もう一つは価格の幅で、$175 から $1,295 まで開いているということは、入口の価格帯がスタイリングの中心ではないということでもある。</p>
+        <blockquote><p>丈を決めれば、あとは価格が候補を絞る。値札は好みの話ではない。</p></blockquote>
+        <h2>まとめ</h2>
+        <p>最初に丈、次に買う順番、最後に色だ。クロップ丈は人に会う日、ドレープは夜、一着完結は判断をなくしたい朝に向く。クリスタルがこの三層をつなぐので、層をまたいで足しても互いに響き合う。ページには米国向けの通常配送無料の記載があるため、日本からの注文では適用条件を別に確認したい。</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=cfc8zdjEkzv3yOPG29MoQihdysbogG98qiDy_bLBLxyWEgZVQxHHQFWS1f7gtBH928FFISoWyA3BniFW_b8RE7LwiFYi0z0srgCOOcuQ_c_c&new=https%3A%2F%2Fwww.alexanderwang.com%2Fjp-ja%2F" target="_blank" rel="sponsored nofollow noopener">Alexander Wang のショップへ</a></p>
+        </div>
+        <p>商品名と価格は alexanderwang.com の掲載内容にもとづく。在庫と地域価格は変わるため、注文前に最新の商品ページを確認してほしい。</p>
+        <p style="font-size:13px;color:#888;">Alexanderwang 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=cfc8zdjEkzv3yOPG29MoQihdysbogG98qiDy_bLBLxyWEgZVQxHHQFWS1f7gtBH928FFISoWyA3BniFW_b8RE7LwiFYi0z0srgCOOcuQ_c_c&new=https%3A%2F%2Fwww.alexanderwang.com%2Fjp-ja%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Nordfield</h4>
+                <p>Considered, independent reviews for modern living. Written in Konstanz, read around the world.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Workspace</a>
+                <a href="../index.html#reads">Wardrobe</a>
+                <a href="../index.html#reads">Technology</a>
+                <a href="../index.html#reads">Living</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Nordfield. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

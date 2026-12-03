@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLOT, Edited Down: Four Pieces for a Quiet Wardrobe | Nordfield</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#F4F4F2; --paper:#FFFFFF; --ink:#141414; --grey:#82827C; --line:#DADAD4; --accent:#E4342A; }
+        html { -webkit-font-smoothing:antialiased; }
+        body { font-family:'Inter',sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Space Grotesk',sans-serif; font-weight:500; line-height:1.1; letter-spacing:-0.02em; }
+        .container { max-width:1100px; margin:0 auto; padding:0 40px; }
+        .eyebrow { font-family:'Space Grotesk',sans-serif; font-size:12px; font-weight:600; letter-spacing:.18em; text-transform:uppercase; color:var(--grey); }
+        header { border-bottom:1px solid var(--line); background:rgba(244,244,242,.92); backdrop-filter:blur(8px); position:sticky; top:0; z-index:99; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:84px; }
+        .logo { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:22px; letter-spacing:-0.03em; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--accent); }
+        .nav-links a { font-family:'Space Grotesk',sans-serif; font-size:13px; font-weight:500; letter-spacing:.04em; text-transform:uppercase; text-decoration:none; color:var(--ink); margin-left:34px; padding-bottom:4px; border-bottom:1px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--ink); }
+        article { max-width:760px; margin:0 auto; padding:80px 0 0; }
+        .top-meta { display:flex; justify-content:space-between; border-bottom:1px solid var(--ink); padding-bottom:14px; margin-bottom:30px; }
+        article h1 { font-size:52px; margin-bottom:28px; }
+        article p { font-size:17.5px; color:var(--grey); margin-bottom:22px; }
+        article h2 { font-size:28px; margin:44px 0 16px; color:var(--ink); }
+        article strong { color:var(--ink); }
+        article ul { margin:0 0 22px 20px; } article li { margin-bottom:10px; font-size:16.5px; color:var(--grey); }
+        article a { color:var(--ink); text-decoration:none; border-bottom:1px solid var(--ink); }
+        article a:hover { color:var(--accent); border-color:var(--accent); }
+        .note { border-left:2px solid var(--accent); padding:8px 0 8px 26px; margin:32px 0; }
+        .note h4 { font-family:'Space Grotesk',sans-serif; font-size:16px; margin-bottom:8px; }
+        .note p { margin:0; font-size:16px; }
+        table { width:100%; border-collapse:collapse; margin:30px 0; }
+        th,td { padding:15px 14px; text-align:left; font-size:15px; border-bottom:1px solid var(--line); }
+        th { font-family:'Space Grotesk',sans-serif; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--grey); border-bottom:1px solid var(--ink); }
+        td a { color:var(--ink); text-decoration:none; border-bottom:1px solid var(--line); }
+        .verdict { border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); padding:40px 0; margin:44px 0; }
+        .verdict h4 { font-family:'Space Grotesk',sans-serif; font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--grey); margin-bottom:14px; }
+        .verdict .n { font-family:'Space Grotesk',sans-serif; font-size:52px; font-weight:500; letter-spacing:-0.03em; }
+        .verdict .n b { color:var(--accent); font-weight:500; }
+        .verdict p { font-size:17px; color:var(--ink); margin:16px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:0; border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); margin:44px 0; }
+        .pros,.cons { padding:34px 30px; }
+        .pros { border-right:1px solid var(--line); }
+        .pros h3,.cons h3 { font-family:'Space Grotesk',sans-serif; font-size:13px; letter-spacing:.12em; text-transform:uppercase; margin-bottom:18px; color:var(--grey); }
+        .pros li,.cons li { margin-left:18px; font-size:15.5px; margin-bottom:9px; }
+        .cta { border:1px solid var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--grey); font-size:15px; margin-bottom:26px; }
+        .btn { display:inline-block; font-family:'Space Grotesk',sans-serif; font-size:14px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; text-decoration:none; color:#fff; background:var(--ink); padding:17px 40px; transition:.25s; }
+        .btn:hover { background:var(--accent); }
+        .related { margin:0 auto 80px; max-width:760px; }
+        .related h2 { font-size:22px; border-bottom:1px solid var(--ink); padding-bottom:14px; margin-bottom:8px; }
+        .related a { display:flex; justify-content:space-between; text-decoration:none; color:var(--ink); padding:20px 0; border-bottom:1px solid var(--line); transition:.2s; font-family:'Space Grotesk',sans-serif; font-weight:500; font-size:17px; }
+        .related a:hover { padding-left:12px; color:var(--accent); }
+        .related a span { color:var(--grey); font-weight:400; font-size:13px; }
+        footer { border-top:1px solid var(--ink); padding:56px 0 32px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:44px; }
+        .foot-col h4 { font-family:'Space Grotesk',sans-serif; font-size:13px; letter-spacing:.1em; text-transform:uppercase; margin-bottom:18px; }
+        .foot-col p { color:var(--grey); font-size:14.5px; max-width:320px; }
+        .foot-col a { display:block; text-decoration:none; color:var(--grey); font-size:14.5px; margin-bottom:10px; transition:.2s; }
+        .foot-col a:hover { color:var(--ink); }
+        .copyright { color:var(--grey); font-size:13px; border-top:1px solid var(--line); padding-top:24px; }
+        @media(max-width:768px){ .container{padding:0 24px;} article h1{font-size:36px;} article h2{font-size:23px;} .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:1px solid var(--line);} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} .related a span{display:none;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Nord<span>field</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="top-meta">
+        <span class="eyebrow">Wardrobe</span>
+        <span class="eyebrow">7 November 2026</span>
+    </div>
+    <h1>CLOT, Edited Down: Four Pieces for a Quiet Wardrobe</h1>
+        <p>JUICESTORE is a Hong Kong retailer built on collaboration: CLOT and adidas Originals by Edison Chen at the centre, with BAPE, Levi's, TEAM WANG design, Pop Mart and CHAGEE around it. That is close to the opposite of a capsule wardrobe store, which is exactly why it makes a fair test. If four pieces from a collab-heavy shelf can be worn with plain clothes, they are genuinely quiet. If they need the rest of the shelf to make sense, they are not.</p>
+        <p>One note before the list: prices move with the sale calendar, so there are no numbers here. The badges on the product cards currently run from &minus;9% to &minus;65%, which says more about the calendar than about the clothes. The full shelf is on <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=9f31a_a0MIbdNrSIxKE_a6PHiVOpFCmL1H8NNS107PAx_acaw010k2PYvLLO8wNvOHGpvMSGkgHhOqDZnJjUs45WMIT_aeUGcpLKoEjrAQ_c_c&new=https%3A%2F%2Fjuicestore.com%2F" target="_blank" rel="sponsored nofollow noopener">juicestore.com</a>.</p>
+
+    <h2>What Quiet Means Here</h2>
+    <p>Quiet is not the same as logo-free. Much of CLOT's range carries a small mark, and pretending otherwise would make this list useless. For the purposes of an edit, quiet means four things.</p>
+    <ul>
+        <li><strong>One colour, or two colours that are adjacent.</strong> Linen khaki and blue can share a wardrobe. Orange and multi cannot.</li>
+        <li><strong>Nothing that needs explaining.</strong> A patchwork upper is a conversation. A tan sneaker is a shoe.</li>
+        <li><strong>No release date attached.</strong> If the reason to wear it is that it is new, it will stop being a reason.</li>
+        <li><strong>It works with trousers you already own</strong> &mdash; not the ones you would buy to go with it.</li>
+    </ul>
+    <p>A capsule is not a uniform. It is a set of pieces that do not require each other.</p>
+
+    <h2>The Four That Earn a Place</h2>
+    <p><strong>CLOT Superstar by Edison Chen, Tan.</strong> The tan colourway is the one that will still look reasonable in a wardrobe holding nothing else from CLOT. It sits between sand and brown, works with navy, grey, olive and raw denim, and reads as a plain low sneaker from across a room. That last quality is the whole test. The orange FW26 colourway fails it: the shoe arrives before you do.</p>
+    <p><strong>CLOT Gazelle by Edison Chen, Linen Khaki / Blue.</strong> Two restrained colourways, and the choice between them is the only real decision in this capsule. Take the blue if you already own a tan shoe; take the khaki if you do not. What makes the Gazelle the easier second pair is that it is a different silhouette from the Superstar, so it reads as a different shoe rather than a louder one.</p>
+    <p><strong>CLOT Track Top, Black.</strong> This is the piece that would survive if the collaboration context disappeared. Black, zip-through, worn over a shirt or under a coat, it does the work of a cardigan with less fuss. It is also the item most likely to be worn without a plan, which is the highest compliment a garment can receive in a wardrobe this small.</p>
+    <p><strong>CLOT Small Logo Capsule.</strong> The small-logo pieces are the bridge between the sneakers and the rest of your clothes. A logo you notice on the second look is texture, not a statement, and this is where the capsule becomes wearable on a Tuesday. If I were starting from nothing, this is the part I would buy first.</p>
+    <table>
+        <tr><th>Piece</th><th>Lane</th><th>Pairs with</th><th>The reason to say no</th></tr>
+        <tr><td><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=9f31a_a0MIbdNrSIxKE_a6PHiVOpFCmL1H8NNS107PAx_acaw010k2PYvLLO8wNvOHGpvMSGkgHhOqDZnJjUs45WMIT_aeUGcpLKoEjrAQ_c_c&new=https%3A%2F%2Fjuicestore.com%2F" target="_blank" rel="sponsored nofollow noopener">CLOT Superstar (Tan)</a></td><td>Shoes</td><td>Navy, grey, olive, raw denim</td><td>You already own a tan low sneaker</td></tr>
+        <tr><td>CLOT Gazelle (Linen Khaki / Blue)</td><td>Second pair</td><td>The same palette, a different shape</td><td>The first pair has not been worn out yet</td></tr>
+        <tr><td>CLOT Track Top (Black)</td><td>Soft layer</td><td>Shirt, coat, everything</td><td>You own three black zip tops</td></tr>
+        <tr><td>CLOT Small Logo Capsule</td><td>Weekly layer</td><td>Jeans, chinos, the shoes above</td><td>You are buying it because it is the cheapest way in</td></tr>
+    </table>
+
+    <h2>What I Would Not Buy</h2>
+    <p>The refusal list is the interesting half of a capsule edit, and this shelf makes it long.</p>
+    <ul>
+        <li><strong>CLOT Patchwork Superstar (Multi).</strong> Several colours in one shoe. It needs a completely plain outfit to survive, which means it wins the outfit and then has nothing to play against.</li>
+        <li><strong>CLOT x BAPE Superstar (White).</strong> It looks quiet in photographs and is not: the print is the entire point. If the print is not your reason for wanting it, you are paying collaboration money for a white sneaker.</li>
+        <li><strong>CLOT Superstar, Orange.</strong> Newness is a reason to look, not a reason to own. FW26 will be a date on a page this time next year.</li>
+        <li><strong>CLOT Qi Flow (Black, SS26).</strong> A quiet black sneaker that occupies the same slot as the pair you just chose. That is a want, not a gap.</li>
+        <li><strong>CLOT Dragon T-Shirt (Pink), CLOT FC Flower T-Shirt (Black), CLOT FC T-Shirt (White).</strong> One graphic tee is a mood; three is a collection. Pick the one whose joke you still find funny in March.</li>
+        <li><strong>CLOT Quarter Zip Up (Pink).</strong> Pink is not the problem. Duplicating the Track Top slot is. One soft layer, chosen once.</li>
+        <li><strong>CLOT Trial Shorts (Pink), CLOT Balaclava Trial Shorts (Black).</strong> Shorts for a season that lasts eight weeks where most of our readers live. The balaclava version is a silhouette joke, and jokes date faster than clothes.</li>
+        <li><strong>Mega Space Molly x CLOT Fortune, the Be@rbrick CLOTTEE set, CHAGEE x CLOT, the TEAM WANG "TEAM CLOT" drop.</strong> These are objects and events, not wardrobe. Buy them for the shelf and put them in a different budget. The moment a figure counts as clothing, the capsule stops being a capsule.</li>
+    </ul>
+    <p>None of that is a criticism of the pieces. It is a criticism of buying them in the same month.</p>
+
+    <h2>Four Pieces, One Palette, One Rule</h2>
+    <p>What holds this edit together is not a colour scheme but a rule: nothing on the list needs another item from the list to be wearable. Tan, khaki, blue and black are close enough to share a wardrobe, and none of the four asks the others for permission.</p>
+    <p>The practical version of the capsule is one pair of shoes in rotation, a second pair for when the first is wet, one soft layer, and one logo small enough to ignore. Everything else you already own. That is what separates this from a collaboration shopping list &mdash; a list where each item justifies the next one.</p>
+    <div class="note"><h4>The one-in, one-out test</h4><p>Before adding a second CLOT sneaker, name the pair it replaces. If the answer is "none, I will wear both", you are collecting. If the answer is a specific pair you have worn through, you are editing.</p></div>
+
+    <h2>Shipping, Sizes and the Price Question</h2>
+    <p>No prices here, deliberately. JUICESTORE runs an 11.11 sale, shows discount badges on the product cards and operates a loyalty programme, so any figure written into this article would be wrong by the time you read it. Check the page and treat the badge as information about the calendar, not about value.</p>
+    <p>Two shipping facts are worth knowing before you build a basket. US orders ship free above $300. Hong Kong orders ship free above HK$800, but that offer excludes sale, collaboration and special items &mdash; which, at a CLOT-first store, is most of what this article recommends. Assume you will pay shipping on a single collaboration piece, and build the basket accordingly rather than adding a sixth item to reach a threshold.</p>
+    <p>Sizing is the other reason to slow down. JUICESTORE has Hong Kong locations and official iOS and Android apps. If you are near a store, trying the sneakers on is worth more than any size chart. The "LIMITED STOCK" flag is not a reason to buy; it is a reason to know your size before you look.</p>
+
+    <h2>The One-Piece Version</h2>
+    <p>If a four-piece edit is already too much, buy the pair of shoes you would wear with everything and stop. For most readers that is <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=9f31a_a0MIbdNrSIxKE_a6PHiVOpFCmL1H8NNS107PAx_acaw010k2PYvLLO8wNvOHGpvMSGkgHhOqDZnJjUs45WMIT_aeUGcpLKoEjrAQ_c_c&new=https%3A%2F%2Fjuicestore.com%2F" target="_blank" rel="sponsored nofollow noopener">the tan Superstar</a>, because it depends least on the rest of the list. If you already own a tan sneaker, the blue Gazelle makes the same argument in a different shape.</p>
+
+    <div class="verdict">
+        <h4>Verdict</h4>
+        <div class="n"><b>8.4</b> / 10</div>
+        <p>A collaboration-heavy store edited down to four pieces. The tan Superstar and the Track Top are the ones that would stay in a wardrobe that had never heard of CLOT; the rest of the shelf is best treated as a magazine, read and enjoyed without being bought.</p>
+    </div>
+
+    <div class="pros-cons">
+        <div class="pros"><h3>Strengths</h3><ul><li>A palette that holds together</li><li>Each piece works alone</li><li>The small-logo capsule is the easy entry</li></ul></div>
+        <div class="cons"><h3>Weaknesses</h3><ul><li>Collaboration pricing on the best-known pieces</li><li>Most collaborations fall outside HK free shipping</li><li>The shelf changes monthly</li></ul></div>
+    </div>
+
+    <div class="cta">
+        <h3>Where to buy</h3>
+        <p>We link to the official JUICESTORE store only. Prices and stock are as shown on the page, not in this article.</p>
+        <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=9f31a_a0MIbdNrSIxKE_a6PHiVOpFCmL1H8NNS107PAx_acaw010k2PYvLLO8wNvOHGpvMSGkgHhOqDZnJjUs45WMIT_aeUGcpLKoEjrAQ_c_c&new=https%3A%2F%2Fjuicestore.com%2F" target="_blank" class="btn" rel="sponsored nofollow noopener">Shop the CLOT Range</a>
+    </div>
+</article>
+<div class="related">
+    <h2>Read next</h2>
+    <a href="fewer-better-clothes.html">A Case for Fewer, Better Clothes <span>Wardrobe</span></a>
+    <a href="johnnie-o-fewer-better-pieces.html">The Fewer, Better Pieces Edit: Johnnie-O <span>Wardrobe</span></a>
+    <a href="quiet-tech-worth-owning.html">Quiet Tech Worth Owning <span>Technology</span></a>
+</div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Nordfield</h4>
+                <p>Considered, independent reviews for modern living. Written in Konstanz, read around the world.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Workspace</a>
+                <a href="../index.html#reads">Wardrobe</a>
+                <a href="../index.html#reads">Technology</a>
+                <a href="../index.html#reads">Living</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Nordfield. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

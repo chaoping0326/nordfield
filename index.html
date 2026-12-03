@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nordfield | Considered Reviews for Modern Living</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F4F4F2;
+            --paper:#FFFFFF;
+            --ink:#141414;
+            --grey:#82827C;
+            --line:#DADAD4;
+            --accent:#E4342A;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body { font-family:'Inter',sans-serif; font-weight:400; background:var(--bg); color:var(--ink); line-height:1.65; }
+        h1,h2,h3,h4 { font-family:'Space Grotesk',sans-serif; font-weight:500; line-height:1.08; letter-spacing:-0.02em; }
+        a { color:inherit; }
+        .container { max-width:1240px; margin:0 auto; padding:0 40px; }
+        .eyebrow { font-family:'Space Grotesk',sans-serif; font-size:12px; font-weight:600; letter-spacing:.18em; text-transform:uppercase; color:var(--grey); }
+
+        header { border-bottom:1px solid var(--line); background:rgba(244,244,242,.92); backdrop-filter:blur(8px); position:sticky; top:0; z-index:99; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:84px; }
+        .logo { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:22px; letter-spacing:-0.03em; text-decoration:none; }
+        .logo span { color:var(--accent); }
+        .nav-links a { font-family:'Space Grotesk',sans-serif; font-size:13px; font-weight:500; letter-spacing:.04em; text-transform:uppercase; text-decoration:none; margin-left:34px; padding-bottom:4px; border-bottom:1px solid transparent; transition:.2s; }
+        .nav-links a:hover { border-color:var(--ink); }
+
+        /* Hero */
+        .hero { border-bottom:1px solid var(--line); }
+        .hero-grid { display:grid; grid-template-columns:1.4fr 1fr; gap:60px; padding:100px 0 90px; align-items:end; }
+        .hero h1 { font-size:76px; font-weight:500; letter-spacing:-0.04em; }
+        .hero h1 em { font-style:normal; color:var(--accent); }
+        .hero .meta { border-left:1px solid var(--line); padding-left:32px; }
+        .hero .meta p { color:var(--grey); font-size:16px; margin:18px 0 30px; }
+        .hero .idx { font-family:'Space Grotesk',sans-serif; font-size:13px; color:var(--grey); letter-spacing:.1em; }
+        .link { font-family:'Space Grotesk',sans-serif; font-size:14px; font-weight:500; text-decoration:none; border-bottom:1px solid var(--ink); padding-bottom:2px; }
+        .link:hover { color:var(--accent); border-color:var(--accent); }
+
+        section { padding:80px 0; }
+        .sec-top { display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid var(--ink); padding-bottom:16px; margin-bottom:44px; }
+        .sec-top h2 { font-size:30px; }
+        .sec-top .eyebrow { }
+
+        /* Categories grid */
+        .cats { display:grid; grid-template-columns:repeat(4,1fr); gap:0; }
+        .cat { padding:32px 30px 36px; border-right:1px solid var(--line); }
+        .cat:last-child { border-right:none; }
+        .cat .n { font-family:'Space Grotesk',sans-serif; font-size:13px; color:var(--accent); letter-spacing:.1em; }
+        .cat h3 { font-size:22px; margin:16px 0 10px; }
+        .cat p { color:var(--grey); font-size:14.5px; }
+
+        /* Article list */
+        .list { border-top:1px solid var(--ink); }
+        .row { display:grid; grid-template-columns:80px 1fr 1.1fr 120px; gap:34px; align-items:baseline; padding:32px 0; border-bottom:1px solid var(--line); text-decoration:none; transition:.25s; }
+        .row:hover { padding-left:12px; }
+        .row:hover h3 { color:var(--accent); }
+        .row .no { font-family:'Space Grotesk',sans-serif; font-size:14px; color:var(--grey); }
+        .row h3 { font-size:25px; transition:.25s; }
+        .row p { color:var(--grey); font-size:15px; }
+        .row .tag { font-family:'Space Grotesk',sans-serif; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--grey); text-align:right; }
+
+        /* Principle block */
+        .principle { background:var(--paper); border:1px solid var(--line); padding:70px; }
+        .principle .eyebrow { display:block; margin-bottom:22px; }
+        .principle h2 { font-size:38px; max-width:760px; margin-bottom:26px; }
+        .principle p { color:var(--grey); font-size:17px; max-width:660px; margin-bottom:14px; }
+
+        /* Stats */
+        .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:0; border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); }
+        .stat { padding:40px 30px; border-right:1px solid var(--line); }
+        .stat:last-child { border-right:none; }
+        .stat .k { font-family:'Space Grotesk',sans-serif; font-size:44px; font-weight:500; letter-spacing:-0.03em; }
+        .stat .l { font-size:14px; color:var(--grey); margin-top:8px; }
+
+        /* Newsletter */
+        .sub { display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center; padding:80px 0; }
+        .sub h2 { font-size:36px; margin-bottom:14px; }
+        .sub p { color:var(--grey); font-size:16px; }
+        .sub-form { display:flex; border-bottom:1px solid var(--ink); }
+        .sub-form input { flex:1; border:none; background:transparent; padding:16px 0; font-family:'Inter',sans-serif; font-size:16px; outline:none; }
+        .sub-form button { border:none; background:transparent; font-family:'Space Grotesk',sans-serif; font-size:14px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; cursor:pointer; padding:0 8px; transition:.2s; }
+        .sub-form button:hover { color:var(--accent); }
+
+        footer { border-top:1px solid var(--ink); padding:56px 0 32px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:44px; }
+        .foot-col h4 { font-family:'Space Grotesk',sans-serif; font-size:13px; letter-spacing:.1em; text-transform:uppercase; margin-bottom:18px; }
+        .foot-col p { color:var(--grey); font-size:14.5px; max-width:320px; }
+        .foot-col a { display:block; text-decoration:none; color:var(--grey); font-size:14.5px; margin-bottom:10px; transition:.2s; }
+        .foot-col a:hover { color:var(--ink); }
+        .copyright { color:var(--grey); font-size:13px; border-top:1px solid var(--line); padding-top:24px; }
+
+        @media(max-width:992px) {
+            .container { padding:0 24px; }
+            .hero-grid { grid-template-columns:1fr; gap:36px; padding:64px 0; }
+            .hero h1 { font-size:50px; }
+            .hero .meta { border-left:none; padding-left:0; border-top:1px solid var(--line); padding-top:26px; }
+            .cats { grid-template-columns:1fr 1fr; }
+            .cat:nth-child(2) { border-right:none; }
+            .cat { border-bottom:1px solid var(--line); }
+            .row { grid-template-columns:50px 1fr; gap:18px; }
+            .row p, .row .tag { display:none; }
+            .stats { grid-template-columns:1fr 1fr; }
+            .stat:nth-child(2){ border-right:none; }
+            .stat:nth-child(1),.stat:nth-child(2){ border-bottom:1px solid var(--line); }
+            .sub, .principle { grid-template-columns:1fr; }
+            .principle { padding:40px; }
+            .foot-grid { grid-template-columns:1fr 1fr; }
+            .nav-links { display:none; }
+        }
+        @media(max-width:560px) {
+            .hero h1 { font-size:38px; }
+            .cats { grid-template-columns:1fr; }
+            .cat { border-right:none; }
+            .stats { grid-template-columns:1fr; }
+            .stat { border-right:none; border-bottom:1px solid var(--line); }
+            .foot-grid { grid-template-columns:1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="#" class="logo">Nord<span>field</span></a>
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#reads">Reviews</a>
+            <a href="#about">About</a>
+            <a href="#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero" id="home">
+    <div class="container hero-grid">
+        <div>
+            <span class="eyebrow">Est. Konstanz &middot; Independent since 2017</span>
+            <h1>Fewer things, <em>chosen well.</em></h1>
+        </div>
+        <div class="meta">
+            <span class="idx">01 &mdash; Editorial</span>
+            <p>We review objects built to last and quietly improve daily life. No hype, no countdowns, no loud colours.</p>
+            <a href="#reads" class="link">Read the reviews</a>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <div class="sec-top">
+            <h2>Categories</h2>
+            <span class="eyebrow">Four disciplines</span>
+        </div>
+        <div class="cats">
+            <div class="cat">
+                <div class="n">01</div>
+                <h3>Workspace</h3>
+                <p>Desks, chairs and tools for focused work.</p>
+            </div>
+            <div class="cat">
+                <div class="n">02</div>
+                <h3>Wardrobe</h3>
+                <p>Clothing designed to be worn for a decade.</p>
+            </div>
+            <div class="cat">
+                <div class="n">03</div>
+                <h3>Technology</h3>
+                <p>Devices that respect your attention.</p>
+            </div>
+            <div class="cat">
+                <div class="n">04</div>
+                <h3>Living</h3>
+                <p>Lighting, storage and calm home essentials.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="reads">
+    <div class="container">
+        <div class="sec-top">
+            <h2>Latest reviews</h2>
+            <span class="eyebrow">Updated weekly</span>
+        </div>
+        <div class="list">
+            <a href="articles/clot-capsule-streetwear-minimal.html" class="row">
+                <span class="no">01</span>
+                <h3>CLOT, Edited Down: Four Pieces for a Quiet Wardrobe</h3>
+                <p>Which four pieces from JUICESTORE survive a minimal wardrobe, and which to leave on the shelf.</p>
+                <span class="tag">Wardrobe<br>7 Nov 2026</span>
+            </a>
+            <a href="articles/johnnie-o-fewer-better-pieces.html" class="row">
+                <span class="no">02</span>
+                <h3>The Fewer, Better Pieces Edit: Johnnie-O</h3>
+                <p>Four Johnnie-O pieces that replace a season of clothes, and the ones we would not buy.</p>
+                <span class="tag">Wardrobe<br>31 Oct 2026</span>
+            </a>
+            <a href="articles/keeper-security-one-vault-minimal.html" class="row">
+                <span class="no">03</span>
+                <h3>The One-Vault Rule: What Keeper Lets You Delete</h3>
+                <p>One vault for five kinds of secret, and the duplicate tools it lets you switch off.</p>
+                <span class="tag">Technology<br>25 Oct 2026</span>
+            </a><a href="articles/katieloxton-lifestyle-considered.html" class="row">
+                <span class="no">04</span>
+                <h3>Katie Loxton Bags and Avora Cases: What to Buy in 2026</h3>
+                <p>Katie Loxton's Avora hard-shell suitcases, Madison bags and gift pieces at real prices, plus the £40 delivery line that changes the order.</p>
+                <span class="tag">Technology<br>30 November 2026</span>
+            </a>
+<a href="articles/citadium-lifestyle-considered.html" class="row">
+                <span class="no">05</span>
+                <h3>Citadium : composer une tenue d'hiver streetwear par budget</h3>
+                <p>Doudoune à 530 € ou 200 €, sneakers à 180 €, bonnet à 50 € : comment répartir un budget streetwear chez Citadium et quelles pièces acheter en promo.</p>
+                <span class="tag">Technology<br>28 November 2026</span>
+            </a>
+<a href="articles/lg-lifestyle-considered-4.html" class="row">
+                <span class="no">06</span>
+                <h3>LG 台灣線上商店選購指南：先換廚房還是先換電視？五大分類的換機順序與配送退換重點</h3>
+                <p>換家電不要先買電視。LG 台灣線上商店把家電分成廚房、洗衣、電視與音響、筆電螢幕、吸塵與空調五大類，先量好放置空間、搬運動線與電梯尺寸，再依免費配送與 14 天退換條件排出換機順序，適合正準備整戶換機、又不想買錯順序的家庭參考。下單前請再確認最新活動與條件。</p>
+                <span class="tag">Technology<br>26 November 2026</span>
+            </a>
+<a href="articles/buybigjoe-lifestyle-considered.html" class="row">
+                <span class="no">07</span>
+                <h3>Big Joe Bean Bags: Measure the Floor Before the Cover</h3>
+                <p>A Big Joe is bought by footprint: 5, 7 or 8 feet decides the room, the cover decides the room it suits. Sizes, covers and prices in one order.</p>
+                <span class="tag">Technology<br>24 November 2026</span>
+            </a>
+<a href="articles/fresh-lifestyle-considered.html" class="row">
+                <span class="no">08</span>
+                <h3>Fresh Gift Sets: Buying by Rating Count and Shipping Deadline</h3>
+                <p>How to choose fresh holiday gift sets: reading rating counts as evidence, matching sets to recipients, when jumbo sizes make sense, December shipping </p>
+                <span class="tag">Technology<br>22 November 2026</span>
+            </a>
+<a href="articles/helmutlang-lifestyle-considered.html" class="row">
+                <span class="no">09</span>
+                <h3>Helmut Lang: Buy the Wardrobe, Not the Lookbook</h3>
+                <p>Helmut Lang runs two doors at once: the Resort 2026 story and a permanent Wardrobe and denim system. The second door is where a first purchase belongs</p>
+                <span class="tag">Technology<br>20 November 2026</span>
+            </a>
+<a href="articles/nuby-lifestyle-considered.html" class="row">
+                <span class="no">10</span>
+                <h3>Nuby UK: Building a Feeding Routine Without Overbuying</h3>
+                <p>Which Nuby UK feeding pieces earn their place, how the RapidCool system fits together, and where the bundles and play sets are worth the money.</p>
+                <span class="tag">Technology<br>18 November 2026</span>
+            </a>
+<a href="articles/privatesportshop-sportswear-considered.html" class="row">
+                <span class="no">11</span>
+                <h3>Private Sport Shop: taglia e lotto, come comprare bene</h3>
+                <p>Come leggere un outlet sportivo a rotazione: scegliere la taglia prima che il lotto finisca, capire «termina a breve» e cosa conviene prendere subito.</p>
+                <span class="tag">Technology<br>16 November 2026</span>
+            </a>
+<a href="articles/nz-lifestyle-considered.html" class="row">
+                <span class="no">12</span>
+                <h3>L'Occitane New Zealand: Care Steps, Refills and Gift Sets</h3>
+                <p>Shop nz.loccitane.com by care step: cleansing, body, face, hands and fragrance, where eco-refills cut the long-run cost, and which gift sets earn thei</p>
+                <span class="tag">Technology<br>14 November 2026</span>
+            </a>
+<a href="articles/mova-lifestyle-considered.html" class="row">
+                <span class="no">13</span>
+                <h3>MOVA Black Friday: Saugroboter, Mäher und Zubehör</h3>
+                <p>Bis zu 700 € Rabatt bei MOVA: welcher Saugroboter zu welchem Boden passt, wann sich ein Mähroboter lohnt und wie der Zubehör-Deal für 1 € zu rechnen i</p>
+                <span class="tag">Technology<br>12 November 2026</span>
+            </a>
+<a href="articles/olaplex-uk-considered.html" class="row">
+                <span class="no">14</span>
+                <h3>OLAPLEX UK: Pick the Steps by How Damaged Your Hair Is</h3>
+                <p>Five numbered steps, not one routine. A level-by-level guide: which bottles dry hair needs, which heat-damaged hair does, and when a litre pays off.</p>
+                <span class="tag">Technology<br>10 November 2026</span>
+            </a>
+<a href="articles/drivalia-lifestyle-considered.html" class="row">
+                <span class="no">15</span>
+                <h3>Drivalia: What All-Inclusive Car Hire Should Cover</h3>
+                <p>How to book Drivalia car hire without surprises: what to verify in an all-inclusive rate, where the 15% and 20% codes apply, and what to check before </p>
+                <span class="tag">Technology<br>8 November 2026</span>
+            </a>
+<a href="articles/aromatherapyassociates-lifestyle-considered.html" class="row">
+                <span class="no">16</span>
+                <h3>Aromatherapy Associates: Building a Ritual, Not a Basket</h3>
+                <p>A guide to shopping Aromatherapy Associates: which bath and shower oils justify the price, how the atomiser works, and how the $150 gift threshold wor</p>
+                <span class="tag">Technology<br>6 November 2026</span>
+            </a>
+<a href="articles/santosstore-fashion-considered.html" class="row">
+                <span class="no">17</span>
+                <h3>Camisa personalizada: nome, número, prazo e troca</h3>
+                <p>Nome e número mudam o pedido, o prazo e a política de troca. O que conferir na ficha, como ler licenciamento e por que o tamanho vem antes.</p>
+                <span class="tag">Technology<br>4 November 2026</span>
+            </a>
+<a href="articles/bbcicecream-lifestyle-considered.html" class="row">
+                <span class="no">18</span>
+                <h3>BBC ICECREAM US: Sizing the Pokémon Drop, Piece by Piece</h3>
+                <p>A $70 tee and a $190 hoodie in one drop are cut for different bodies. How to read the cut, the collab and the $200 shipping line before you size anyth</p>
+                <span class="tag">Technology<br>16 November 2026</span>
+            </a>
+<a href="articles/525america-lifestyle-considered.html" class="row">
+                <span class="no">19</span>
+                <h3>525 America: Layer the Winter Knits in the Right Order</h3>
+                <p>A buying order for 525 America knitwear: which pullover, cardigan and cashmere piece to start with, how the Fair Isle pieces differ, and what to skip.</p>
+                <span class="tag">Technology<br>15 November 2026</span>
+            </a>
+<a href="articles/abchome-home-considered.html" class="row">
+                <span class="no">20</span>
+                <h3>ABC Carpet &amp; Home: Build a Room Around the Sale Tiers</h3>
+                <p>A practical route through ABC Carpet &amp; Home: how the Buy More, Save More tiers work, which categories to start with, and what to add to reach the next</p>
+                <span class="tag">Technology<br>13 November 2026</span>
+            </a>
+<a href="articles/airasia-travel-considered.html" class="row">
+                <span class="no">21</span>
+                <h3>AirAsia MOVE: Cara Menempah Penerbangan, Hotel dan SNAP</h3>
+                <p>Panduan praktikal menempah di AirAsia MOVE: medan carian yang mudah terlepas pandang, had bagasi kabin 7kg, pindaan tarikh, ZONEUP dan tambahan yang b</p>
+                <span class="tag">Technology<br>1 November 2026</span>
+            </a>
+<a href="articles/alexanderwang-lifestyle-considered-5.html" class="row">
+                <span class="no">22</span>
+                <h3>Alexander Wang Australia: Reading the Range by Hemline, Not Category</h3>
+                <p>Choose the Location selector, then read the range by hemline: cropped tailoring, drape pieces and single-piece dresses, at the prices the page lists.</p>
+                <span class="tag">Technology<br>9 November 2026</span>
+            </a>
+<a href="articles/alexanderwang-lifestyle-considered-6.html" class="row">
+                <span class="no">23</span>
+                <h3>Alexander Wang: erst die Preisstufe lesen, dann das Teil</h3>
+                <p>Wie man die Alexander-Wang-Kollektion über Preisgruppen liest: Crystal Beltloop als Set, Denim als Einstieg und drei Anker, die alles tragen.</p>
+                <span class="tag">Technology<br>7 November 2026</span>
+            </a>
+<a href="articles/alexanderwang-lifestyle-considered-7.html" class="row">
+                <span class="no">24</span>
+                <h3>Alexander Wang : acheter la pièce qui en remplace deux</h3>
+                <p>Blazer court, robe-blazer, jean à boucles cristal : comment trier le catalogue Alexander Wang selon ce que chaque pièce remplace, et dans quel ordre a</p>
+                <span class="tag">Technology<br>5 November 2026</span>
+            </a>
+<a href="articles/alexanderwang-lifestyle-considered-8.html" class="row">
+                <span class="no">25</span>
+                <h3>Alexander Wang: Read the Shape Families Before the Product Names</h3>
+                <p>One belt loop, three shape families. Which tailoring pieces to buy as a pair, why the cami unlocks the drape, and how to check a cropped hem before yo</p>
+                <span class="tag">Technology<br>3 November 2026</span>
+            </a>
+<a href="articles/aqara-lifestyle-considered.html" class="row">
+                <span class="no">26</span>
+                <h3>Aqara: Buy the Hub Before the Lock, Then Add One Camera</h3>
+                <p>Hub M3 at $159.99, Smart Lock U400 at $269.99, a wired doorbell at $99.99. The build order that keeps a smart home working, and what to leave for late</p>
+                <span class="tag">Technology<br>1 November 2026</span>
+            </a>
+<a href="articles/benbridge-lifestyle-considered.html" class="row">
+                <span class="no">27</span>
+                <h3>Ben Bridge: How to Use a Jeweler's Appointment Properly</h3>
+                <p>A jeweler that has called itself your personal jeweler since 1912 is selling a conversation, not a catalogue. What to decide before you go, and what t</p>
+                <span class="tag">Technology<br>30 October 2026</span>
+            </a>
+<a href="articles/bluettipower-lifestyle-considered.html" class="row">
+                <span class="no">28</span>
+                <h3>BLUETTI US: Base Unit First, Expansion Battery Second</h3>
+                <p>The US store sells three stations, not fourteen products. How to read the Apex and Elite tiers by watts and watt-hours, and when the TT-30 and 50A kit</p>
+                <span class="tag">Technology<br>28 October 2026</span>
+            </a>
+<a href="articles/brownsfashion-fashion-considered.html" class="row">
+                <span class="no">29</span>
+                <h3>Browns: Order From Abroad Without Guessing</h3>
+                <p>Worldwide delivery, but taxes and shipping are calculated at checkout. Read the bag total, order once, and use the free returns page before you commit</p>
+                <span class="tag">Technology<br>26 October 2026</span>
+            </a>
+<a href="articles/cravot-lifestyle-considered.html" class="row">
+                <span class="no">30</span>
+                <h3>Cravot hitch racks: choose by bike count, not price</h3>
+                <p>Cravot lists four hitch racks from $249 to $479 plus a repair stand. How to choose between the CyberRack E1, the folding MagRack X2 MAX and the discou</p>
+                <span class="tag">Technology<br>24 October 2026</span>
+            </a>
+<a href="articles/dyucycle-cycling-considered.html" class="row">
+                <span class="no">31</span>
+                <h3>DYU e-bikes: folding, mini or all-terrain?</h3>
+                <p>DYU lists seven e-bikes from €250 to €899. How to choose between a 14-inch folder, a 20-inch folder and the all-terrain M20, and what the page leaves </p>
+                <span class="tag">Technology<br>22 October 2026</span>
+            </a>
+<a href="articles/dyucycle-cycling-considered-2.html" class="row">
+                <span class="no">32</span>
+                <h3>DYU UK Black Friday: what the crossed-out prices mean</h3>
+                <p>Three DYU UK models carry a higher reference price: £359 against £549, £499 against £799, £799 against £1,399. Which savings are real, where to look t</p>
+                <span class="tag">Technology<br>20 October 2026</span>
+            </a>
+<a href="articles/dyucycle-cycling-considered-3.html" class="row">
+                <span class="no">33</span>
+                <h3>DYU USA: a BMX, a wagon and three folders</h3>
+                <p>The DYU US range includes an electric wagon with a 772 lb load rating. What each shape is for, what the specs say, and how 24-month 0% APR changes it.</p>
+                <span class="tag">Technology<br>18 October 2026</span>
+            </a>
+<a href="articles/endnote-software-considered-2.html" class="row">
+                <span class="no">34</span>
+                <h3>EndNote has no price on its front page. Start here instead</h3>
+                <p>EndNote routes individuals, universities and government teams through three different doors, and the home page shows no price. How to pick the right o</p>
+                <span class="tag">Technology<br>16 October 2026</span>
+            </a>
+<a href="articles/endurance-store-fashion-considered.html" class="row">
+                <span class="no">35</span>
+                <h3>Route ou trail : composer son quiver chez Endurance Store</h3>
+                <p>Chaussures de route et de trail, de 150 € à 250 € : comment lire le catalogue d'Endurance Store, quels modèles pour quel usage et où placer son budget</p>
+                <span class="tag">Technology<br>14 October 2026</span>
+            </a>
+<a href="articles/fytoo-eyewear-considered.html" class="row">
+                <span class="no">36</span>
+                <h3>Fytoo: Build a Two-Pair Rotation Instead of One Pair</h3>
+                <p>Why a second pair costs less than it looks, how the free-shipping threshold changes the basket, and what the 30-day window really covers.</p>
+                <span class="tag">Technology<br>12 October 2026</span>
+            </a>
+<a href="articles/g-star-lifestyle-considered.html" class="row">
+                <span class="no">37</span>
+                <h3>G-Star Raw Denim: Sizing Your First Pair Without Regret</h3>
+                <p>What raw denim does in the first month, how the five fits differ, and which pair to buy first if you have never worn unwashed jeans.</p>
+                <span class="tag">Technology<br>10 October 2026</span>
+            </a>
+<a href="articles/gusto-lifestyle-considered.html" class="row">
+                <span class="no">38</span>
+                <h3>Gusto: When Payroll Deserves to Leave the Spreadsheet</h3>
+                <p>The signals that a homemade payroll has stopped working, the files to assemble before switching, and how to compare tiers without being sold the top o</p>
+                <span class="tag">Technology<br>8 October 2026</span>
+            </a>
+<a href="articles/cn-fashion-considered.html" class="row">
+                <span class="no">39</span>
+                <h3>ITESHOP: how to shop a multi-brand store without guessing</h3>
+                <p>A checklist for a store you have not ordered from: read the sizing chart, the return window and the stock status on the site itself before you commit.</p>
+                <span class="tag">Technology<br>6 October 2026</span>
+            </a>
+<a href="articles/jinchanhome-home-considered.html" class="row">
+                <span class="no">40</span>
+                <h3>Curtains by Room: What to Buy First at Jinchan Home</h3>
+                <p>Floral linen-blend pairs sit in a narrow $67–$76 band here, so the decision is not price. A room-by-room order for curtains, valances, shower curtains</p>
+                <span class="tag">Technology<br>4 October 2026</span>
+            </a>
+<a href="articles/kettler-lifestyle-considered.html" class="row">
+                <span class="no">41</span>
+                <h3>Kettler Garden Sets: Buy the Cover With the Sofa</h3>
+                <p>A £1,799 lounge set and a £40 cover belong in the same order. How to size a Kettler dining or corner set, and why the model-specific cover decides the</p>
+                <span class="tag">Technology<br>2 October 2026</span>
+            </a>
+<a href="articles/klook-travel-considered.html" class="row">
+                <span class="no">42</span>
+                <h3>Klook 欧洲站：多国行程的先后顺序，比票价更影响体验</h3>
+                <p>多国欧洲行程怎么排：火车还是飞机、跨境票怎么用、货币与语言设置、住宿与门票的绑定，以及哪些票该早订、哪些可以落地之后再买。</p>
+                <span class="tag">Technology<br>30 September 2026</span>
+            </a>
+<a href="articles/klook-travel-considered-2.html" class="row">
+                <span class="no">43</span>
+                <h3>Klook Hong Kong: Booking a Compact City Without Collisions</h3>
+                <p>In a city where everything is twenty minutes apart, the risk is not distance but overlap. How to sequence Hong Kong tickets, passes and timed entries </p>
+                <span class="tag">Technology<br>28 September 2026</span>
+            </a>
+<a href="articles/lg-lifestyle-considered.html" class="row">
+                <span class="no">44</span>
+                <h3>LG 家电换新指南：厨房、洗衣、影音、电脑、清洁与空调五条线，先换哪一件最划算？</h3>
+                <p>LG 官网把品类分成厨房、洗衣、影音、电脑与清洁空调五条线。这份指南按使用频率排出换新顺序，说明空净套装与指定滤网各 10% 折扣该怎么算，免费配送、14 天退货和专家咨询在什么情况下才值得用，以及大促期间哪些促销应该直接跳过，看完再下单。</p>
+                <span class="tag">Technology<br>1 November 2026</span>
+            </a>
+<a href="articles/lg-lifestyle-considered-2.html" class="row">
+                <span class="no">45</span>
+                <h3>LG Singapore: Shopping the Deals Page Room by Room</h3>
+                <p>LG Singapore groups its deals by room rather than by product, so the order you shop the six sections in decides what the final basket costs.</p>
+                <span class="tag">Technology<br>1 November 2026</span>
+            </a>
+<a href="articles/lg-lifestyle-considered-3.html" class="row">
+                <span class="no">46</span>
+                <h3>LG ไทย: จัดงบก้อนเดียวให้ครบทั้งบ้านอย่างมีลำดับ</h3>
+                <p>มีงบก้อนเดียวแต่ต้องซื้อหลายอย่าง วิธีที่ได้ผลคือแบ่งงบเป็นสามก้อนตามห้อง แล้วใช้คำแนะนำฟรีของ LG กับเงื่อนไขส่งฟรีช่วยตัดสินใจ</p>
+                <span class="tag">Technology<br>1 November 2026</span>
+            </a>
+<a href="articles/miofive-lifestyle-considered.html" class="row">
+                <span class="no">47</span>
+                <h3>Miofive dash cams: buy the install, not the camera</h3>
+                <p>Three S1 dash cams with the camera prices held back and every accessory priced: which Miofive extras change how the footage turns out.</p>
+                <span class="tag">Technology<br>20 September 2026</span>
+            </a>
+<a href="articles/misfitsmarket-lifestyle-considered.html" class="row">
+                <span class="no">48</span>
+                <h3>Misfits Market: building a first grocery box that lasts</h3>
+                <p>Commitment-free organic grocery delivery sounds simple until the first order rots. How to split produce, pasta and small-maker finds across a week.</p>
+                <span class="tag">Technology<br>18 September 2026</span>
+            </a>
+<a href="articles/mpb-lifestyle-considered.html" class="row">
+                <span class="no">49</span>
+                <h3>MPB: buy, sell or trade is three different decisions</h3>
+                <p>The page offers three routes into the same catalogue: buy a listed item, sell your own, or trade it against a purchase. Choosing the right one is the </p>
+                <span class="tag">Technology<br>16 September 2026</span>
+            </a>
+<a href="articles/normakamali-lifestyle-considered.html" class="row">
+                <span class="no">50</span>
+                <h3>Norma Kamali: two gowns, one name, a $160 gap</h3>
+                <p>The Diana Gown is listed at $140 and the strapless version at $300. How to read the price ladder of the label before you buy a single piece.</p>
+                <span class="tag">Technology<br>14 September 2026</span>
+            </a>
+<a href="articles/northsails-sportswear-considered-2.html" class="row">
+                <span class="no">51</span>
+                <h3>North Sails : le panier se calcule en deux moitiés</h3>
+                <p>Jusqu'à 30 % sur l'apparel, 10 % fermes sur les One Design Sails : pourquoi ces deux chiffres ne se calculent pas dans le même panier.</p>
+                <span class="tag">Technology<br>12 September 2026</span>
+            </a>
+<a href="articles/northsails-sportswear-considered-3.html" class="row">
+                <span class="no">52</span>
+                <h3>North Sails: cuándo comprar velas y cuándo ropa</h3>
+                <p>Las velas One Design tienen un 10% fijo y envío gratis; la ropa, hasta un 30%. Por qué son dos compras distintas y en qué orden hacerlas.</p>
+                <span class="tag">Technology<br>10 September 2026</span>
+            </a>
+<a href="articles/northsails-sportswear-considered-4.html" class="row">
+                <span class="no">53</span>
+                <h3>North Sails: da dove entrare nel sito, in che ordine</h3>
+                <p>Tre mondi, due blocchi trending e un selettore di paese: come orientarsi nella home di North Sails senza comprare la vetrina sbagliata.</p>
+                <span class="tag">Technology<br>8 September 2026</span>
+            </a>
+<a href="articles/northsails-sportswear-considered-5.html" class="row">
+                <span class="no">54</span>
+                <h3>North Sails UK: what to buy first for a sailing winter</h3>
+                <p>Apparel, sailing gear and One Design sails sit in one sale but behave differently. A buying order for a UK winter, from outer layer to sail.</p>
+                <span class="tag">Technology<br>6 September 2026</span>
+            </a>
+<a href="articles/global-lifestyle-considered.html" class="row">
+                <span class="no">55</span>
+                <h3>Olive Young グローバル版の買い方：通貨・配送先・セット・クーポンの順番</h3>
+                <p>global.oliveyoung.comで失敗しないための実践ガイド。配送先と通貨の設定を先に決め、セットと単品を選び分け、4日間フラッシュセールとアプリ配布の15ドルOFFクーポンをどう使い分けるかを、実際の商品と価格を例に整理します。</p>
+                <span class="tag">Technology<br>4 September 2026</span>
+            </a>
+<a href="articles/philips-lifestyle-considered.html" class="row">
+                <span class="no">56</span>
+                <h3>Philips Österreich: Welches Gerät zuerst, und was der Preis verschweigt</h3>
+                <p>Zahnbürste, Rasierer, Lumea oder Milchpumpe: wie Sie bei Philips.at nach Nutzungshäufigkeit kaufen, Versandkosten sparen und die Rückgabe nutzen.</p>
+                <span class="tag">Technology<br>1 November 2026</span>
+            </a>
+<a href="articles/philips-lifestyle-considered-2.html" class="row">
+                <span class="no">57</span>
+                <h3>Philips.at: Bad, Schlafzimmer, Küche – in welcher Reihenfolge kaufen</h3>
+                <p>Zahnbürste, Lumea und Haushaltsgeräte bei Philips Österreich: welche Reihenfolge sich rechnet, was 45 Tage Rückgabe und 40 Euro Versandgrenze bedeuten</p>
+                <span class="tag">Technology<br>1 November 2026</span>
+            </a>
+<a href="articles/philips-lifestyle-considered-3.html" class="row">
+                <span class="no">58</span>
+                <h3>Philips.ch: 60 Tage Rückgabe als eigentliches Kaufargument</h3>
+                <p>Philips Schweiz ohne Preise auf der Startseite, aber mit 60 Tagen Rückgabe und Versand ab 40 CHF: warum das Rückgabefenster die Auswahl entscheidet.</p>
+                <span class="tag">Technology<br>1 November 2026</span>
+            </a>
+<a href="articles/philips-lifestyle-considered-4.html" class="row">
+                <span class="no">59</span>
+                <h3>Philips.de: zwei Jahre Garantie und was danach wirklich kostet</h3>
+                <p>Philips Deutschland mit 2 Jahren Garantie, 45 Tagen Rückgabe und Versand ab 40 Euro: welche Folgekosten bei Zahnbürste, Lumea und Milchpumpe zählen.</p>
+                <span class="tag">Technology<br>1 November 2026</span>
+            </a>
+<a href="articles/philips-lifestyle-considered-5.html" class="row">
+                <span class="no">60</span>
+                <h3>Philips España: la afeitadora primero y el 40 % después</h3>
+                <p>Cómo comprar en philips.es sin dejarse llevar por el descuento: la afeitadora i9000 con SkinIQ Pro, el DiamondClean y lo que la página no dice.</p>
+                <span class="tag">Technology<br>1 November 2026</span>
+            </a>
+<a href="articles/philips-lifestyle-considered-6.html" class="row">
+                <span class="no">61</span>
+                <h3>Prima la lista: come non spendere troppo su philips.it</h3>
+                <p>Una lista scritta prima del Black Friday vale più di qualsiasi sconto: cosa chiedere alla pagina, dove sta la garanzia legale e perché il 40% non è un</p>
+                <span class="tag">Technology<br>1 November 2026</span>
+            </a>
+<a href="articles/philips-lifestyle-considered-7.html" class="row">
+                <span class="no">62</span>
+                <h3>Philips Sweden: 100 kronor, 40 percent and what is left out</h3>
+                <p>The Swedish Philips store is the leanest of the group: 100 kr off a first order, up to 40% on household products, Klarna, and no shipping or return te</p>
+                <span class="tag">Technology<br>1 November 2026</span>
+            </a>
+<a href="articles/philips-lifestyle-considered-8.html" class="row">
+                <span class="no">63</span>
+                <h3>Philips UK: the 45-day window beats the Black Friday discount</h3>
+                <p>Philips.co.uk combines a 45-day return with a two-year warranty and £10 off a first order: how to use the window, the £47.99 entry price and a type G </p>
+                <span class="tag">Technology<br>1 November 2026</span>
+            </a>
+<a href="articles/polkaudio-lifestyle-considered.html" class="row">
+                <span class="no">64</span>
+                <h3>Polk Audio sound bars: build the system in the right order</h3>
+                <p>A sound bar is a system, not a single box: how to sequence bar, subwoofer and rears, what the Magnifi 20% offer covers, and why the 30-day trial matte</p>
+                <span class="tag">Technology<br>17 August 2026</span>
+            </a>
+<a href="articles/reebok-footwear-considered.html" class="row">
+                <span class="no">65</span>
+                <h3>ريبوك الإمارات: اقرأ الخصم الحقيقي قبل أن تدفع</h3>
+                <p>كيف تفرّق في متجر ريبوك الإمارات بين خصم 58٪ على Club C 85 وسعر كامل على Nano X5 Edge، وكيف تصل سلة التسوق إلى حد التوصيل المجاني.</p>
+                <span class="tag">Technology<br>15 August 2026</span>
+            </a>
+<a href="articles/scarletdarkness-automotive-considered.html" class="row">
+                <span class="no">66</span>
+                <h3>Scarlet Darkness: buying a corset dress by its bones</h3>
+                <p>Boning, lacing and the discount tiers that actually save money: how to choose a corset dress at Scarlet Darkness without guessing your size twice.</p>
+                <span class="tag">Technology<br>13 August 2026</span>
+            </a>
+<a href="articles/sodastream-lifestyle-considered.html" class="row">
+                <span class="no">67</span>
+                <h3>Sodastream Italia: scegliere il gasatore giusto senza pagare due volte</h3>
+                <p>I gasatori in pagina vanno da 49,90 € a 169,90 €, ma il prezzo vero è la ricarica. Come leggere Value Pack, MegaPack e le famiglie Terra, Duo e Fresh.</p>
+                <span class="tag">Technology<br>11 August 2026</span>
+            </a>
+<a href="articles/splits59-sportswear-considered.html" class="row">
+                <span class="no">68</span>
+                <h3>Splits59: Airweight, Supplex or French Terry — choose the fabric first</h3>
+                <p>Splits59 sells the same legging in three fabrics at three prices: how to tell Airweight from Supplex and French Terry, and how to read the sale tiles.</p>
+                <span class="tag">Technology<br>9 August 2026</span>
+            </a>
+<a href="articles/xtool-lifestyle-considered.html" class="row">
+                <span class="no">69</span>
+                <h3>Choosing a first xTool machine: start from the material, not the model</h3>
+                <p>How to pick a first xTool laser or printer: which machine suits which material, why the fire safety set belongs in the same order, and how the demo wo</p>
+                <span class="tag">Technology<br>7 August 2026</span>
+            </a>
+<a href="articles/yoek-lifestyle-considered.html" class="row">
+                <span class="no">70</span>
+                <h3>Yoek : composer une garde-robe avec la famille dolce</h3>
+                <p>Comment acheter chez Yoek sans se tromper : le pantalon large à 100 €, la veste longue à 150 €, les volumes à choisir et les pièces à laisser en rayon</p>
+                <span class="tag">Technology<br>5 August 2026</span>
+            </a>
+<a href="articles/zgallerie-lifestyle-considered.html" class="row">
+                <span class="no">71</span>
+                <h3>Z Gallerie: pick the anchor piece before the preview ends</h3>
+                <p>How to buy a Z Gallerie room in the right order: sectional first, dining table second, decor last, with the prices the Black Friday preview is showing</p>
+                <span class="tag">Technology<br>3 August 2026</span>
+            </a>
+<a href="articles/alexanderwang-lifestyle-considered-3.html" class="row">
+                <span class="no">72</span>
+                <h3>Alexander Wang は「丈」で選ぶ：価格表を読み替える買い方と着回しの順番</h3>
+                <p>アレクサンダー・ワンの一覧を丈で三つに分けると、買う順番が見えてきます。クロップ丈の仕立て、ドレープ、一着完結の価格帯と、日本から注文する前に確認したい地域設定まで整理します。クロップ丈が最も高く、デニムが最も働く理由も含めて、最初の一着から順に説明します。</p>
+                <span class="tag">Technology<br>11 November 2026</span>
+            </a>
+<a href="articles/alexanderwang-lifestyle-considered-4.html" class="row">
+                <span class="no">73</span>
+                <h3>Alexander Wang for Korea: Let the Crystal Belt Loop Sort the Range</h3>
+                <p>The crystal belt loop is the index to this store. How the hardware groups the tailoring, denim and evening pieces, and what a five-day rotation actual</p>
+                <span class="tag">Technology<br>9 November 2026</span>
+            </a>
+<a href="articles/adidas-footwear-considered.html" class="row">
+                <span class="no">74</span>
+                <h3>adidas Philippines: Picking the Right Adizero Pair</h3>
+                <p>A practical guide to adidas Philippines: race-day Adizero picks, the SL 72 Pro lifestyle shelf, the peso price ladder, and what to skip on a first ord</p>
+                <span class="tag">Technology<br>15 November 2026</span>
+            </a>
+<a href="articles/alexanderwang-lifestyle-considered.html" class="row">
+                <span class="no">75</span>
+                <h3>Alexander Wang Canada: Sets, Singles and the Cost of Each Bet</h3>
+                <p>The crystal beltloop pieces form a set; the blazer dress and pre-styled mini are single bets. What each approach costs and how to choose between them.</p>
+                <span class="tag">Technology<br>13 November 2026</span>
+            </a>
+<a href="articles/alexanderwang-lifestyle-considered-2.html" class="row">
+                <span class="no">76</span>
+                <h3>Alexander Wang: How Short, How Wide, How Much Crystal</h3>
+                <p>Every Alexander Wang piece is a combination of three dials: hem length, volume and hardware. How to set them in the right order, and what each move co</p>
+                <span class="tag">Technology<br>7 November 2026</span>
+            </a>
+<a href="articles/alldatadiy-automotive-considered.html" class="row">
+                <span class="no">77</span>
+                <h3>ALLDATA DIY: Picking a Plan Length That Fits the Job</h3>
+                <p>A practical look at ALLDATA DIY plans: the one-month, one-year and three-year options, what the 30,000-vehicle library includes, and when it pays off.</p>
+                <span class="tag">Technology<br>5 November 2026</span>
+            </a>
+<a href="articles/alleven-lifestyle-considered.html" class="row">
+                <span class="no">78</span>
+                <h3>Alleven: Read the Shelf as a Stack, Not a Category</h3>
+                <p>Alleven splits into treatment, preparation and colour. How the layers stack, where the $100 free-shipping line falls, and what to add when a discount </p>
+                <span class="tag">Technology<br>3 November 2026</span>
+            </a>
+<a href="articles/amnutrition-supplements-considered.html" class="row">
+                <span class="no">79</span>
+                <h3>AM Nutrition : quelle whey choisir entre Essential, Isolate et Clear</h3>
+                <p>Whey Essential à 22,90 €, Clear Whey à 34,90 €, Isolate à 42,90 € : comment choisir chez AM Nutrition, quels formats sont rentables et quoi éviter.</p>
+                <span class="tag">Technology<br>1 November 2026</span>
+            </a>
+<a href="articles/deal-supplements-considered.html" class="row">
+                <span class="no">80</span>
+                <h3>Bioethanol fires: choose by room, clearance and safety</h3>
+                <p>A bioethanol fire is bought for one room and one wall: how to size the output, check clearances, choose a burner and read delivery and return terms fi</p>
+                <span class="tag">Technology<br>30 October 2026</span>
+            </a>
+<a href="articles/bissell-au-considered.html" class="row">
+                <span class="no">81</span>
+                <h3>BISSELL Australia: Picking a Cleaner by Floor, Pet and Fabric</h3>
+                <p>Match a BISSELL Australia machine to your floors, pets and upholstery: spot cleaners, CrossWave, PowerClean and HydroSteam, with listed prices and wha</p>
+                <span class="tag">Technology<br>28 October 2026</span>
+            </a>
+<a href="articles/bruntworkwear-sportswear-considered.html" class="row">
+                <span class="no">82</span>
+                <h3>Brunt Work Boots: Settle the Toe Before the Model</h3>
+                <p>Brunt's finder runs on three questions: toe, waterproofing, lining. Answer them in that order and the boot model picks itself out of a short lineup.</p>
+                <span class="tag">Technology<br>26 October 2026</span>
+            </a>
+<a href="articles/canvasback-bags-considered.html" class="row">
+                <span class="no">83</span>
+                <h3>Canvasback Cargo Liners: Order the Right Fit Before the Trip</h3>
+                <p>Made to order in 2-3 weeks, cut for your make, model and year: how to choose coverage, add the bumper flap, and order before the dogs and gear go in.</p>
+                <span class="tag">Technology<br>24 October 2026</span>
+            </a>
+<a href="articles/casadei-lifestyle-considered.html" class="row">
+                <span class="no">84</span>
+                <h3>Casadei: scegliere lo stivale e il tacco giusto per l'occasione</h3>
+                <p>Sopra il ginocchio, al polpaccio o pump: come orientarsi tra Blade, Nadja e Mammouth, leggere i mezzi numeri e valutare la selezione in saldo.</p>
+                <span class="tag">Technology<br>22 October 2026</span>
+            </a>
+<a href="articles/champion-direct-sportswear-considered.html" class="row">
+                <span class="no">85</span>
+                <h3>Champion Direct : acheter l'outillage pro au bon moment</h3>
+                <p>Prix HT, stock, compte pro et opérations datées : comment comparer les offres atelier, EPI et énergie avant d'équiper un chantier ou un atelier.</p>
+                <span class="tag">Technology<br>20 October 2026</span>
+            </a>
+<a href="articles/deepdiscount-lifestyle-considered.html" class="row">
+                <span class="no">86</span>
+                <h3>DeepDiscount: Shopping Box Sets, Labels and the $25 Threshold</h3>
+                <p>How to shop DeepDiscount: box sets against single titles, complete seasons priced side by side, label editions, vinyl, and the $25 free-shipping line.</p>
+                <span class="tag">Technology<br>18 October 2026</span>
+            </a>
+<a href="articles/direct-running-sportswear-considered.html" class="row">
+                <span class="no">87</span>
+                <h3>Direct Running : route, trail et textile, dans quel ordre</h3>
+                <p>Chaussures de route ou de trail, textile de pluie, code EXTRA et livraison offerte : comment composer un premier équipement chez Direct Running.</p>
+                <span class="tag">Technology<br>16 October 2026</span>
+            </a>
+<a href="articles/eataly-lifestyle-considered.html" class="row">
+                <span class="no">88</span>
+                <h3>Eataly: shop online, collect locally, or go?</h3>
+                <p>Eataly splits into Shop Online, Local Delivery, Stores, Restaurants, Classes and Events. Which route to use for a gift, a dinner or a Thanksgiving ord</p>
+                <span class="tag">Technology<br>14 October 2026</span>
+            </a>
+<a href="articles/endnote-software-considered.html" class="row">
+                <span class="no">89</span>
+                <h3>EndNote: six features, two very different buyers</h3>
+                <p>EndNote sells reference management to individuals, universities and government teams. Which of its six features to test first, and which buying route </p>
+                <span class="tag">Technology<br>12 October 2026</span>
+            </a>
+<a href="articles/ethika-sportswear-considered.html" class="row">
+                <span class="no">90</span>
+                <h3>Ethika: Buying Underwear by Fit, Not by Print</h3>
+                <p>How to shop Ethika without guessing: the four men's fits and the Fit Kit, socks by activity, tees and hoodies, and how the sale rail and 20% code comb</p>
+                <span class="tag">Technology<br>10 October 2026</span>
+            </a>
+<a href="articles/f-secure-software-considered.html" class="row">
+                <span class="no">91</span>
+                <h3>F-Secure: valitse yksi pilari, älä koko pakettia</h3>
+                <p>F-Securen tuotevalikoima kolmen pilarin kautta: mitä Total, Internet Security, VPN, ID Protection ja Scam Protection maksavat ja milloin yhdistelmä on</p>
+                <span class="tag">Technology<br>1 November 2026</span>
+            </a>
+<a href="articles/hampdenclothing-fashion-considered.html" class="row">
+                <span class="no">92</span>
+                <h3>Hampden: one boutique, eleven dresses, one edit</h3>
+                <p>Lemlem, Alemais, Staud, Max Mara and more at Hampden, from $245 to $895. How to shop a multi-label dress floor without buying by brand name.</p>
+                <span class="tag">Technology<br>6 October 2026</span>
+            </a>
+<a href="articles/hollyskin-beauty-considered.html" class="row">
+                <span class="no">93</span>
+                <h3>HOLLYSKIN: як скласти догляд, а не купити три кислоти</h3>
+                <p>Кислотна сироватка, Calamine, Axillait і SPF 50 від HOLLYSKIN: у якому порядку ставити засоби й чого не купувати першим, ціни від 322 грн.</p>
+                <span class="tag">Technology<br>4 October 2026</span>
+            </a>
+<a href="articles/infobus-travel-considered.html" class="row">
+                <span class="no">94</span>
+                <h3>INFOBUS: как выбрать автобус или поезд и не переплатить</h3>
+                <p>Практический разбор покупки билета на INFOBUS: как сравнивать автобус и поезд, зачем читать отзывы о перевозчиках и что проверить до оплаты.</p>
+                <span class="tag">Technology<br>2 October 2026</span>
+            </a>
+<a href="articles/instasmile-beauty-considered.html" class="row">
+                <span class="no">95</span>
+                <h3>Instasmile: Choose the Arches Before You Choose the Shade</h3>
+                <p>How to buy Instasmile snap-on veneers: top or bottom versus both arches, why the impression kit decides the fit, and what the warranty and free shippi</p>
+                <span class="tag">Technology<br>30 September 2026</span>
+            </a>
+<a href="articles/itmag-lifestyle-considered.html" class="row">
+                <span class="no">96</span>
+                <h3>Itmag: як купувати техніку й добавки в одному каталозі</h3>
+                <p>Як не помилитися в змішаному каталозі Itmag: навіщо звіряти артикул техніки, коли добавки варто брати і що перевіряти до оплати.</p>
+                <span class="tag">Technology<br>28 September 2026</span>
+            </a>
+<a href="articles/jinsoon-lifestyle-considered.html" class="row">
+                <span class="no">97</span>
+                <h3>JINsoon: Four Clay Shades and a $2 Shipping Gap</h3>
+                <p>How to build a small JINsoon order: the four clay shades, the trio that beats three singles, the treatment layer, and why one $18 bottle misses free s</p>
+                <span class="tag">Technology<br>26 September 2026</span>
+            </a>
+<a href="articles/kassatex-home-considered.html" class="row">
+                <span class="no">98</span>
+                <h3>Kassatex Towels, Robes and Gift Sets: A Buying Order</h3>
+                <p>Which Kassatex towels, robes and gift sets are worth it, what the prices actually buy, and the guest-room formula that works at $100 and up.</p>
+                <span class="tag">Technology<br>24 September 2026</span>
+            </a>
+<a href="articles/keds-footwear-considered.html" class="row">
+                <span class="no">99</span>
+                <h3>Keds: Reaching the $100 Tier Without Overbuying</h3>
+                <p>Keds' GIFTMORE code steps up at $25, $50 and $100, and the effective rate climbs with each tier. Which lines to pair, and where the exclusions bite.</p>
+                <span class="tag">Technology<br>22 September 2026</span>
+            </a>
+<a href="articles/keepersecurity-software-considered.html" class="row">
+                <span class="no">100</span>
+                <h3>Keeper Security: Vault First or PAM First?</h3>
+                <p>Keeper sells password management, KeeperPAM, Secrets Manager and self-managed Keeper. Decide by identity type, then let the certification list filter </p>
+                <span class="tag">Technology<br>20 September 2026</span>
+            </a>
+<a href="articles/keywestaloe-supplements-considered.html" class="row">
+                <span class="no">101</span>
+                <h3>Key West Aloe: The After-Sun Routine Worth Building Around</h3>
+                <p>A practical order for shopping Key West Aloe: what Save A Tan actually won, which facial products to pair, and where the minis and sets fit.</p>
+                <span class="tag">Technology<br>18 September 2026</span>
+            </a>
+<a href="articles/kobo-lifestyle-considered.html" class="row">
+                <span class="no">102</span>
+                <h3>Kobo eReaders: The Ladder Is Not a Straight Line</h3>
+                <p>Kobo's five eReaders run from $159.99 to $269.99 and the cheapest is not the smallest. Read the price ladder before the colour screen decides for you.</p>
+                <span class="tag">Technology<br>1 November 2026</span>
+            </a>
+<a href="articles/lahomedecor-home-considered.html" class="row">
+                <span class="no">103</span>
+                <h3>Lahome Washable Rugs: Choosing Pattern, Size and Room</h3>
+                <p>How to pick a Lahome washable rug: pattern intensity by room, the sizes that actually fit, what the sale prices buy, and two rugs to avoid first.</p>
+                <span class="tag">Technology<br>14 September 2026</span>
+            </a>
+<a href="articles/lancome-beauty-considered.html" class="row">
+                <span class="no">104</span>
+                <h3>Lancôme Polska: Black Friday -40% bez zbędnego koszyka</h3>
+                <p>Rabat do -40% na wszystko kusi, ale najlepiej działa na to, co już znasz. Refille, zestawy i progi 312 September 20269 zł — jak poukładać jedno zamówienie w Black</p>
+                <span class="tag">Technology<br>25 Oct 2026</span>
+            </a>
+<a href="articles/merrell-footwear-considered.html" class="row">
+                <span class="no">105</span>
+                <h3>Merrell winter boots for a Canadian city</h3>
+                <p>Snow grip, thermal linings and GORE-TEX: which Merrell boot suits deep snow, which suits icy pavements, and which is only for the trail.</p>
+                <span class="tag">Technology<br>10 September 2026</span>
+            </a>
+<a href="articles/merrell-footwear-considered-2.html" class="row">
+                <span class="no">106</span>
+                <h3>Merrell: trail shoe or town shoe, not both</h3>
+                <p>One boot for wet trails, one for the school run, and a sale that cuts up to 40 per cent. How to split a Merrell order so each pair does one job.</p>
+                <span class="tag">Technology<br>8 September 2026</span>
+            </a>
+<a href="articles/miliboo-beauty-considered.html" class="row">
+                <span class="no">107</span>
+                <h3>Miliboo : la livraison décide de la commande</h3>
+                <p>Livraison gratuite mais au rez-de-chaussée, expédition en 6 September 2026h et 10 % dès 200 € avec le code BLACK. Comment préparer une commande de meuble.</p>
+                <span class="tag">Technology<br>25 Oct 2026</span>
+            </a>
+<a href="articles/newbalance-footwear-considered.html" class="row">
+                <span class="no">108</span>
+                <h3>New Balance السعودية: أين الخصم الحقيقي بين 9060 و327</h3>
+                <p>في متجر New Balance السعودية تتفاوت نسب الخصم بين 30% و62%. كيف تختار بين 9060 و1080 و327 و574، ومتى يستحق المقاس الكبير الانتظار.</p>
+                <span class="tag">Technology<br>4 September 2026</span>
+            </a>
+<a href="articles/northsails-sportswear-considered.html" class="row">
+                <span class="no">109</span>
+                <h3>North Sails DACH: Segel und Apparel folgen zwei Regeln</h3>
+                <p>Ein Shop, zwei Geschäfte: bis 30 % auf Apparel, 10 % auf One Design Segel. Wie du in Deutschland, Österreich und der Schweiz richtig auswählst.</p>
+                <span class="tag">Technology<br>2 September 2026</span>
+            </a>
+<a href="articles/petstock-pet-considered.html" class="row">
+                <span class="no">110</span>
+                <h3>Petstock: Buy Food and Parasite Control by Weight, Not by Sale</h3>
+                <p>A practical Petstock guide: reading weight bands on parasite chews, choosing a dry food brand, and using Autoship, Click &amp; Collect and the price guara</p>
+                <span class="tag">Technology<br>31 August 2026</span>
+            </a>
+<a href="articles/pond-planet-home-considered.html" class="row">
+                <span class="no">111</span>
+                <h3>Pond Planet: The Order to Buy Pond Gear in, and Why</h3>
+                <p>Buy pond kit in the right order: volume first, then filtration and UV, then treatments and food. What Pond Planet's range and £49 threshold mean.</p>
+                <span class="tag">Technology<br>29 August 2026</span>
+            </a>
+<a href="articles/relxnow-services-considered.html" class="row">
+                <span class="no">112</span>
+                <h3>RELX UK: Choosing a Device, Then the Right Pods</h3>
+                <p>RELX's four devices, the 18mg/ml pod range and the running-cost maths, plus how the £39 shipping threshold, rewards and autoship actually work.</p>
+                <span class="tag">Technology<br>27 August 2026</span>
+            </a>
+<a href="articles/revo-sunglasses-considered.html" class="row">
+                <span class="no">113</span>
+                <h3>Revo Sunglasses: Lens, Frame and Face, in That Order</h3>
+                <p>Fourteen pairs from $199 to $369, nine within $30 of each other. What the price bands do not tell you, how to size a frame, and when Care+ beats a spa</p>
+                <span class="tag">Technology<br>25 August 2026</span>
+            </a>
+<a href="articles/saucony-footwear-considered.html" class="row">
+                <span class="no">114</span>
+                <h3>Saucony: Pick the Rotation Slot, Not the Model Number</h3>
+                <p>Daily trainer, tempo, race or max cushion: how Saucony's Endorphin line splits by plate and feel, and where the 25% code changes the maths on a $175 s</p>
+                <span class="tag">Technology<br>23 August 2026</span>
+            </a>
+<a href="articles/scalextric-toys-considered.html" class="row">
+                <span class="no">115</span>
+                <h3>Scalextric UK: pick the right slot car set first</h3>
+                <p>Which Scalextric set to buy in the UK: the £109.99 to £279.99 range compared, why the ARC AIR EU plug matters, and when a twin car set beats a full la</p>
+                <span class="tag">Technology<br>21 August 2026</span>
+            </a>
+<a href="articles/selfridges-lifestyle-considered.html" class="row">
+                <span class="no">116</span>
+                <h3>Selfridges gifts: what the “exclusive” label is really worth</h3>
+                <p>A $9.50 chocolate bar next to a $2,980 necklace: how to read Selfridges gift pricing, the exclusive label and the sets that quote a “worth” figure.</p>
+                <span class="tag">Technology<br>19 August 2026</span>
+            </a>
+<a href="articles/shefit-sportswear-considered.html" class="row">
+                <span class="no">117</span>
+                <h3>Shefit sports bras: match support to the workout</h3>
+                <p>Shefit bras by support level and price — Flex at $69, Boss Longline at $54, Lounge at $34 — with the zip, cinch and lift adjustments explained before </p>
+                <span class="tag">Technology<br>17 August 2026</span>
+            </a>
+<a href="articles/shopfavoritedaughter-fashion-considered.html" class="row">
+                <span class="no">118</span>
+                <h3>Favorite Daughter: buying The Major as one suit</h3>
+                <p>The Major jacket and pant bought as a suit: matching two sizes, what the Cameron coat adds, and how 25% off and the $250 shipping line change the math</p>
+                <span class="tag">Technology<br>15 August 2026</span>
+            </a>
+<a href="articles/simonmillerusa-sportswear-considered.html" class="row">
+                <span class="no">119</span>
+                <h3>Simon Miller: build one look, not five separate purchases</h3>
+                <p>The Simon Miller homepage sells an outfit, not a grid. How to read the embellished coat, the taffeta skirt and the tassel bags before buying any of th</p>
+                <span class="tag">Technology<br>13 August 2026</span>
+            </a>
+<a href="articles/sixityauto-automotive-considered.html" class="row">
+                <span class="no">120</span>
+                <h3>Sixity Auto: how to order the part that actually fits your car</h3>
+                <p>Sixity Auto promises a fitment guarantee and fast dispatch from three US warehouses: how to use the vehicle selector, pick a house brand or OEM, and b</p>
+                <span class="tag">Technology<br>11 August 2026</span>
+            </a>
+<a href="articles/love-pet-considered.html" class="row">
+                <span class="no">121</span>
+                <h3>Spot pet insurance: what the three buckets cover</h3>
+                <p>Illness, accidents and optional preventive care: how a Spot plan is built, what it reimburses, and which rules decide whether the policy is worth its </p>
+                <span class="tag">Technology<br>9 August 2026</span>
+            </a>
+<a href="articles/statelinetack-lifestyle-considered.html" class="row">
+                <span class="no">122</span>
+                <h3>State Line Tack: What to Buy First for a Horse</h3>
+                <p>Blankets, boots, helmets and stall gear: which categories to buy first, what the listed prices look like, and how rewards and returns actually work.</p>
+                <span class="tag">Technology<br>7 August 2026</span>
+            </a>
+<a href="articles/thebodyshop-beauty-considered.html" class="row">
+                <span class="no">123</span>
+                <h3>The Body Shop: building a $75 holiday basket</h3>
+                <p>Free shipping starts at $75, collections cost $40 or $65, limited editions run from $6 to $23: how to reach the threshold without a filler.</p>
+                <span class="tag">Technology<br>5 August 2026</span>
+            </a>
+<a href="articles/totallywicked-eliquid-drinks-considered.html" class="row">
+                <span class="no">124</span>
+                <h3>Totally Wicked: Pods, Kits and E-Liquid, in That Order</h3>
+                <p>How to shop Totally Wicked without buying three devices: pods first, kits second, 10ml e-liquid last, plus where the NOV15 code and free UK delivery a</p>
+                <span class="tag">Technology<br>3 August 2026</span>
+            </a>
+<a href="articles/uriage-beauty-considered.html" class="row">
+                <span class="no">125</span>
+                <h3>Uriage : trois produits suffisent pour commencer</h3>
+                <p>Eau thermale, crème d'eau, soin ciblé : quel ordre suivre chez Uriage, comment fonctionne l'offre Xemose C8+ et pourquoi le seuil de 49 € décide du pa</p>
+                <span class="tag">Technology<br>1 August 2026</span>
+            </a>
+<a href="articles/velvet-tees-lifestyle-considered.html" class="row">
+                <span class="no">126</span>
+                <h3>Velvet Tees: Which Tee Earns Its Price Per Wear</h3>
+                <p>Velvet by Graham &amp; Spencer prices tees from $67 to $145. Work out which rung you actually wear, then use the $250 free-shipping line to finish the bag</p>
+                <span class="tag">Technology<br>30 July 2026</span>
+            </a>
+<a href="articles/versedskin-beauty-considered.html" class="row">
+                <span class="no">127</span>
+                <h3>Versed Skin: A Starter Bag That Clears the $40 Line</h3>
+                <p>Free shipping starts at $40 and the new gel cleanser costs exactly that. Build a first Versed bag around three jobs instead of the whole bestseller sh</p>
+                <span class="tag">Technology<br>28 July 2026</span>
+            </a>
+<a href="articles/welzo-lifestyle-considered.html" class="row">
+                <span class="no">128</span>
+                <h3>Welzo: Tests First, Supplements Second, Devices Last</h3>
+                <p>Welzo sells blood tests, supplements and red-light devices under one sale. Spend in that order, and the 20% and 30% lines stop being confusing.</p>
+                <span class="tag">Technology<br>26 July 2026</span>
+            </a>
+<a href="articles/youprice-lifestyle-considered.html" class="row">
+                <span class="no">129</span>
+                <h3>Comparer une offre d'énergie: les clauses qui comptent</h3>
+                <p>Prix du kWh, abonnement, durée et frais: comment lire une fiche tarifaire, estimer la bonne puissance et éviter les options payées pour rien.</p>
+                <span class="tag">Technology<br>24 July 2026</span>
+            </a>
+<a href="articles/desigual-italia-considered.html" class="row">
+                <span class="no">130</span>
+                <h3>The One-Vault Rule: What Keeper Lets You Delete</h3>
+                <p>Quanta stampa e quanti capi a tinta unita servono per un outfit che funziona: come scegliere la fantasia per occasione, cosa abbinare e cosa evitare.</p>
+                <span class="tag">Technology<br>1 November 2026</span>
+            </a>
+<a href="articles/felina-lingerie-considered.html" class="row">
+                <span class="no">131</span>
+                <h3>The One-Vault Rule: What Keeper Lets You Delete</h3>
+                <p>Felina covers bras to 44H and underwear to 3X, so size is rarely the problem. How to choose by occasion: T-shirt bra, convertible, cotton packs, lace.</p>
+                <span class="tag">Technology<br>13 November 2026</span>
+            </a>
+<a href="articles/victoriassecret-considered.html" class="row">
+                <span class="no">132</span>
+                <h3>The One-Vault Rule: What Keeper Lets You Delete</h3>
+                <p>The band is a circumference and the cup is a difference. Measure both, convert with sister sizes, then use free delivery over AED 199 and free returns</p>
+                <span class="tag">Technology<br>11 November 2026</span>
+            </a>
+<a href="articles/lysse-leggings-considered.html" class="row">
+                <span class="no">133</span>
+                <h3>The One-Vault Rule: What Keeper Lets You Delete</h3>
+                <p>Which Lyssé pieces to buy first, how weight and volume decide season and occasion, and why one embellished piece per outfit is the rule.</p>
+                <span class="tag">Technology<br>13 November 2026</span>
+            </a>
+<a href="articles/emergent-sh-considered.html" class="row">
+                <span class="no">134</span>
+                <h3>The One-Vault Rule: What Keeper Lets You Delete</h3>
+                <p>How to use Emergent (app.emergent.sh) without wasting the free start: one screen, one prompt, four claims to verify, and the checks that prove it work</p>
+                <span class="tag">Technology<br>10 November 2026</span>
+            </a>
+<a href="articles/bus-online-ticket-considered.html" class="row">
+                <span class="no">135</span>
+                <h3>The One-Vault Rule: What Keeper Lets You Delete</h3>
+                <p>A practical guide to picking a departure that survives the border: which mode fits the corridor, how to read a cross-border timetable, and which booking details decide the price on</p>
+                <span class="tag">Technology<br>9 November 2026</span>
+            </a>
+<a href="articles/nofly-store-considered.html" class="row">
+                <span class="no">136</span>
+                <h3>The One-Vault Rule: What Keeper Lets You Delete</h3>
+                <p>Mesurer, choisir l'encombrement, puis seulement le modèle : l'ordre d'achat d'une moustiquaire sur mesure chez NoFlyStore, avec les modèles et les prix affichés en vitrine.</p>
+                <span class="tag">Technology<br>7 November 2026</span>
+            </a>
+<a href="articles/vix-swimwear-considered.html" class="row">
+                <span class="no">137</span>
+                <h3>The One-Vault Rule: What Keeper Lets You Delete</h3>
+                <p>ViX files its resort swimwear by setting and coverage rather than by trend. How to pick a bikini top shape, choose a bottom off the coverage ladder, and layer the dress that finish</p>
+                <span class="tag">Technology<br>5 November 2026</span>
+            </a>
+<a href="articles/vitality-store-considered.html" class="row">
+                <span class="no">138</span>
+                <h3>The One-Vault Rule: What Keeper Lets You Delete</h3>
+                <p>Vitality sells its training kit by compression level rather than by size number. What the low, medium-low and medium-high lines are for, how to pair a bra with a bottom, and what t</p>
+                <span class="tag">Technology<br>3 November 2026</span>
+            </a>
+<a href="articles/alexanderwang-considered.html" class="row">
+                <span class="no">139</span>
+                <h3>The One-Vault Rule: What Keeper Lets You Delete</h3>
+                <p>Alexander Wang sells shape before it sells price. How the cropped, draped and oversized pieces divide between day, commute and night, and which ones cross all three.</p>
+                <span class="tag">Technology<br>1 November 2026</span>
+            </a>
+<a href="articles/chow-sang-sang-jewellery-considered.html" class="row">
+                <span class="no">140</span>
+                <h3>The One-Vault Rule: What Keeper Lets You Delete</h3>
+                <p>999 黃金與 18K 金的分工、文化祝福與 Charme 等系列、鑽飾的切工與鑲嵌取捨，以及第一次下單該買什麼。</p>
+                <span class="tag">Technology<br>1 November 2026</span>
+            </a>
+<a href="articles/saucony-running-considered.html" class="row">
+                <span class="no">141</span>
+                <h3>The One-Vault Rule: What Keeper Lets You Delete</h3>
+                <p>Endorphin Speed 6 at $180, Pro 5 at $240, Triumph 24 at $170 and last season's Speed 5 at $129.95.</p>
+                <span class="tag">Technology<br>18 October 2026</span>
+            </a>
+
+            <a href="articles/adidas-hk-fewer-better-pieces.html" class="row">
+                <span class="no">142</span>
+                <h3>五件單品，一整季</h3>
+                <p>用 HK$4,500 組一套能互相搭配的秋冬衣櫥，逐件說明為何值得留下。</p>
+                <span class="tag">Wardrobe</span>
+            </a>
+            <a href="articles/minimalist-desk-setup.html" class="row">
+                <span class="no">143</span>
+                <h3>The Minimalist Desk Setup That Actually Works</h3>
+                <p>Six items, zero clutter, and a surface you never want to leave.</p>
+                <span class="tag">Workspace</span>
+            </a>
+            <a href="articles/fewer-better-clothes.html" class="row">
+                <span class="no">144</span>
+                <h3>A Case for Fewer, Better Clothes</h3>
+                <p>Building a small wardrobe where every piece earns its place.</p>
+                <span class="tag">Wardrobe</span>
+            </a>
+            <a href="articles/white-sneakers-review.html" class="row">
+                <span class="no">145</span>
+                <h3>White Sneakers, Reviewed Like Objects</h3>
+                <p>Leather, sole and stitching examined across four pairs.</p>
+                <span class="tag">Wardrobe</span>
+            </a>
+            <a href="articles/quiet-tech-worth-owning.html" class="row">
+                <span class="no">146</span>
+                <h3>Quiet Tech Worth Owning</h3>
+                <p>Devices that disappear into daily life instead of demanding it.</p>
+                <span class="tag">Technology</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <div class="container">
+        <div class="principle">
+            <span class="eyebrow">Our method</span>
+            <h2>We buy everything at full price, then live with it for at least thirty days before writing.</h2>
+            <p>No loaned samples, no sponsored placements, no affiliate-driven rankings. When a link does earn us a commission, it changes nothing about the score.</p>
+            <p>Our readers are in Northern Europe, North America and beyond &mdash; people who prefer one good object to five average ones.</p>
+        </div>
+    </div>
+</section>
+
+<section style="padding-top:0;">
+    <div class="container">
+        <div class="stats">
+            <div class="stat"><div class="k">312</div><div class="l">Objects reviewed</div></div>
+            <div class="stat"><div class="k">30+</div><div class="l">Days lived with each</div></div>
+            <div class="stat"><div class="k">0</div><div class="l">Paid placements</div></div>
+            <div class="stat"><div class="k">41K</div><div class="l">Monthly readers</div></div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <div class="sub">
+            <div>
+                <h2>The Nordfield Letter</h2>
+                <p>A short, unhurried note every fortnight. New reviews and one good idea for living with less.</p>
+            </div>
+            <form class="sub-form">
+                <input type="email" placeholder="Email address">
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Nordfield</h4>
+                <p>Considered, independent reviews for modern living. Written in Konstanz, read around the world.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="#reads">Workspace</a>
+                <a href="#reads">Wardrobe</a>
+                <a href="#reads">Technology</a>
+                <a href="#reads">Living</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="#home">Home</a>
+                <a href="#reads">All Reviews</a>
+                <a href="#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Nordfield. All Rights Reserved.</div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+        var t = document.querySelector(this.getAttribute('href'));
+        if(t){ e.preventDefault(); t.scrollIntoView({behavior:'smooth'}); }
+    });
+});
+</script>
+</body>
+</html>

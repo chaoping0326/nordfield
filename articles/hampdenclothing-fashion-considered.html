@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hampden: one boutique, eleven dresses, one edit | Nordfield</title>
+    <meta name="description" content="Lemlem, Alemais, Staud, Max Mara and more at Hampden, from $245 to $895. How to shop a multi-label dress floor without buying by brand name.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F4F4F2;
+            --paper:#FFFFFF;
+            --ink:#141414;
+            --grey:#82827C;
+            --line:#DADAD4;
+            --accent:#E4342A;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Inter',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            line-height:1.1;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1100px; margin:0 auto; padding:0 40px; }
+        .eyebrow {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+        }
+        header {
+            border-bottom:1px solid var(--line);
+            background:rgba(244,244,242,.92);
+            backdrop-filter:blur(8px);
+            position:sticky;
+            top:0;
+            z-index:99;
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:84px; }
+        .logo {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:700;
+            font-size:22px;
+            letter-spacing:-0.03em;
+            text-decoration:none;
+            color:var(--ink);
+        }
+        .logo span { color:var(--accent); }
+        .nav-links a {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            font-weight:500;
+            letter-spacing:.04em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:var(--ink);
+            margin-left:34px;
+            padding-bottom:4px;
+            border-bottom:1px solid transparent;
+            transition:.2s;
+        }
+        .nav-links a:hover { border-color:var(--ink); }
+
+        article { max-width:760px; margin:0 auto; padding:80px 0 0; }
+        .top-meta {
+            display:flex;
+            justify-content:space-between;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:30px;
+        }
+        article h1 { font-size:52px; margin-bottom:28px; }
+        article p { font-size:17.5px; color:var(--grey); margin-bottom:22px; }
+        article h2 { font-size:28px; margin:44px 0 16px; color:var(--ink); }
+        article h3 { font-size:20px; margin:0 0 12px; }
+        article strong { color:var(--ink); }
+        article ul { margin:0 0 22px 20px; }
+        article li { margin-bottom:10px; font-size:16.5px; color:var(--grey); }
+
+        .note {
+            border-left:2px solid var(--accent);
+            padding:8px 0 8px 26px;
+            margin:32px 0;
+        }
+        .note h4 { font-family:'Space Grotesk',sans-serif; font-size:16px; margin-bottom:8px; }
+        .note p { margin:0; font-size:16px; }
+
+        table { width:100%; border-collapse:collapse; margin:30px 0; }
+        th,td { padding:15px 14px; text-align:left; font-size:15px; border-bottom:1px solid var(--line); }
+        th {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            color:var(--grey);
+            border-bottom:1px solid var(--ink);
+        }
+        th a, td a { color:inherit; text-decoration:none; border-bottom:1px solid var(--line); }
+        th a:hover, td a:hover { border-color:var(--accent); color:var(--accent); }
+
+        .verdict {
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            padding:40px 0;
+            margin:44px 0;
+        }
+        .verdict h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+            margin-bottom:14px;
+        }
+        .verdict .n {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:52px;
+            font-weight:500;
+            letter-spacing:-0.03em;
+        }
+        .verdict .n b { color:var(--accent); font-weight:500; }
+        .verdict p { font-size:17px; color:var(--ink); margin:16px 0 0; }
+
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:0;
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            margin:44px 0;
+        }
+        .pros,.cons { padding:34px 30px; }
+        .pros { border-right:1px solid var(--line); }
+        .pros h3,.cons h3 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.12em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+            color:var(--grey);
+        }
+        .pros li,.cons li { margin-left:18px; font-size:15.5px; margin-bottom:9px; }
+
+        .cta { border:1px solid var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--grey); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Space Grotesk',sans-serif;
+            font-size:14px;
+            font-weight:600;
+            letter-spacing:.06em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:#fff;
+            background:var(--ink);
+            padding:17px 40px;
+            transition:.25s;
+        }
+        .btn:hover { background:var(--accent); }
+
+        .related { margin:0 auto 80px; max-width:760px; }
+        .related h2 {
+            font-size:22px;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:8px;
+        }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            text-decoration:none;
+            color:var(--ink);
+            padding:20px 0;
+            border-bottom:1px solid var(--line);
+            transition:.2s;
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            font-size:17px;
+        }
+        .related a:hover { padding-left:12px; color:var(--accent); }
+        .related a span { color:var(--grey); font-weight:400; font-size:13px; }
+
+        footer { border-top:1px solid var(--ink); padding:56px 0 32px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:44px; }
+        .foot-col h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+        }
+        .foot-col p { color:var(--grey); font-size:14.5px; max-width:320px; }
+        .foot-col a {
+            display:block;
+            text-decoration:none;
+            color:var(--grey);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:.2s;
+        }
+        .foot-col a:hover { color:var(--ink); }
+        .copyright { color:var(--grey); font-size:13px; border-top:1px solid var(--line); padding-top:24px; }
+
+        @media(max-width:768px){
+            .container{padding:0 24px;}
+            article h1{font-size:36px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .pros{border-right:none;border-bottom:1px solid var(--line);}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+        }
+        @media(max-width:560px){
+            .foot-grid{grid-template-columns:1fr;}
+            .related a span{display:none;}
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Nord<span>field</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="top-meta">
+        <span class="eyebrow">Fashion</span>
+        <span class="eyebrow">6 October 2026</span>
+    </div>
+    <h1>Hampden: one boutique, eleven dresses, one edit</h1>
+        <p>Most boutiques of this size organise themselves by designer, and shoppers follow the labels they already trust. Hampden's homepage does the opposite: the dresses arrive in a single grid where a <strong>Lemlem</strong> V-neck sits next to an <strong>Alemais</strong> shirtdress, a <strong>Staud</strong> silk column and a <strong>Max Mara</strong> shift, and nothing in that grid tells you which name is supposed to be the expensive one. The grid is the useful part. Read it as a set of shapes and fabrics rather than as a list of names, and the price differences start to make sense.</p>
+        <h2>The dress wall, sorted by shape</h2>
+        <p>Seen as silhouettes rather than labels, the new-in dresses fall into four groups. Plunge and V-neck dresses in printed cotton from <strong>Lemlem</strong>, with the Edna V-neck, the Leila plunge and the Alem plunge. Shirtdresses from <strong>Alemais</strong>, in mini and full lengths and in navy or multi print. Strong-shouldered or bias-cut evening pieces from <strong>Staud</strong>, including the Wells dress, the Posy silk dress and the Azzurra maxi. And quiet, plain dresses from <strong>Max Mara</strong> and <strong>Another Tomorrow</strong>, where the shape is doing the work and print is not invited.</p>
+        <table>
+            <thead><tr><th>Group</th><th>Pieces on the page</th><th>Price band seen</th><th>Buy it for</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Printed cotton</td><td>Lemlem Edna V-neck, Leila plunge, Alem plunge</td><td>$245 to $325</td><td>Daylight events, warm rooms, travel</td></tr>
+            <tr>
+            <td>Shirtdress</td><td>Alemais Wayfairer mini, Lucena mini, Alba mini, Alessia midi</td><td>$295 to $395</td><td>Work-to-dinner, a dress that can be belted</td></tr>
+            <tr>
+            <td>Evening and silk</td><td>Staud Wells, Posy silk, Azzurra maxi</td><td>$425 to $895</td><td>A specific invitation, not a wardrobe filler</td></tr>
+            <tr>
+            <td>Quiet tailoring</td><td>Max Mara Agreste, Another Tomorrow fitted tee dress</td><td>$325 to $895</td><td>Repeat wear, minimal print, long life</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a1a5eweLdrgSd9fZ7GJzr1glbLCjKmCc4z_a8AQdcdAY01mNHL_bFNrARfoNfOWCLvgAAGBphQLqCeY27Q5dutz4Zqv_a7X00qeZzF1RQ_c_c&new=https%3A%2F%2Fhampdenclothing.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Hampdenclothing</a>.</p>
+        <h2>Price tells you the fabric, not the occasion</h2>
+        <p>The figures on the page run from roughly <strong>$245</strong> to <strong>$895</strong>, and the spread inside a single silhouette is as wide as the spread between labels. A printed cotton dress and a silk column can cost the same; two dresses from the same designer can differ by hundreds. The number is a rough proxy for cloth and construction, and a poor proxy for how dressed-up a piece looks. If the event is specific, choose the shape first and accept the price that comes with the fabric. If the dress is for a season of unspecified occasions, the quiet end of the range earns its money back faster.</p>
+        <h2>The hat edit is not a joke</h2>
+        <p>One block on the homepage is given to hats, under a line about the best outfits starting from the top down. It reads like merchandising, and it is also the cheapest way to change a dress you already own. A hat moves a summer dress toward occasion and an evening dress toward daytime, and unlike a new dress it does not need to fit across the shoulders. If the budget is one purchase, the hat is the purchase that multiplies the wardrobe you have; if the budget is one outfit for one night, a hat will not save a dress that is wrong.</p>
+        <h2>Edits, stylists and guest editors are three different filters</h2>
+        <p>The page carries an <strong>A Very Hampden Holiday</strong> edit, a <strong>Holiday Gift Guide</strong>, two stylist selections from <strong>Stacy</strong> and <strong>Clayne</strong>, and a <strong>Guest Editors</strong> section featuring Jordan Soderholm on fragrance and Megan Pinckney Rutherford on classic dressing. These are not the same recommendation. The edits are seasonal merchandising, the stylist picks are one person's taste applied to the stock, and the guest editors are a point of view rather than a product list. Used together they answer different questions: what is new, what a professional would choose from it, and how somebody with a defined style would wear it.</p>
+        <h2>The $100 welcome offer, read carefully</h2>
+        <p>The promotion is specific and worth reading twice: <strong>$100 toward a first order of $500 or more</strong>, plus <strong>10% back</strong> when you pay with <strong>Croissant</strong> at checkout, with joining free. The credit is not cash and it is not a discount on the whole basket. It pays toward your items first, and the credit back is calculated on the portion charged to your card, before tax. In practice that means the offer is most valuable on an order already near $500 and least valuable on an order you inflated to get there, because the extra spend is real and the credit is not.</p>
+        <h2>What a multi-label floor does better than a single brand</h2>
+        <p>Buying from one designer teaches you that designer's fit. Buying from a floor like this one lets you compare four fits in an afternoon, which is the only reliable way to learn which shoulder line, waist height and length actually suit you. The <strong>In the Press</strong> section and the stylist links are useful for a different reason: they show the same clothes on different bodies and in different contexts, which is closer to how you will wear them than a product shot on a hanger.</p>
+        <ul>
+            <li>Choose the silhouette for the occasion before you choose the label.</li>
+            <li>Compare two labels at the same price rather than two prices at the same label.</li>
+            <li>Use the stylist picks to see how a dress is worn, not as a ranking of the stock.</li>
+            <li>Try the quiet dresses first if the purchase has to work for a whole season.</li>
+            <li>Check the $500 threshold against your real basket before chasing the welcome credit.</li>
+            <li>Look at the hats before buying a second dress for the same event.</li>
+        </ul>
+        <blockquote><p>In a room full of labels, the dress that fits is the expensive-looking one, whatever its price tag says.</p></blockquote>
+        <h2>The order to shop in</h2>
+        <p>Occasion, then silhouette, then fabric, then label, then price. That sequence keeps a $895 silk column from being bought for a garden lunch and a $245 cotton dress from being bought for a black-tie evening. Use the edits to find candidates, the stylist picks to see them worn, and the welcome offer only if the basket was already going to clear the threshold.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a1a5eweLdrgSd9fZ7GJzr1glbLCjKmCc4z_a8AQdcdAY01mNHL_bFNrARfoNfOWCLvgAAGBphQLqCeY27Q5dutz4Zqv_a7X00qeZzF1RQ_c_c&new=https%3A%2F%2Fhampdenclothing.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Hampden</a></p>
+        </div>
+        <p>Prices move with the season and promotional terms carry conditions, so the figure and the credit shown at checkout are the ones that decide the order. The silhouettes and the labels named above are the ones the page is showing now.</p>
+        <p style="font-size:13px;color:#888;">Hampdenclothing 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a1a5eweLdrgSd9fZ7GJzr1glbLCjKmCc4z_a8AQdcdAY01mNHL_bFNrARfoNfOWCLvgAAGBphQLqCeY27Q5dutz4Zqv_a7X00qeZzF1RQ_c_c&new=https%3A%2F%2Fhampdenclothing.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Nordfield</h4>
+                <p>Considered, independent reviews for modern living. Written in Konstanz, read around the world.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Workspace</a>
+                <a href="../index.html#reads">Wardrobe</a>
+                <a href="../index.html#reads">Technology</a>
+                <a href="../index.html#reads">Living</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Nordfield. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

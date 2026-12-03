@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOLLYSKIN: як скласти догляд, а не купити три кислоти | Nordfield</title>
+    <meta name="description" content="Кислотна сироватка, Calamine, Axillait і SPF 50 від HOLLYSKIN: у якому порядку ставити засоби й чого не купувати першим, ціни від 322 грн.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F4F4F2;
+            --paper:#FFFFFF;
+            --ink:#141414;
+            --grey:#82827C;
+            --line:#DADAD4;
+            --accent:#E4342A;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Inter',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            line-height:1.1;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1100px; margin:0 auto; padding:0 40px; }
+        .eyebrow {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+        }
+        header {
+            border-bottom:1px solid var(--line);
+            background:rgba(244,244,242,.92);
+            backdrop-filter:blur(8px);
+            position:sticky;
+            top:0;
+            z-index:99;
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:84px; }
+        .logo {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:700;
+            font-size:22px;
+            letter-spacing:-0.03em;
+            text-decoration:none;
+            color:var(--ink);
+        }
+        .logo span { color:var(--accent); }
+        .nav-links a {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            font-weight:500;
+            letter-spacing:.04em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:var(--ink);
+            margin-left:34px;
+            padding-bottom:4px;
+            border-bottom:1px solid transparent;
+            transition:.2s;
+        }
+        .nav-links a:hover { border-color:var(--ink); }
+
+        article { max-width:760px; margin:0 auto; padding:80px 0 0; }
+        .top-meta {
+            display:flex;
+            justify-content:space-between;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:30px;
+        }
+        article h1 { font-size:52px; margin-bottom:28px; }
+        article p { font-size:17.5px; color:var(--grey); margin-bottom:22px; }
+        article h2 { font-size:28px; margin:44px 0 16px; color:var(--ink); }
+        article h3 { font-size:20px; margin:0 0 12px; }
+        article strong { color:var(--ink); }
+        article ul { margin:0 0 22px 20px; }
+        article li { margin-bottom:10px; font-size:16.5px; color:var(--grey); }
+
+        .note {
+            border-left:2px solid var(--accent);
+            padding:8px 0 8px 26px;
+            margin:32px 0;
+        }
+        .note h4 { font-family:'Space Grotesk',sans-serif; font-size:16px; margin-bottom:8px; }
+        .note p { margin:0; font-size:16px; }
+
+        table { width:100%; border-collapse:collapse; margin:30px 0; }
+        th,td { padding:15px 14px; text-align:left; font-size:15px; border-bottom:1px solid var(--line); }
+        th {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            color:var(--grey);
+            border-bottom:1px solid var(--ink);
+        }
+        th a, td a { color:inherit; text-decoration:none; border-bottom:1px solid var(--line); }
+        th a:hover, td a:hover { border-color:var(--accent); color:var(--accent); }
+
+        .verdict {
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            padding:40px 0;
+            margin:44px 0;
+        }
+        .verdict h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+            margin-bottom:14px;
+        }
+        .verdict .n {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:52px;
+            font-weight:500;
+            letter-spacing:-0.03em;
+        }
+        .verdict .n b { color:var(--accent); font-weight:500; }
+        .verdict p { font-size:17px; color:var(--ink); margin:16px 0 0; }
+
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:0;
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            margin:44px 0;
+        }
+        .pros,.cons { padding:34px 30px; }
+        .pros { border-right:1px solid var(--line); }
+        .pros h3,.cons h3 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.12em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+            color:var(--grey);
+        }
+        .pros li,.cons li { margin-left:18px; font-size:15.5px; margin-bottom:9px; }
+
+        .cta { border:1px solid var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--grey); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Space Grotesk',sans-serif;
+            font-size:14px;
+            font-weight:600;
+            letter-spacing:.06em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:#fff;
+            background:var(--ink);
+            padding:17px 40px;
+            transition:.25s;
+        }
+        .btn:hover { background:var(--accent); }
+
+        .related { margin:0 auto 80px; max-width:760px; }
+        .related h2 {
+            font-size:22px;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:8px;
+        }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            text-decoration:none;
+            color:var(--ink);
+            padding:20px 0;
+            border-bottom:1px solid var(--line);
+            transition:.2s;
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            font-size:17px;
+        }
+        .related a:hover { padding-left:12px; color:var(--accent); }
+        .related a span { color:var(--grey); font-weight:400; font-size:13px; }
+
+        footer { border-top:1px solid var(--ink); padding:56px 0 32px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:44px; }
+        .foot-col h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+        }
+        .foot-col p { color:var(--grey); font-size:14.5px; max-width:320px; }
+        .foot-col a {
+            display:block;
+            text-decoration:none;
+            color:var(--grey);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:.2s;
+        }
+        .foot-col a:hover { color:var(--ink); }
+        .copyright { color:var(--grey); font-size:13px; border-top:1px solid var(--line); padding-top:24px; }
+
+        @media(max-width:768px){
+            .container{padding:0 24px;}
+            article h1{font-size:36px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .pros{border-right:none;border-bottom:1px solid var(--line);}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+        }
+        @media(max-width:560px){
+            .foot-grid{grid-template-columns:1fr;}
+            .related a span{display:none;}
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Nord<span>field</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="top-meta">
+        <span class="eyebrow">Beauty</span>
+        <span class="eyebrow">4 October 2026</span>
+    </div>
+    <h1>HOLLYSKIN: як скласти догляд, а не купити три кислоти</h1>
+        <p>Найпоширеніша помилка в догляді за обличчям — купити відразу три засоби з кислотами, бо кожен із них обіцяє відлущування. У HOLLYSKIN таких продуктів справді кілька: кислотна сироватка-пілінг для обличчя, відлущувальний гель для тіла, а поруч — заспокійливі засоби з каламіном. Читати цей каталог треба не як список того, що варто придбати, а як набір кроків, кожен із яких має своє місце в тижні.</p>
+        <h2>Спочатку визначте, який крок вам потрібен</h2>
+        <p>Уся лінійка HOLLYSKIN розкладається на чотири етапи: очищення, відлущування, заспокоєння і захист. Якщо шкіра реагує на все, проблема майже завжди не в активному компоненті, а в тому, що людина починає з третього етапу, пропустивши перший і останній. Тому питання до себе просте: що зараз турбує найбільше — тьмяність, подразнення, сухість чи пігментація. Відповідь визначає один-два засоби, а не п'ять.</p>
+        <table>
+            <thead><tr><th>Засіб</th><th>Що це за продукт</th><th>Куди в рутині</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Кислотна сироватка-пілінг Glycolic Acid</td><td>Сироватка з гліколевою кислотою</td><td>Вечір, 1-2 рази на тиждень, на чисту шкіру</td></tr>
+            <tr>
+            <td>Заспокійливий гель Calamine. Body.</td><td>Делікатне очищення з каламіном</td><td>Ранок і вечір, замість агресивного гелю</td></tr>
+            <tr>
+            <td>Заспокійливий крем Calamine. Body.</td><td>Крем для проблемних ділянок</td><td>Після очищення, точково або на всю зону</td></tr>
+            <tr>
+            <td>Відлущувальний гель Glycolic Acid для тіла</td><td>Гель із гліколевою кислотою та екстрактом кленового соку</td><td>Душ, 1-2 рази на тиждень</td></tr>
+            <tr>
+            <td>Ензимна шампунь-паста Angel Hair</td><td>Паста для шкіри голови й волосся</td><td>Замість шампуню, за потреби очищення глибше</td></tr>
+            <tr>
+            <td>Висвітлювальна сироватка Axillait</td><td>Сироватка для пахв і зони бікіні</td><td>На суху шкіру, окремо від кислот для обличчя</td></tr>
+            <tr>
+            <td>Охолоджувальний крем для очей Artichoke</td><td>Крем для шкіри навколо очей</td><td>Ранок, до макіяжу, щодня</td></tr>
+            <tr>
+            <td>Сонцезахисний крем Multi Care SPF 50</td><td>Захист від УФ</td><td>Ранок, останній крок, цілий рік</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e74b3Yzd4GGAXQ_brUUcFr6uQzEd9Kk4JJGRGOyrmYbaPF6zMQIxJju6_bv9E1ffaoWl_b5v7anWDnakHvHRCWne_bJmNpxKd9phfLoKUg_c_c&new=https%3A%2F%2Fhollyskin.com.ua%2F" target="_blank" rel="sponsored nofollow noopener">Shop Hollyskin</a>.</p>
+        <h2>Кислота для обличчя — це один продукт, а не три</h2>
+        <p>Гліколева кислота має найменшу молекулу серед AHA, тому легко проходить епідермальний бар'єр: саме звідси її здатність відлущувати відмерлі клітини, знижувати гіперпігментацію, зменшувати запалення й звужувати пори. Але та сама властивість означає, що дві кислотні речі за один вечір — це не подвійний ефект, а подразнення. Логіка проста: одна кислотна сироватка-пілінг для обличчя, один відлущувальний гель для тіла, і між ними — дні без кислот узагалі.</p>
+        <h2>Коли кислоту не варто купувати</h2>
+        <p>Матеріали бренду прямо кажуть: ензимний пілінг підходить для проблемної, чутливої, сухої шкіри та шкіри з куперозом, тоді як більшість кислотних продуктів у таких випадках протипоказані. Це найважливіше речення на сайті для людини з реактивною шкірою. Якщо після кожного відлущування обличчя червоніє і пече, купувати сильнішу кислоту — це рух у протилежний бік: спочатку заспокійлива лінійка, потім, можливо, кислоти.</p>
+        <h2>Лінійка Calamine: два засоби, одна логіка</h2>
+        <p>У HOLLYSKIN є і заспокійливий гель для делікатного очищення, і заспокійливий крем для проблемних ділянок — обидва з каламіном. Це не дублікати: гель виконує роботу очищення там, де звичайний гель щипає, а крем закриває етап після нього. Купувати обидва має сенс лише тоді, коли подразнення є постійним, а не точковим. Для однієї проблемної зони достатньо крему, а очищення можна залишити м'яким засобом, який у вас уже є.</p>
+        <h2>Зона навколо очей — окремий продукт, і це не маркетинг</h2>
+        <p>Охолоджувальний крем Artichoke бренд описує як засіб, що зменшує припухлості, тьмяність і видимі ознаки втоми, і наголошує: маска для обличчя освіжає шкіру двічі на тиждень, а крем для зони навколо очей розрахований на щоденне використання і працює локально. Різниця тут не в силі, а в частоті й делікатності. Якщо ви наносите на повіки той самий кислотний засіб, що й на обличчя, крем для очей вам справді потрібен — але як заміна, а не як доповнення.</p>
+        <h2>SPF — це не сезон, а крок</h2>
+        <p>Серед продуктів є сонцезахисний крем Multi Care SPF 50, і сайт прямо радить використовувати SPF не лише влітку й не лише на пляжі, а при кожному виході на вулицю. Для людини, яка починає працювати з кислотами, це не порада, а умова: відлущування без захисту від ультрафіолету дає пігментацію швидше, ніж вирівнювання тону. Ставити SPF потрібно останнім кроком ранку, після крему, і повторювати протягом дня.</p>
+        <h2>Тіло і волосся: дві окремі історії</h2>
+        <p>Відлущувальний гель для тіла з гліколевою кислотою й екстрактом кленового соку та ензимна шампунь-паста Angel Hair для шкіри голови — це не «ще трохи догляду», а два різні завдання. Гель працює з текстурою шкіри тіла, паста — зі шкірою голови, де звичайний шампунь часто не добирає залишків. Якщо проблема лише в лусках на ліктях, купувати обидва не потрібно. Якщо свербить голова після звичайного миття, починати варто з пасти, а не з гелю для тіла.</p>
+        <h2>Axillait: продукт, який легко купити не для того</h2>
+        <p>Висвітлювальна сироватка Axillait призначена для пахв і зони бікіні — ділянок, де шкіра тонша, ніж на обличчі, і де подразнення з'являється швидше. Її не можна вважати «тим самим, тільки для тіла»: це окремий продукт під окрему зону, і саме тому він стоїть у каталозі поряд із кислотною сироваткою для обличчя, а не замість неї. Якщо ви шукаєте засіб від пігментації на обличчі, Axillait не вирішить це завдання; якщо проблема саме в пахвах, наносити туди кислотний пілінг для обличчя — гірший варіант.</p>
+        <h2>Крем-тонер і баттер: два формати, які плутають</h2>
+        <p>У матеріалах бренду окремо пояснюються крем-тонер і крем-баттер для тіла. Перший поєднує властивості тонера й легкого крему: він підтримує зволоження після вмивання і готує шкіру до наступних кроків. Другий — густіший засіб для тіла з інтенсивним живленням, який ставлять на шкіру після душу, а не на обличчя. Плутанина між ними коштує грошей: крем-баттер на обличчі дає зайву щільність, а крем-тонер на тілі не дає потрібного живлення.</p>
+        <h2>Скільки це коштує і як не переплатити</h2>
+        <p>Ціни на сторінках каталогу лежать у діапазоні від <strong>322</strong> до <strong>652 грн</strong> за засіб. Різниця між найдешевшим і найдорожчим — приблизно вдвічі, і вона майже ніколи не відповідає різниці в ефекті. Практичний висновок: збирати рутину з трьох позицій середнього цінового рівня розумніше, ніж купити один дорогий засіб і один випадковий дешевий, бо працює система, а не окрема баночка. Точну ціну конкретного продукту показує його сторінка.</p>
+        <ul>
+            <li>Почніть з одного продукту для тієї проблеми, яка турбує найбільше.</li>
+            <li>Не поєднуйте дві кислотні речовини в один вечір — це подразнення, а не подвійний ефект.</li>
+            <li>Для чутливої шкіри з куперозом обирайте ензимне відлущування, а не кислотне.</li>
+            <li>Крем для очей наносьте щодня, маску для обличчя — двічі на тиждень.</li>
+            <li>SPF 50 ставте останнім кроком ранку і повторюйте протягом дня.</li>
+            <li>Між відлущуваннями залишайте дні без кислот і не додавайте новий засіб щотижня.</li>
+        </ul>
+        <blockquote><p>Кислота працює не тому, що вона сильна, а тому, що вона одна: два активні засоби за вечір забирають ефект в обох.</p></blockquote>
+        <h2>Порядок, який варто зберегти</h2>
+        <p>Ранок: делікатне очищення, крем для очей, зволоження, SPF. Вечір: очищення, кислотна сироватка-пілінг один-два рази на тиждень, у решту днів — заспокійливий крем. Тіло і волосся живуть окремим графіком і не потребують щоденного відлущування.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e74b3Yzd4GGAXQ_brUUcFr6uQzEd9Kk4JJGRGOyrmYbaPF6zMQIxJju6_bv9E1ffaoWl_b5v7anWDnakHvHRCWne_bJmNpxKd9phfLoKUg_c_c&new=https%3A%2F%2Fhollyskin.com.ua%2F" target="_blank" rel="sponsored nofollow noopener">Перейти до HOLLYSKIN</a></p>
+        </div>
+        <p>Склад, об'єм і ціну кожного засобу показує сторінка продукту, а акції та наявність змінюються. Зазначені вище характеристики — це те, що бренд пише про свої засоби, а не обіцянка результату за тиждень.</p>
+        <p style="font-size:13px;color:#888;">Hollyskin 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e74b3Yzd4GGAXQ_brUUcFr6uQzEd9Kk4JJGRGOyrmYbaPF6zMQIxJju6_bv9E1ffaoWl_b5v7anWDnakHvHRCWne_bJmNpxKd9phfLoKUg_c_c&new=https%3A%2F%2Fhollyskin.com.ua%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Nordfield</h4>
+                <p>Considered, independent reviews for modern living. Written in Konstanz, read around the world.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Workspace</a>
+                <a href="../index.html#reads">Wardrobe</a>
+                <a href="../index.html#reads">Technology</a>
+                <a href="../index.html#reads">Living</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Nordfield. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

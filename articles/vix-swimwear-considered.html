@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ViX Paula Hermanny: Match the Swimsuit to the Trip, Not the Trend | Nordfield</title>
+    <meta name="description" content="ViX files its resort swimwear by setting and coverage rather than by trend. How to pick a bikini top shape, choose a bottom off the coverage ladder, and layer the dress that finishes the day.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F4F4F2;
+            --paper:#FFFFFF;
+            --ink:#141414;
+            --grey:#82827C;
+            --line:#DADAD4;
+            --accent:#E4342A;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Inter',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            line-height:1.1;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1100px; margin:0 auto; padding:0 40px; }
+        .eyebrow {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+        }
+        header {
+            border-bottom:1px solid var(--line);
+            background:rgba(244,244,242,.92);
+            backdrop-filter:blur(8px);
+            position:sticky;
+            top:0;
+            z-index:99;
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:84px; }
+        .logo {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:700;
+            font-size:22px;
+            letter-spacing:-0.03em;
+            text-decoration:none;
+            color:var(--ink);
+        }
+        .logo span { color:var(--accent); }
+        .nav-links a {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            font-weight:500;
+            letter-spacing:.04em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:var(--ink);
+            margin-left:34px;
+            padding-bottom:4px;
+            border-bottom:1px solid transparent;
+            transition:.2s;
+        }
+        .nav-links a:hover { border-color:var(--ink); }
+
+        article { max-width:760px; margin:0 auto; padding:80px 0 0; }
+        .top-meta {
+            display:flex;
+            justify-content:space-between;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:30px;
+        }
+        article h1 { font-size:52px; margin-bottom:28px; }
+        article p { font-size:17.5px; color:var(--grey); margin-bottom:22px; }
+        article h2 { font-size:28px; margin:44px 0 16px; color:var(--ink); }
+        article h3 { font-size:20px; margin:0 0 12px; }
+        article strong { color:var(--ink); }
+        article ul { margin:0 0 22px 20px; }
+        article li { margin-bottom:10px; font-size:16.5px; color:var(--grey); }
+
+        .note {
+            border-left:2px solid var(--accent);
+            padding:8px 0 8px 26px;
+            margin:32px 0;
+        }
+        .note h4 { font-family:'Space Grotesk',sans-serif; font-size:16px; margin-bottom:8px; }
+        .note p { margin:0; font-size:16px; }
+
+        table { width:100%; border-collapse:collapse; margin:30px 0; }
+        th,td { padding:15px 14px; text-align:left; font-size:15px; border-bottom:1px solid var(--line); }
+        th {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            color:var(--grey);
+            border-bottom:1px solid var(--ink);
+        }
+        th a, td a { color:inherit; text-decoration:none; border-bottom:1px solid var(--line); }
+        th a:hover, td a:hover { border-color:var(--accent); color:var(--accent); }
+
+        .verdict {
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            padding:40px 0;
+            margin:44px 0;
+        }
+        .verdict h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+            margin-bottom:14px;
+        }
+        .verdict .n {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:52px;
+            font-weight:500;
+            letter-spacing:-0.03em;
+        }
+        .verdict .n b { color:var(--accent); font-weight:500; }
+        .verdict p { font-size:17px; color:var(--ink); margin:16px 0 0; }
+
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:0;
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            margin:44px 0;
+        }
+        .pros,.cons { padding:34px 30px; }
+        .pros { border-right:1px solid var(--line); }
+        .pros h3,.cons h3 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.12em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+            color:var(--grey);
+        }
+        .pros li,.cons li { margin-left:18px; font-size:15.5px; margin-bottom:9px; }
+
+        .cta { border:1px solid var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--grey); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Space Grotesk',sans-serif;
+            font-size:14px;
+            font-weight:600;
+            letter-spacing:.06em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:#fff;
+            background:var(--ink);
+            padding:17px 40px;
+            transition:.25s;
+        }
+        .btn:hover { background:var(--accent); }
+
+        .related { margin:0 auto 80px; max-width:760px; }
+        .related h2 {
+            font-size:22px;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:8px;
+        }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            text-decoration:none;
+            color:var(--ink);
+            padding:20px 0;
+            border-bottom:1px solid var(--line);
+            transition:.2s;
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            font-size:17px;
+        }
+        .related a:hover { padding-left:12px; color:var(--accent); }
+        .related a span { color:var(--grey); font-weight:400; font-size:13px; }
+
+        footer { border-top:1px solid var(--ink); padding:56px 0 32px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:44px; }
+        .foot-col h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+        }
+        .foot-col p { color:var(--grey); font-size:14.5px; max-width:320px; }
+        .foot-col a {
+            display:block;
+            text-decoration:none;
+            color:var(--grey);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:.2s;
+        }
+        .foot-col a:hover { color:var(--ink); }
+        .copyright { color:var(--grey); font-size:13px; border-top:1px solid var(--line); padding-top:24px; }
+
+        @media(max-width:768px){
+            .container{padding:0 24px;}
+            article h1{font-size:36px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .pros{border-right:none;border-bottom:1px solid var(--line);}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+        }
+        @media(max-width:560px){
+            .foot-grid{grid-template-columns:1fr;}
+            .related a span{display:none;}
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Nord<span>field</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="top-meta">
+        <span class="eyebrow">Swimwear</span>
+        <span class="eyebrow">5 November 2026</span>
+    </div>
+    <h1>ViX Paula Hermanny: Match the Swimsuit to the Trip, Not the Trend</h1>
+        <p>The usual mistake with resort swimwear is buying the suit first and inventing the trip afterwards. ViX Paula Hermanny reads more easily the other way round: decide where you will actually be standing — a hotel pool with the bar twelve steps away, a salt-water beach, a boat, or a dinner that starts at eight — and the shape of the suit follows almost on its own. Bikinis, One Pieces, Cover Ups and Clothing sit side by side at the top of the store, and the capsule in the current window, <em>Resort-27</em>, is presented as one story rather than a sale rail.</p>
+        <h2>The Suit Follows the Setting</h2>
+        <p>Chlorine and a lounger ask for something different from salt water and a shoreline. A pool day is mostly standing, walking to the bar and lying back down, so the suit can afford to be decorative: a thin strap, a bandeau, a print that photographs well against tile. Salt water is harder on everything. The salt stiffens fabric, the sun fades it, and a suit that shifts while you swim becomes a suit you spend the afternoon adjusting. If the plan involves actual swimming, buy for the movement and treat the deck as the second act. The One Pieces category exists for that gap, and the bikinis here are two separate decisions.</p>
+        <h2>The Top Is a Fit Question</h2>
+        <p>ViX does not sell one bikini top. It sells a triangle top, a bandeau and a DD cup top, and those three answer three different bodies rather than three price points. The triangle is the adjustable one: it ties, it moves, it flatters a smaller bust and gives you something to tighten before you swim. The bandeau is the clean line — no strap across the shoulder, a straight neckline under a cover-up — but it asks the most of the fit, because nothing holds it up except the band and your own confidence. The DD cup top solves a real problem instead of a stylistic one: a cup sized for the bust rather than a triangle stretched over it.</p>
+        <h2>The Bottom Is a Coverage Ladder</h2>
+        <p>The bottoms are filed by the exact thing two people will disagree about on the same beach. Read the list as a dial rather than a menu of trends, because each step buys back a little fabric or a little height. There is no correct setting — only the one you will still be comfortable in at four in the afternoon.</p>
+        <table>
+            <thead><tr><th>Bottom</th><th>Coverage</th><th>Where it earns its place</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Mini</td><td>Least fabric</td><td>Pool decks and boat days</td></tr>
+            <tr>
+            <td>Cheeky</td><td>Moderate back, low rise</td><td>The middle setting most people wear</td></tr>
+            <tr>
+            <td>Brazilian</td><td>Cheeky cut, higher leg</td><td>A longer leg under a high-waisted layer</td></tr>
+            <tr>
+            <td>Full coverage</td><td>Most fabric</td><td>Swimming, walking, family beaches</td></tr>
+            <tr>
+            <td>High waisted</td><td>Coverage up the torso</td><td>After lunch, after a flight</td></tr>
+            <tr>
+            <td>High leg</td><td>High on the hip</td><td>A long leg line with a close top</td></tr>
+            <tr>
+            <td>Side tie</td><td>Adjustable</td><td>When the fit is nearly right</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=05307dEsdPLjvFHcgZBB7GNp_a388FJbGjhBjQD5wCo1n_bCq9KYiPa980iPdD1YetXAVheW1pgHP2WveGMhje7Wys6TkPjqwmxPaXVQ_c_c&new=https%3A%2F%2Fwww.vixpaulahermanny.com" target="_blank" rel="sponsored nofollow noopener">Shop ViX</a>.</p>
+        <h2>One Pieces and the Case for Movement</h2>
+        <p>The One Pieces category is the quiet one, and it is where the practical money goes. A one-piece removes the two-piece problem — the gap at the waist when you stand up, the top that rides when you dive — and it doubles as a bodysuit under a skirt or a pair of trousers at lunch. On a trip with a lot of moving parts, one good one-piece does more work than three bikinis, and in a solid colour it will not date in photographs.</p>
+        <h2>The Layer That Ends the Day</h2>
+        <p>Cover Ups are not an afterthought; they are the difference between a swimsuit and an outfit. The dresses do most of that work, and the site prices them plainly: the <strong>Nora Long Dress</strong> in Berry Dots at <strong>$298</strong>, the <strong>Diana Midi Dress</strong> at the same $298, the <strong>Tyla Midi Dress</strong> in Blackberry at <strong>$238</strong>, and the <strong>Caterina Long Dress</strong> in Abyssal Blue at <strong>$998</strong> for the evening that deserves it. Two more are worth knowing: the <strong>Caterina Blouse</strong> at <strong>$328</strong> with the matching <strong>Caterina Pants</strong> at <strong>$468</strong>, which is a travel-day outfit rather than a beach one, and the <strong>Drica Jacket</strong> at <strong>$198</strong> for the hour when the sun drops and the wind picks up. A midi dress over a damp swimsuit is the most useful piece in resort packing: it covers, it dries, and it is acceptable in any restaurant that has ever turned away a sarong.</p>
+        <h2>What to Pack and What to Leave</h2>
+        <p>Two prints and two neutrals will cover a week. The current story runs Berry Dots and Blackberry alongside Abyssal Blue and Antique Rose, and the useful trick is to keep the prints in the swimwear and the solids in the clothing, so every layer works over every suit. The rest of the packing list is shorter than it feels:</p>
+        <ul>
+            <li>One one-piece for swimming and for lunch, in a solid colour.</li>
+            <li>Two bikinis built from the same top shape you already trust, in different coverage.</li>
+            <li>One midi or long dress that covers a wet suit and still reads as an outfit.</li>
+            <li>A jacket or blouse for the evening, and nothing else — the swimwear is the wardrobe.</li>
+        </ul>
+        <h2>What the Insiders Programme Changes</h2>
+        <p>The pricing here is a membership argument. Insiders get 20% off full-price pieces and 30% off orders over $700, plus free shipping and free returns, points and a birthday gift; subscribing to texts takes 15% off full-priced items. That rewards the person who buys the dress and the swimsuit in one order rather than the person who buys a single bikini top and pays the shipping. It does not reward buying things you did not want. Run the arithmetic on the basket you were going to build anyway, and if the total lands near the threshold, add the cover-up you genuinely needed rather than a fourth bikini bottom.</p>
+        <blockquote><p>A swimsuit is equipment for one specific afternoon. Buy it for the afternoon you are actually going to have, not the one in the photograph.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Pick the setting, then the top shape, then the bottom on the coverage dial, then one dress that covers everything. ViX is built as a wardrobe of pieces meant to be worn together, so the cheapest way to shop it is also the most faithful one.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=05307dEsdPLjvFHcgZBB7GNp_a388FJbGjhBjQD5wCo1n_bCq9KYiPa980iPdD1YetXAVheW1pgHP2WveGMhje7Wys6TkPjqwmxPaXVQ_c_c&new=https%3A%2F%2Fwww.vixpaulahermanny.com" target="_blank" rel="sponsored nofollow noopener">Shop ViX Paula Hermanny</a></p>
+        </div>
+        <p>Styles, colours and prices were checked against the ViX Paula Hermanny store. Stock and promotions change, so confirm the current listing before ordering.</p>
+        <p style="font-size:13px;color:#888;">ViX Paula Hermanny 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=05307dEsdPLjvFHcgZBB7GNp_a388FJbGjhBjQD5wCo1n_bCq9KYiPa980iPdD1YetXAVheW1pgHP2WveGMhje7Wys6TkPjqwmxPaXVQ_c_c&new=https%3A%2F%2Fwww.vixpaulahermanny.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Nordfield</h4>
+                <p>Considered, independent reviews for modern living. Written in Konstanz, read around the world.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Workspace</a>
+                <a href="../index.html#reads">Wardrobe</a>
+                <a href="../index.html#reads">Technology</a>
+                <a href="../index.html#reads">Living</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Nordfield. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>
