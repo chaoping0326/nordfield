@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monnalisa: comporre l'outfit da cerimonia per bambina | Nordfield</title>
+    <meta name="description" content="Come costruire un outfit Monnalisa partendo dalle scarpe: quali pezzi tartan scegliere, come spendere per livelli e cosa fare quando una taglia è esaurita.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F4F4F2;
+            --paper:#FFFFFF;
+            --ink:#141414;
+            --grey:#82827C;
+            --line:#DADAD4;
+            --accent:#E4342A;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Inter',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            line-height:1.1;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1100px; margin:0 auto; padding:0 40px; }
+        .eyebrow {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+        }
+        header {
+            border-bottom:1px solid var(--line);
+            background:rgba(244,244,242,.92);
+            backdrop-filter:blur(8px);
+            position:sticky;
+            top:0;
+            z-index:99;
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:84px; }
+        .logo {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:700;
+            font-size:22px;
+            letter-spacing:-0.03em;
+            text-decoration:none;
+            color:var(--ink);
+        }
+        .logo span { color:var(--accent); }
+        .nav-links a {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            font-weight:500;
+            letter-spacing:.04em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:var(--ink);
+            margin-left:34px;
+            padding-bottom:4px;
+            border-bottom:1px solid transparent;
+            transition:.2s;
+        }
+        .nav-links a:hover { border-color:var(--ink); }
+
+        article { max-width:760px; margin:0 auto; padding:80px 0 0; }
+        .top-meta {
+            display:flex;
+            justify-content:space-between;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:30px;
+        }
+        article h1 { font-size:52px; margin-bottom:28px; }
+        article p { font-size:17.5px; color:var(--grey); margin-bottom:22px; }
+        article h2 { font-size:28px; margin:44px 0 16px; color:var(--ink); }
+        article h3 { font-size:20px; margin:0 0 12px; }
+        article strong { color:var(--ink); }
+        article ul { margin:0 0 22px 20px; }
+        article li { margin-bottom:10px; font-size:16.5px; color:var(--grey); }
+
+        .note {
+            border-left:2px solid var(--accent);
+            padding:8px 0 8px 26px;
+            margin:32px 0;
+        }
+        .note h4 { font-family:'Space Grotesk',sans-serif; font-size:16px; margin-bottom:8px; }
+        .note p { margin:0; font-size:16px; }
+
+        table { width:100%; border-collapse:collapse; margin:30px 0; }
+        th,td { padding:15px 14px; text-align:left; font-size:15px; border-bottom:1px solid var(--line); }
+        th {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            color:var(--grey);
+            border-bottom:1px solid var(--ink);
+        }
+        th a, td a { color:inherit; text-decoration:none; border-bottom:1px solid var(--line); }
+        th a:hover, td a:hover { border-color:var(--accent); color:var(--accent); }
+
+        .verdict {
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            padding:40px 0;
+            margin:44px 0;
+        }
+        .verdict h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+            margin-bottom:14px;
+        }
+        .verdict .n {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:52px;
+            font-weight:500;
+            letter-spacing:-0.03em;
+        }
+        .verdict .n b { color:var(--accent); font-weight:500; }
+        .verdict p { font-size:17px; color:var(--ink); margin:16px 0 0; }
+
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:0;
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            margin:44px 0;
+        }
+        .pros,.cons { padding:34px 30px; }
+        .pros { border-right:1px solid var(--line); }
+        .pros h3,.cons h3 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.12em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+            color:var(--grey);
+        }
+        .pros li,.cons li { margin-left:18px; font-size:15.5px; margin-bottom:9px; }
+
+        .cta { border:1px solid var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--grey); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Space Grotesk',sans-serif;
+            font-size:14px;
+            font-weight:600;
+            letter-spacing:.06em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:#fff;
+            background:var(--ink);
+            padding:17px 40px;
+            transition:.25s;
+        }
+        .btn:hover { background:var(--accent); }
+
+        .related { margin:0 auto 80px; max-width:760px; }
+        .related h2 {
+            font-size:22px;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:8px;
+        }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            text-decoration:none;
+            color:var(--ink);
+            padding:20px 0;
+            border-bottom:1px solid var(--line);
+            transition:.2s;
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            font-size:17px;
+        }
+        .related a:hover { padding-left:12px; color:var(--accent); }
+        .related a span { color:var(--grey); font-weight:400; font-size:13px; }
+
+        footer { border-top:1px solid var(--ink); padding:56px 0 32px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:44px; }
+        .foot-col h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+        }
+        .foot-col p { color:var(--grey); font-size:14.5px; max-width:320px; }
+        .foot-col a {
+            display:block;
+            text-decoration:none;
+            color:var(--grey);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:.2s;
+        }
+        .foot-col a:hover { color:var(--ink); }
+        .copyright { color:var(--grey); font-size:13px; border-top:1px solid var(--line); padding-top:24px; }
+
+        @media(max-width:768px){
+            .container{padding:0 24px;}
+            article h1{font-size:36px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .pros{border-right:none;border-bottom:1px solid var(--line);}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+        }
+        @media(max-width:560px){
+            .foot-grid{grid-template-columns:1fr;}
+            .related a span{display:none;}
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Nord<span>field</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="top-meta">
+        <span class="eyebrow">Kidswear</span>
+        <span class="eyebrow">21 October 2026</span>
+    </div>
+    <h1>Monnalisa: comporre l'outfit da cerimonia per bambina</h1>
+        <p>La tentazione, davanti alla pagina di Monnalisa, è comprare il completo: gonna, blusa e cerchietto nello stesso tartan, tutto coordinato, tutto pronto. È anche il modo più costoso di vestire una bambina per una cerimonia, perché un completo si vede una volta e poi resta nell'armadio. L'ordine giusto è un altro: prima le scarpe, poi il pezzo tartan che si combina con quello che c'è già, e solo alla fine l'accessorio che tiene insieme il resto. Costa meno e si porta più spesso.</p>
+        <h2>Partire dalle scarpe, non dal vestito</h2>
+        <p>Le <strong>Ankle Boots with Fur Bow</strong> sono il punto di partenza più sensato, per un motivo pratico: sono l'unico pezzo dell'elenco che una bambina può indossare anche con i jeans, quindi non si esauriscono in una sera. Con un paio di stivaletti scuri si può scendere sul tartan rosso senza che l'insieme diventi una divisa scolastica. Le <strong>Slippers with Soft Pom Pom</strong> stanno invece su un altro piano: sono la scelta per una festa in casa o per il mattino di Natale, non per una cerimonia, e comprarle al posto degli stivaletti è l'errore più comune.</p>
+        <h2>Il tartan: quale pezzo scegliere per primo</h2>
+        <p>Nella famiglia tartan ci sono cinque pezzi: il <strong>Tartan Dress with Ruffles</strong>, la <strong>Monnalisa Tartan Skirt</strong>, i <strong>Tartan Frou Frou Shorts</strong>, la <strong>Monnalisa Tartan Bow Blouse</strong> e il <strong>Monnalisa Tartan Bow Headband</strong>. Il criterio per scegliere non è l'età ma il numero di occasioni: il vestito è il pezzo con il prezzo più alto e il minor numero di uscite possibili, la gonna e la blusa insieme coprono una cerimonia e una cena, i shorts sono l'unico pezzo che si porta anche in primavera. Se l'obiettivo è un solo acquisto, la gonna è la scelta più elastica; se l'obiettivo è una sola sera, il vestito è più diretto.</p>
+        <p>Un dettaglio che sfugge: il tartan è già un motivo forte, quindi il resto dell'outfit deve stare zitto. Calze bianche, dolcevita panna, cardigan navy: tutto funziona. Un secondo motivo, anche piccolo, trasforma la mise in un costume. La sezione <em>Get the look</em> propone abbinamenti completi: utile per le proporzioni, non come lista della spesa.</p>
+        <h2>L'accessorio che salva un outfit che hai già</h2>
+        <p>Il <strong>Monnalisa Tartan Bow Headband</strong> costa meno di ogni altro pezzo della famiglia tartan e ha la funzione più interessante: rende festivo un vestito semplice che la bambina ha già. È il classico acquisto da fare per primo quando il budget è basso, perché sposta l'attenzione sulla testa e lascia libero il resto. Nella stessa logica sta la <strong>Hello Kitty rhinestone T-shirt</strong>: non è un capo da cerimonia, ma è il regalo che una bambina sceglierebbe da sola, e serve a rendere il pacco meno formale.</p>
+        <h2>Quanto spendere: tre livelli, non una cifra</h2>
+        <p>I prezzi della selezione si distribuiscono su tre livelli molto netti. Il livello basso comprende slipper, T-shirt e cerchietto, tutti sotto la metà del pezzo più caro. Il livello medio comprende stivaletti, pigiama di raso, felpa con capretta e fiocchi, gonna e shorts: sono i pezzi che si indossano più di una volta. Il livello alto è quello del vestito con volant, che da solo costa più della gonna. Sapere in quale livello si sta comprando aiuta più del confronto tra sconti, perché il «fino al 55%» della pagina non dice quale prezzo avrà il singolo pezzo.</p>
+        <table>
+            <thead><tr><th>Pezzo</th><th>Ruolo nell'outfit</th><th>Quando comprarlo</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Ankle Boots with Fur Bow</td><td>La scarpa che regge tutto il resto</td><td>Per primo, se l'outfit deve durare oltre una sera</td></tr>
+            <tr>
+            <td>Monnalisa Tartan Skirt</td><td>Il pezzo tartan più versatile</td><td>Quando serve un solo acquisto a tema</td></tr>
+            <tr>
+            <td>Tartan Dress with Ruffles</td><td>La soluzione completa per una sera</td><td>Solo se la cerimonia è già fissata</td></tr>
+            <tr>
+            <td>Monnalisa Tartan Bow Blouse</td><td>Il pezzo che alleggerisce la gonna</td><td>In coppia con la gonna, non da sola</td></tr>
+            <tr>
+            <td>Tartan Frou Frou Shorts</td><td>La variante per la bella stagione</td><td>Se la festa è di giorno o in primavera</td></tr>
+            <tr>
+            <td>Monnalisa Tartan Bow Headband</td><td>L'accessorio che salva un vestito esistente</td><td>Per primo, se il budget è ridotto</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=48b30dPlVphO54TuIciAzN6KsAX_b9lv5aTriFNmmh15cIMHXiaZUCFIq6uZQb3l0J9FLu87rXhyIrdCXOr63pRXgcTQUerqL3PaWFA_c_c&new=https%3A%2F%2Fwww.monnalisa.com%2Fit-it%2F" target="_blank" rel="sponsored nofollow noopener">Shop Monnalisa</a>.</p>
+        <h2>Taglie: cosa controllare nella scheda</h2>
+        <p>Monnalisa è un marchio italiano e le taglie seguono l'età e l'altezza, ma la misura che conta è quella scritta nella scheda del singolo prodotto: tra un vestito e una felpa dello stesso numero la vestibilità cambia. Due controlli prima di pagare: la composizione, che spiega quanto il capo cede, e la lunghezza dichiarata, che sui vestiti con volant è la differenza tra un vestito da cerimonia e uno che sembra corto. Se la bambina è a cavallo tra due numeri e il capo è di tessuto rigido, conviene il numero più grande.</p>
+        <h2>Quando il pezzo è esaurito</h2>
+        <p>Sulla pagina diversi articoli riportano <em>Sold out</em>: non ha senso aspettare un ulteriore sconto su un pezzo non più disponibile nella taglia giusta. Se il pezzo che serve è esaurito, la sostituzione più semplice è nella stessa famiglia tartan: al posto del vestito, gonna e blusa; al posto degli stivaletti, le slipper se la festa è in casa. Le sezioni <em>Don't Miss out</em> e <em>Magazine</em> della pagina servono più a scoprire alternative che a trovare lo stesso articolo altrove.</p>
+        <h2>Cosa non comprare</h2>
+        <p>Tre acquisti da evitare. Il primo è il completo tartan intero, che si vede in una foto e poi non si ripete. Il secondo è il pigiama di raso comprato come regalo di Natale per una bambina che a Natale riceve già abiti da cerimonia: diventa il terzo cambio della sera. Il terzo è qualunque pezzo comprato perché il prezzo è scontato, senza una taglia verificata: sulle taglie dei bambini il reso è la parte più fastidiosa dell'acquisto, conviene evitarla in partenza.</p>
+        <ul>
+            <li>Scegli prima la scarpa, poi il pezzo tartan, poi l'accessorio.</li>
+            <li>Un solo motivo forte per outfit: se c'è il tartan, il resto resta tinta unita.</li>
+            <li>Verifica la taglia nella scheda del singolo prodotto, non nella tabella generale.</li>
+            <li>Se un pezzo è esaurito, sostituisci dentro la stessa famiglia tartan invece di cambiare stile.</li>
+            <li>Il cerchietto è il primo acquisto quando il budget è basso: costa meno e si usa di più.</li>
+        </ul>
+        <blockquote><p>Un outfit da cerimonia riuscito non è quello con più pezzi coordinati, ma quello in cui la bambina può correre, sedersi e sporcarsi senza che nessuno le dica di stare ferma.</p></blockquote>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=48b30dPlVphO54TuIciAzN6KsAX_b9lv5aTriFNmmh15cIMHXiaZUCFIq6uZQb3l0J9FLu87rXhyIrdCXOr63pRXgcTQUerqL3PaWFA_c_c&new=https%3A%2F%2Fwww.monnalisa.com%2Fit-it%2F" target="_blank" rel="sponsored nofollow noopener">Vai a Monnalisa</a></p>
+        </div>
+        <p>Riassumendo: stivaletti o cerchietto come primo acquisto, un solo pezzo tartan scelto in base alle occasioni reali, e il vestito con volant solo quando la data è già sul calendario. Le taglie vanno lette sulla scheda, i pezzi esauriti vanno sostituiti dentro la stessa famiglia, e i prezzi si confermano nel carrello.</p>
+        <p style="font-size:13px;color:#888;">Monnalisa 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=48b30dPlVphO54TuIciAzN6KsAX_b9lv5aTriFNmmh15cIMHXiaZUCFIq6uZQb3l0J9FLu87rXhyIrdCXOr63pRXgcTQUerqL3PaWFA_c_c&new=https%3A%2F%2Fwww.monnalisa.com%2Fit-it%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Nordfield</h4>
+                <p>Considered, independent reviews for modern living. Written in Konstanz, read around the world.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Workspace</a>
+                <a href="../index.html#reads">Wardrobe</a>
+                <a href="../index.html#reads">Technology</a>
+                <a href="../index.html#reads">Living</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Nordfield. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

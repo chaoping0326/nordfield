@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diamonds Factory: Fassung, Metall und Endpreis prüfen | Nordfield</title>
+    <meta name="description" content="Verlobungsringe, Eheringe und Labor-Diamanten: wie Fassung, Ringstil und Preisgarantie den Endpreis bestimmen, mit Preisliste ab 59 €.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F4F4F2;
+            --paper:#FFFFFF;
+            --ink:#141414;
+            --grey:#82827C;
+            --line:#DADAD4;
+            --accent:#E4342A;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Inter',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            line-height:1.1;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1100px; margin:0 auto; padding:0 40px; }
+        .eyebrow {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+        }
+        header {
+            border-bottom:1px solid var(--line);
+            background:rgba(244,244,242,.92);
+            backdrop-filter:blur(8px);
+            position:sticky;
+            top:0;
+            z-index:99;
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:84px; }
+        .logo {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:700;
+            font-size:22px;
+            letter-spacing:-0.03em;
+            text-decoration:none;
+            color:var(--ink);
+        }
+        .logo span { color:var(--accent); }
+        .nav-links a {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            font-weight:500;
+            letter-spacing:.04em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:var(--ink);
+            margin-left:34px;
+            padding-bottom:4px;
+            border-bottom:1px solid transparent;
+            transition:.2s;
+        }
+        .nav-links a:hover { border-color:var(--ink); }
+
+        article { max-width:760px; margin:0 auto; padding:80px 0 0; }
+        .top-meta {
+            display:flex;
+            justify-content:space-between;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:30px;
+        }
+        article h1 { font-size:52px; margin-bottom:28px; }
+        article p { font-size:17.5px; color:var(--grey); margin-bottom:22px; }
+        article h2 { font-size:28px; margin:44px 0 16px; color:var(--ink); }
+        article h3 { font-size:20px; margin:0 0 12px; }
+        article strong { color:var(--ink); }
+        article ul { margin:0 0 22px 20px; }
+        article li { margin-bottom:10px; font-size:16.5px; color:var(--grey); }
+
+        .note {
+            border-left:2px solid var(--accent);
+            padding:8px 0 8px 26px;
+            margin:32px 0;
+        }
+        .note h4 { font-family:'Space Grotesk',sans-serif; font-size:16px; margin-bottom:8px; }
+        .note p { margin:0; font-size:16px; }
+
+        table { width:100%; border-collapse:collapse; margin:30px 0; }
+        th,td { padding:15px 14px; text-align:left; font-size:15px; border-bottom:1px solid var(--line); }
+        th {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            color:var(--grey);
+            border-bottom:1px solid var(--ink);
+        }
+        th a, td a { color:inherit; text-decoration:none; border-bottom:1px solid var(--line); }
+        th a:hover, td a:hover { border-color:var(--accent); color:var(--accent); }
+
+        .verdict {
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            padding:40px 0;
+            margin:44px 0;
+        }
+        .verdict h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+            margin-bottom:14px;
+        }
+        .verdict .n {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:52px;
+            font-weight:500;
+            letter-spacing:-0.03em;
+        }
+        .verdict .n b { color:var(--accent); font-weight:500; }
+        .verdict p { font-size:17px; color:var(--ink); margin:16px 0 0; }
+
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:0;
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            margin:44px 0;
+        }
+        .pros,.cons { padding:34px 30px; }
+        .pros { border-right:1px solid var(--line); }
+        .pros h3,.cons h3 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.12em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+            color:var(--grey);
+        }
+        .pros li,.cons li { margin-left:18px; font-size:15.5px; margin-bottom:9px; }
+
+        .cta { border:1px solid var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--grey); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Space Grotesk',sans-serif;
+            font-size:14px;
+            font-weight:600;
+            letter-spacing:.06em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:#fff;
+            background:var(--ink);
+            padding:17px 40px;
+            transition:.25s;
+        }
+        .btn:hover { background:var(--accent); }
+
+        .related { margin:0 auto 80px; max-width:760px; }
+        .related h2 {
+            font-size:22px;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:8px;
+        }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            text-decoration:none;
+            color:var(--ink);
+            padding:20px 0;
+            border-bottom:1px solid var(--line);
+            transition:.2s;
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            font-size:17px;
+        }
+        .related a:hover { padding-left:12px; color:var(--accent); }
+        .related a span { color:var(--grey); font-weight:400; font-size:13px; }
+
+        footer { border-top:1px solid var(--ink); padding:56px 0 32px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:44px; }
+        .foot-col h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+        }
+        .foot-col p { color:var(--grey); font-size:14.5px; max-width:320px; }
+        .foot-col a {
+            display:block;
+            text-decoration:none;
+            color:var(--grey);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:.2s;
+        }
+        .foot-col a:hover { color:var(--ink); }
+        .copyright { color:var(--grey); font-size:13px; border-top:1px solid var(--line); padding-top:24px; }
+
+        @media(max-width:768px){
+            .container{padding:0 24px;}
+            article h1{font-size:36px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .pros{border-right:none;border-bottom:1px solid var(--line);}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+        }
+        @media(max-width:560px){
+            .foot-grid{grid-template-columns:1fr;}
+            .related a span{display:none;}
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Nord<span>field</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="top-meta">
+        <span class="eyebrow">Jewellery</span>
+        <span class="eyebrow">21 September 2026</span>
+    </div>
+    <h1>Diamonds Factory: Fassung, Metall und Endpreis prüfen</h1>
+        <p>Über den Alltag eines Rings entscheidet nicht der Stein, sondern die Fassung. Eine Krappenfassung hebt den Diamanten heraus und lässt viel Licht hinein, eine Zargenfassung legt ihn in einen geschlossenen Metallrand und schützt ihn dafür an der Kante. Wer den Ring jeden Tag trägt, im Haushalt, im Büro, mit Handschuhen, sollte diese eine Entscheidung vor allem anderen treffen. Auf der Startseite stehen beide Varianten direkt nebeneinander, und der Preisunterschied zwischen ihnen ist kleiner als der Unterschied im Tragegefühl.</p>
+        <h2>Sechs Ringstile, sechs verschiedene Aufgaben</h2>
+        <p>Die Kategorie „Ringstile“ listet <strong>Solitär</strong>, <strong>Seitenstein</strong>, <strong>Trilogie</strong>, <strong>Halo</strong>, <strong>Brautset</strong> und <strong>Vintage</strong>. Das ist keine Geschmacksfrage, sondern eine Frage der Wirkung: ein Solitär konzentriert alles auf einen Stein, ein Halo vergrößert optisch den Umriss mit kleineren Steinen, eine Trilogie verteilt das Gewicht auf drei Steine, und ein Brautset kombiniert Verlobungs- und Ehering, damit beide zusammenpassen. Wer später einen zweiten Ring dazukaufen will, sollte das Brautset zuerst prüfen, weil die Passform nachträglich teurer wird. Für schmale Hände ist der Seitenstein meist die bequemere Wahl, weil er den Stein tiefer sitzt als ein Solitär.</p>
+        <h2>Was die Startseite an Preisen wirklich zeigt</h2>
+        <p>Die Preisangaben sind Einstiegspreise mit dem Zusatz „ab“, und sie streuen so weit, dass ein Vergleich nur innerhalb einer Kategorie sinnvoll ist. Ein schlichter Trauring beginnt bei <strong>59 €</strong>, ein halber Eternity-Ring in Krappenfassung bei <strong>150 €</strong>, ein offener Wickelring bei <strong>159 €</strong>. Ein Solitär-Verlobungsring mit Krappenfassung liegt bei <strong>643 €</strong>, ein Zinken-Set-Ring bei <strong>790 €</strong>, ein Memoire-Ring mit Marquise-Diamanten und blauen Saphiren bei <strong>2.633 €</strong>. Wer die Zahlen als Rangliste liest, vergleicht Ringe, die unterschiedliche Aufgaben haben.</p>
+        <table>
+            <thead><tr><th>Kategorie</th><th>Beispiel von der Seite</th><th>Preis ab</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Trauring</td><td>Niedriger D-förmiger, bequem geschliffener Trauring</td><td>59 €</td></tr>
+            <tr>
+            <td>Halb Eternity</td><td>Halb Eternity Diamantring in Krappenfassung</td><td>150 €</td></tr>
+            <tr>
+            <td>Wickelring</td><td>Diamant-Set offener Wickelring</td><td>159 €</td></tr>
+            <tr>
+            <td>Vintage-Ehering</td><td>Perlenbesetzter Vintage-Ehering mit Diamanten</td><td>178 €</td></tr>
+            <tr>
+            <td>Anhänger</td><td>Diamant-Anhänger in Krappenfassung</td><td>179 €</td></tr>
+            <tr>
+            <td>Solitär</td><td>Solitär-Verlobungsring mit Krappenfassung</td><td>643 €</td></tr>
+            <tr>
+            <td>Tennisarmband</td><td>4-Zinken-Diamant-Tennisarmband</td><td>729 €</td></tr>
+            <tr>
+            <td>Memoire-Ring</td><td>Marquise-Diamanten mit blauen Saphiren</td><td>2.633 €</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=8b68EJEdik_bgwJbwYFe_a3djB8aS_bwyNZzGpCND5iL6LSBeqeqOcOiW743mnKJQNMF2IOM6IJhf4h9XMdeeV56sIEEiIoAP8llFwSfw_c_c&new=https%3A%2F%2Fwww.diamondsfactory.de%2F" target="_blank" rel="sponsored nofollow noopener">Shop Diamondsfactory</a>.</p>
+        <h2>Labor-Diamanten sind die günstigere Materialentscheidung</h2>
+        <p>Die Seite widmet der gezüchteten Variante einen eigenen Abschnitt und formuliert den Kern selbst: Labor-Diamanten bieten die gleichen physikalischen, chemischen und optischen Eigenschaften wie abgebaute Diamanten. Genau darum gehört diese Wahl vor die Wahl des Ringstils, nicht danach. Wenn das Material feststeht, verschiebt sich das Budget für Fassung und Größe deutlich, und ein größerer Stein in einer einfacheren Fassung wird plötzlich möglich. Umgekehrt gilt: Wer zuerst den Stil aussucht und dann das Material, zahlt am Ende für die Optik und spart an der Stelle, die man täglich sieht.</p>
+        <h2>Preisgarantie, Rückgabe und Garantie sind Geld</h2>
+        <p>Drei Zusagen stehen direkt unter dem Hauptbanner: <strong>Preisgarantie</strong>, <strong>verlängertes Rückgaberecht</strong> und <strong>lebenslange Garantie</strong>. Die Preisgarantie ist die einzige, die man selbst auslösen kann, und sie funktioniert nur mit einem Beleg: Wer ein vergleichbares Produkt günstiger findet, sollte den Screenshot behalten, bevor er bestellt. Das Rückgaberecht ist der Grund, warum ein Ring mit unbekannter Größe überhaupt bestellbar ist. Und die lebenslange Garantie betrifft die Verarbeitung, nicht den Stein, also lohnt der Blick in die Bedingungen, bevor man sie als Argument im Gespräch benutzt.</p>
+        <h2>Der Showroom-Termin rechnet sich erst ab 1.800 €</h2>
+        <p>Für einen persönlichen oder virtuellen Termin in den Stores wirbt die Seite mit <strong>100 € Nachlass auf Bestellungen über 1.800 €</strong>. Das ist ein Rabatt von rund fünfeinhalb Prozent, und er ist nur dann ein Vorteil, wenn die Bestellung ohnehin in dieser Größenordnung liegt. Bei einem Ring für 643 € bringt der Termin nichts außer der Beratung, die man aber auch ohne Rabatt bekommt. Wer den Termin plant, sollte ihn als Anlass nehmen, zwei oder drei Fassungen nebeneinander zu sehen; die Rabattgrenze ist dann ein Nebeneffekt, nicht das Ziel.</p>
+        <h2>Punzierung und Zertifikate als Qualitätsbeleg</h2>
+        <p>Die Seite verweist auf <strong>National Association of Jewellers</strong>, <strong>Assay Assured</strong> und das <strong>Assay Office London</strong> und erklärt, dass alle Produkte mit einem Echtheitsstempel versehen werden, auch wenn das britische Gesetz Ausnahmen zulässt. Für Käufer in Deutschland ist das ein indirekter Beleg: Der Stempel sagt, welches Metall verarbeitet wurde, nicht wie gut der Stein ist. Wer wissen will, was er kauft, fragt nach dem Zertifikat zum Stein und prüft die Punze am Ring, statt sich auf das Logo im Footer zu verlassen.</p>
+        <h2>Was man nicht tun sollte</h2>
+        <ul>
+            <li>Keine Ringgröße schätzen. Erst messen, dann bestellen; das Rückgaberecht ist die Versicherung, nicht die Methode.</li>
+            <li>Den Stil nicht nach dem Stein aussuchen, sondern nach der Tragehäufigkeit.</li>
+            <li>Die Preisgarantie nicht ohne Screenshot und Produktlink reklamieren.</li>
+            <li>Den Showroom-Rabatt nicht als Grund für eine größere Bestellung nehmen.</li>
+            <li>Labor-Diamant und Naturstein nicht im selben Preiskorb vergleichen, ohne das Material zu notieren.</li>
+        </ul>
+        <blockquote><p>Die Fassung entscheidet, wie der Ring in fünf Jahren aussieht, und das Material entscheidet, wie groß der Stein heute sein darf. Alles andere ist Verhandlung.</p></blockquote>
+        <h2>Die Reihenfolge, die Geld spart</h2>
+        <p>Erst das Material, dann die Fassung, dann der Stil, dann die Größe, zuletzt der Preis. Wer in dieser Reihenfolge arbeitet, landet selten bei dem Ring, den die Startseite als Erstes zeigt, und meistens bei einem, der zum Alltag passt. Die Zahlungsoptionen über Klarna, also sofort, später oder in Raten, sind dabei ein Zeitwerkzeug und kein Rabatt: Sie verschieben den Zahlungszeitpunkt, nicht den Preis.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=8b68EJEdik_bgwJbwYFe_a3djB8aS_bwyNZzGpCND5iL6LSBeqeqOcOiW743mnKJQNMF2IOM6IJhf4h9XMdeeV56sIEEiIoAP8llFwSfw_c_c&new=https%3A%2F%2Fwww.diamondsfactory.de%2F" target="_blank" rel="sponsored nofollow noopener">Zum Shop</a></p>
+        </div>
+        <p>Die Startseite zeigt viele Ringe und wenige Entscheidungshilfen, also bringt man die Hilfe selbst mit. Material, Fassung, Stil, Größe, Preis, in dieser Reihenfolge. Die Bewertung auf der Seite liegt bei <strong>4,5 von 5</strong> aus <strong>1.348 Bewertungen</strong> auf Trustpilot, was ein Hinweis auf die Abwicklung ist und kein Urteil über den einzelnen Ring. Preise und Aktionen ändern sich, deshalb zählt am Ende der Betrag im Warenkorb.</p>
+        <p style="font-size:13px;color:#888;">Diamondsfactory 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=8b68EJEdik_bgwJbwYFe_a3djB8aS_bwyNZzGpCND5iL6LSBeqeqOcOiW743mnKJQNMF2IOM6IJhf4h9XMdeeV56sIEEiIoAP8llFwSfw_c_c&new=https%3A%2F%2Fwww.diamondsfactory.de%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Nordfield</h4>
+                <p>Considered, independent reviews for modern living. Written in Konstanz, read around the world.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Workspace</a>
+                <a href="../index.html#reads">Wardrobe</a>
+                <a href="../index.html#reads">Technology</a>
+                <a href="../index.html#reads">Living</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Nordfield. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

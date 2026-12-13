@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modivo: come scegliere le scarpe senza perdersi | Nordfield</title>
+    <meta name="description" content="Guida pratica a modivo.it: come leggere il catalogo, quali marchi coprono quali ruoli, dove stanno gli sconti e cosa controllare prima di ordinare un paio.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F4F4F2;
+            --paper:#FFFFFF;
+            --ink:#141414;
+            --grey:#82827C;
+            --line:#DADAD4;
+            --accent:#E4342A;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Inter',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            line-height:1.1;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1100px; margin:0 auto; padding:0 40px; }
+        .eyebrow {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+        }
+        header {
+            border-bottom:1px solid var(--line);
+            background:rgba(244,244,242,.92);
+            backdrop-filter:blur(8px);
+            position:sticky;
+            top:0;
+            z-index:99;
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:84px; }
+        .logo {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:700;
+            font-size:22px;
+            letter-spacing:-0.03em;
+            text-decoration:none;
+            color:var(--ink);
+        }
+        .logo span { color:var(--accent); }
+        .nav-links a {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            font-weight:500;
+            letter-spacing:.04em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:var(--ink);
+            margin-left:34px;
+            padding-bottom:4px;
+            border-bottom:1px solid transparent;
+            transition:.2s;
+        }
+        .nav-links a:hover { border-color:var(--ink); }
+
+        article { max-width:760px; margin:0 auto; padding:80px 0 0; }
+        .top-meta {
+            display:flex;
+            justify-content:space-between;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:30px;
+        }
+        article h1 { font-size:52px; margin-bottom:28px; }
+        article p { font-size:17.5px; color:var(--grey); margin-bottom:22px; }
+        article h2 { font-size:28px; margin:44px 0 16px; color:var(--ink); }
+        article h3 { font-size:20px; margin:0 0 12px; }
+        article strong { color:var(--ink); }
+        article ul { margin:0 0 22px 20px; }
+        article li { margin-bottom:10px; font-size:16.5px; color:var(--grey); }
+
+        .note {
+            border-left:2px solid var(--accent);
+            padding:8px 0 8px 26px;
+            margin:32px 0;
+        }
+        .note h4 { font-family:'Space Grotesk',sans-serif; font-size:16px; margin-bottom:8px; }
+        .note p { margin:0; font-size:16px; }
+
+        table { width:100%; border-collapse:collapse; margin:30px 0; }
+        th,td { padding:15px 14px; text-align:left; font-size:15px; border-bottom:1px solid var(--line); }
+        th {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            color:var(--grey);
+            border-bottom:1px solid var(--ink);
+        }
+        th a, td a { color:inherit; text-decoration:none; border-bottom:1px solid var(--line); }
+        th a:hover, td a:hover { border-color:var(--accent); color:var(--accent); }
+
+        .verdict {
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            padding:40px 0;
+            margin:44px 0;
+        }
+        .verdict h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+            margin-bottom:14px;
+        }
+        .verdict .n {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:52px;
+            font-weight:500;
+            letter-spacing:-0.03em;
+        }
+        .verdict .n b { color:var(--accent); font-weight:500; }
+        .verdict p { font-size:17px; color:var(--ink); margin:16px 0 0; }
+
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:0;
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            margin:44px 0;
+        }
+        .pros,.cons { padding:34px 30px; }
+        .pros { border-right:1px solid var(--line); }
+        .pros h3,.cons h3 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.12em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+            color:var(--grey);
+        }
+        .pros li,.cons li { margin-left:18px; font-size:15.5px; margin-bottom:9px; }
+
+        .cta { border:1px solid var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--grey); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Space Grotesk',sans-serif;
+            font-size:14px;
+            font-weight:600;
+            letter-spacing:.06em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:#fff;
+            background:var(--ink);
+            padding:17px 40px;
+            transition:.25s;
+        }
+        .btn:hover { background:var(--accent); }
+
+        .related { margin:0 auto 80px; max-width:760px; }
+        .related h2 {
+            font-size:22px;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:8px;
+        }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            text-decoration:none;
+            color:var(--ink);
+            padding:20px 0;
+            border-bottom:1px solid var(--line);
+            transition:.2s;
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            font-size:17px;
+        }
+        .related a:hover { padding-left:12px; color:var(--accent); }
+        .related a span { color:var(--grey); font-weight:400; font-size:13px; }
+
+        footer { border-top:1px solid var(--ink); padding:56px 0 32px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:44px; }
+        .foot-col h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+        }
+        .foot-col p { color:var(--grey); font-size:14.5px; max-width:320px; }
+        .foot-col a {
+            display:block;
+            text-decoration:none;
+            color:var(--grey);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:.2s;
+        }
+        .foot-col a:hover { color:var(--ink); }
+        .copyright { color:var(--grey); font-size:13px; border-top:1px solid var(--line); padding-top:24px; }
+
+        @media(max-width:768px){
+            .container{padding:0 24px;}
+            article h1{font-size:36px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .pros{border-right:none;border-bottom:1px solid var(--line);}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+        }
+        @media(max-width:560px){
+            .foot-grid{grid-template-columns:1fr;}
+            .related a span{display:none;}
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Nord<span>field</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="top-meta">
+        <span class="eyebrow">Fashion</span>
+        <span class="eyebrow">27 September 2026</span>
+    </div>
+    <h1>Modivo: come scegliere le scarpe senza perdersi</h1>
+        <p>La prima cosa che si nota aprendo modivo.it non è una scarpa: è la parete dei marchi. Reebok, New Balance, adidas, DC Shoes, Hunter, Nine West, Liu Jo, Karl Lagerfeld, Polo Ralph Lauren, Tommy Hilfiger, Boss, Guess, Kappa, G-Star, Rinascimento. Da lì si capisce subito che non è un negozio monomarca ma un grande magazzino online, e che il paio giusto va cercato per ruolo e per marchio, non scorrendo una lista infinita di modelli. Questa guida serve a restringere il campo prima di aprire il filtro.</p>
+        <h2>Com'è organizzato il catalogo</h2>
+        <p>La navigazione principale si divide in quattro ingressi: DONNA, UOMO, BAMBINO e BORSE. Il fatto che le borse abbiano un ingresso autonomo, invece di essere una sottocategoria dell'abbigliamento, dice molto su come è costruito il sito: la borsa è trattata come un reparto a sé, con un'assortimento che vale la pena guardare separatamente dalle scarpe. Sotto la navigazione scorre il carosello dei marchi, con la formula <em>Esplora l'offerta dei migliori marchi</em>: è il punto di partenza più rapido per capire se il brand che hai in testa è presente, prima ancora di cercarlo.</p>
+        <p>Il secondo livello è quello delle campagne. In home compaiono tre messaggi diversi: <strong>Nuova eleganza fino al -30%</strong>, <strong>Migliaia di prodotti scontati</strong> e una campagna di iscrizione chiamata <em>GUEST LIST</em>, con l'invito a entrare nella lista. Sono tre porte d'ingresso allo stesso magazzino, ognuna già filtrata: conviene aprire quella che corrisponde al tuo obiettivo.</p>
+        <h2>Le sneaker: tre livelli, non trenta</h2>
+        <p>Il modo più rapido per orientarsi tra le sneaker è dividere i marchi per funzione invece di scorrere i modelli. Al primo livello stanno i marchi sportivi veri, Reebok, adidas e New Balance: sono quelli su cui ha senso cercare una scarpa da camminare tutto il giorno, perché il catalogo è profondo e le taglie tendono a essere complete. Al secondo livello sta la fascia street e skate, con DC Shoes, Kappa e G-Star: qui il modello conta più del brand, e la scarpa si compra per la forma, non per il logo.</p>
+        <p>Il terzo livello è quello elegante e casual curato, dove troviamo Nine West, Liu Jo, Karl Lagerfeld, Polo Ralph Lauren, Tommy Hilfiger e Boss. È la fascia in cui si concentrano le occasioni sbagliate: si compra una sneaker bianca «da abbinare a tutto» e si scopre che il marchio la costruisce su una forma stretta, pensata per un piede diverso dal proprio.</p>
+        <h2>Stivali e stagione: dove Hunter cambia le regole</h2>
+        <p>Hunter è il nome che nel carosello dei marchi segnala immediatamente una cosa: gli stivali. Se l'obiettivo è un paio da maltempo, partire da quel marchio è più sensato che filtrare per categoria, perché il resto dell'assortimento invernale è molto più eterogeneo. Con gli stivali alti vale una regola pratica: il numero si sceglie sul piede nudo, non su quello con il calzetto grosso. Se invece cerchi un'alternativa più elegante allo stivale tecnico, Nine West e Liu Jo coprono quella richiesta nello stesso catalogo.</p>
+        <h2>Le borse: perché conviene guardarle dopo</h2>
+        <p>Il reparto BORSE è ampio e tentatore, ma l'ordine giusto è scarpe prima, borsa dopo. Il motivo è banale: la borsa si sceglie sul colore e sul materiale delle scarpe che porti davvero, non su quelle che immagini di portare. La sezione <em>Migliaia di prodotti scontati</em> include anche le borse, quindi è facile finire con due acquisti scontati che non si parlano tra loro. Un paio di sneaker sportive e una borsa strutturata funzionano; due pezzi dello stesso registro rischiano di annullarsi.</p>
+        <table>
+            <thead><tr><th>Marchio</th><th>Ruolo nel guardaroba</th><th>Quando comprarlo</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Reebok, adidas, New Balance</td><td>Sneaker da tutti i giorni</td><td>Quando ti serve un paio da camminare, non da esibire</td></tr>
+            <tr>
+            <td>DC Shoes, Kappa, G-Star</td><td>Street e skate</td><td>Quando la forma del modello conta più del marchio</td></tr>
+            <tr>
+            <td>Nine West, Liu Jo</td><td>Elegante e cerimonia</td><td>Quando hai già il resto dell'outfit e manca solo la scarpa</td></tr>
+            <tr>
+            <td>Hunter</td><td>Stivali da maltempo</td><td>A inizio stagione, prima che le taglie si assottiglino</td></tr>
+            <tr>
+            <td>Karl Lagerfeld, Boss, Polo Ralph Lauren</td><td>Casual curato</td><td>Quando vuoi un paio riconoscibile ma non tecnico</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2b77eYh8kriro0nEQV46UfZ5XwNKsJGn_a_b_aRsjoSE7EVjoKTrqQvEtLUAVGMZZRSDd_b6BuNB81eNN3FNIbq2fZZAjSjKXnv3R36Emw_c_c&new=https%3A%2F%2Fmodivo.it%2F" target="_blank" rel="sponsored nofollow noopener">Shop Modivo</a>.</p>
+        <h2>Gli sconti: come leggerli senza farsi ingannare</h2>
+        <p>Le due campagne più visibili in home sono quella fino al -30% e quella dei prodotti scontati. Sono selezioni diverse, e la stessa scarpa può stare in una campagna e non nell'altra: se un modello ti interessa, aprirlo dalla scheda marchio e confrontarlo con la selezione scontata è il modo più sicuro per capire quale prezzo si applica. I prezzi validi sono sempre quelli indicati sulla scheda del prodotto, perché cambiano con la campagna e con la taglia disponibile; nessuna guida può dirti in anticipo quanto costerà un paio la settimana prossima.</p>
+        <h2>Taglia e resa: cosa controllare prima di pagare</h2>
+        <p>La vestibilità cambia da marchio a marchio, e nello stesso marchio cambia tra una linea sportiva e una linea elegante. Prima di confermare, tre controlli: la misura dichiarata nella scheda, il tipo di calzata (se il modello è descritto come stretto o comodo) e il colore reale, che nelle foto di catalogo è quasi sempre più freddo o più chiaro. Se esiti tra due numeri, prendi il più grande solo se la scarpa è chiusa e invernale.</p>
+        <h2>Cosa evitare</h2>
+        <p>Tre errori ricorrenti. Il primo è comprare due paia dello stesso registro nella stessa sessione, per esempio due sneaker bianche di marchi diversi: sembrano diverse in foto e identiche ai piedi. Il secondo è comprare la scarpa di tendenza del marchio sbagliato, cioè un modello elegante da un brand sportivo o una sneaker tecnica da un marchio di cerimonia: il prezzo è simile, la costruzione no. Il terzo è dimenticare il reparto BAMBINO, che sullo stesso sito copre le taglie dei bambini e permette di abbinare genitore e figlio senza cambiare negozio.</p>
+        <ul>
+            <li>Parti dal ruolo della scarpa, non dal marchio: camminare, lavorare, uscire la sera, maltempo.</li>
+            <li>Apri la selezione scontata e la scheda marchio per lo stesso modello, e confronta.</li>
+            <li>Controlla la calzata dichiarata prima di scegliere tra due numeri.</li>
+            <li>Compra le scarpe prima della borsa, non il contrario.</li>
+            <li>Se cerchi stivali, guarda Hunter per primi e da lì confronta il resto.</li>
+        </ul>
+        <blockquote><p>Su un catalogo così ampio la domanda giusta non è quale scarpa comprare, ma quale ruolo nel guardaroba ti manca: da lì il marchio si sceglie in due minuti.</p></blockquote>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2b77eYh8kriro0nEQV46UfZ5XwNKsJGn_a_b_aRsjoSE7EVjoKTrqQvEtLUAVGMZZRSDd_b6BuNB81eNN3FNIbq2fZZAjSjKXnv3R36Emw_c_c&new=https%3A%2F%2Fmodivo.it%2F" target="_blank" rel="sponsored nofollow noopener">Scopri Modivo</a></p>
+        </div>
+        <p>Modivo funziona bene se lo tratti come un magazzino organizzato e non come una vetrina: quattro ingressi, un carosello di marchi, due campagne sconti e un reparto borse separato. Decidi prima il ruolo della scarpa, poi il marchio, poi la taglia. Il resto, dal prezzo alla disponibilità, si legge sulla scheda del prodotto nel momento in cui apri il carrello.</p>
+        <p style="font-size:13px;color:#888;">Modivo 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2b77eYh8kriro0nEQV46UfZ5XwNKsJGn_a_b_aRsjoSE7EVjoKTrqQvEtLUAVGMZZRSDd_b6BuNB81eNN3FNIbq2fZZAjSjKXnv3R36Emw_c_c&new=https%3A%2F%2Fmodivo.it%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Nordfield</h4>
+                <p>Considered, independent reviews for modern living. Written in Konstanz, read around the world.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Workspace</a>
+                <a href="../index.html#reads">Wardrobe</a>
+                <a href="../index.html#reads">Technology</a>
+                <a href="../index.html#reads">Living</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Nordfield. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

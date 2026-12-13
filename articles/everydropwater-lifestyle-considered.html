@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EveryDrop filters: number, colour and the six-month clock | Nordfield</title>
+    <meta name="description" content="Filter A through 6, Triple Filtration and the NSF/ANSI footnotes, plus how the subscription discount and the US-only checkout change what you should buy.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F4F4F2;
+            --paper:#FFFFFF;
+            --ink:#141414;
+            --grey:#82827C;
+            --line:#DADAD4;
+            --accent:#E4342A;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Inter',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            line-height:1.1;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1100px; margin:0 auto; padding:0 40px; }
+        .eyebrow {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+        }
+        header {
+            border-bottom:1px solid var(--line);
+            background:rgba(244,244,242,.92);
+            backdrop-filter:blur(8px);
+            position:sticky;
+            top:0;
+            z-index:99;
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:84px; }
+        .logo {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:700;
+            font-size:22px;
+            letter-spacing:-0.03em;
+            text-decoration:none;
+            color:var(--ink);
+        }
+        .logo span { color:var(--accent); }
+        .nav-links a {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            font-weight:500;
+            letter-spacing:.04em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:var(--ink);
+            margin-left:34px;
+            padding-bottom:4px;
+            border-bottom:1px solid transparent;
+            transition:.2s;
+        }
+        .nav-links a:hover { border-color:var(--ink); }
+
+        article { max-width:760px; margin:0 auto; padding:80px 0 0; }
+        .top-meta {
+            display:flex;
+            justify-content:space-between;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:30px;
+        }
+        article h1 { font-size:52px; margin-bottom:28px; }
+        article p { font-size:17.5px; color:var(--grey); margin-bottom:22px; }
+        article h2 { font-size:28px; margin:44px 0 16px; color:var(--ink); }
+        article h3 { font-size:20px; margin:0 0 12px; }
+        article strong { color:var(--ink); }
+        article ul { margin:0 0 22px 20px; }
+        article li { margin-bottom:10px; font-size:16.5px; color:var(--grey); }
+
+        .note {
+            border-left:2px solid var(--accent);
+            padding:8px 0 8px 26px;
+            margin:32px 0;
+        }
+        .note h4 { font-family:'Space Grotesk',sans-serif; font-size:16px; margin-bottom:8px; }
+        .note p { margin:0; font-size:16px; }
+
+        table { width:100%; border-collapse:collapse; margin:30px 0; }
+        th,td { padding:15px 14px; text-align:left; font-size:15px; border-bottom:1px solid var(--line); }
+        th {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            color:var(--grey);
+            border-bottom:1px solid var(--ink);
+        }
+        th a, td a { color:inherit; text-decoration:none; border-bottom:1px solid var(--line); }
+        th a:hover, td a:hover { border-color:var(--accent); color:var(--accent); }
+
+        .verdict {
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            padding:40px 0;
+            margin:44px 0;
+        }
+        .verdict h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+            margin-bottom:14px;
+        }
+        .verdict .n {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:52px;
+            font-weight:500;
+            letter-spacing:-0.03em;
+        }
+        .verdict .n b { color:var(--accent); font-weight:500; }
+        .verdict p { font-size:17px; color:var(--ink); margin:16px 0 0; }
+
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:0;
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            margin:44px 0;
+        }
+        .pros,.cons { padding:34px 30px; }
+        .pros { border-right:1px solid var(--line); }
+        .pros h3,.cons h3 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.12em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+            color:var(--grey);
+        }
+        .pros li,.cons li { margin-left:18px; font-size:15.5px; margin-bottom:9px; }
+
+        .cta { border:1px solid var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--grey); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Space Grotesk',sans-serif;
+            font-size:14px;
+            font-weight:600;
+            letter-spacing:.06em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:#fff;
+            background:var(--ink);
+            padding:17px 40px;
+            transition:.25s;
+        }
+        .btn:hover { background:var(--accent); }
+
+        .related { margin:0 auto 80px; max-width:760px; }
+        .related h2 {
+            font-size:22px;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:8px;
+        }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            text-decoration:none;
+            color:var(--ink);
+            padding:20px 0;
+            border-bottom:1px solid var(--line);
+            transition:.2s;
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            font-size:17px;
+        }
+        .related a:hover { padding-left:12px; color:var(--accent); }
+        .related a span { color:var(--grey); font-weight:400; font-size:13px; }
+
+        footer { border-top:1px solid var(--ink); padding:56px 0 32px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:44px; }
+        .foot-col h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+        }
+        .foot-col p { color:var(--grey); font-size:14.5px; max-width:320px; }
+        .foot-col a {
+            display:block;
+            text-decoration:none;
+            color:var(--grey);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:.2s;
+        }
+        .foot-col a:hover { color:var(--ink); }
+        .copyright { color:var(--grey); font-size:13px; border-top:1px solid var(--line); padding-top:24px; }
+
+        @media(max-width:768px){
+            .container{padding:0 24px;}
+            article h1{font-size:36px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .pros{border-right:none;border-bottom:1px solid var(--line);}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+        }
+        @media(max-width:560px){
+            .foot-grid{grid-template-columns:1fr;}
+            .related a span{display:none;}
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Nord<span>field</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="top-meta">
+        <span class="eyebrow">Water Filters</span>
+        <span class="eyebrow">25 September 2026</span>
+    </div>
+    <h1>EveryDrop filters: number, colour and the six-month clock</h1>
+        <p>EveryDrop names its filters with a number and a colour, and that naming is the most useful thing on the page. Filter A is blue, Filter 1 is purple, Filter 2 is orange, Filter 3 is aqua, Filter 4 is green, Filter 5 is pink and Filter 6 is navy. If your fridge manual says one of those, you are done in a minute. If it does not, the number is the only detail worth searching for, and the brand badge on the fridge door will not help you find it.</p>
+        <h2>The number is the compatibility, not the brand</h2>
+        <p>EveryDrop is the official filter for <strong>Whirlpool, Maytag, KitchenAid, JennAir and Amana</strong>, and the page says so plainly. That is a statement about which fridges these cartridges are built for, not a claim that any of them fits every model from those brands. The support tool for that question is the <strong>Filter Finder</strong>, which asks for the refrigerator details and returns the matching number. Use it before you browse, because the catalogue is organised by filter number and browsing it without one is how people order twice.</p>
+        <h2>Triple Filtration, stage by stage</h2>
+        <p>The technology section is more specific than most water-filter marketing, and it is worth reading in order. The core is activated carbon, and the three stages are arranged outside in. Knowing which stage does what tells you why a filter that is fine for chlorine can still be the wrong choice for a household worried about lead, and why the claim list varies between cartridges.</p>
+        <table>
+            <thead><tr><th>Stage</th><th>What it catches</th><th>Why it matters</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Particle filtration</td><td>Sediment and asbestos</td><td>Protects the later stages from clogging</td></tr>
+            <tr>
+            <td>Micro filtration</td><td>Microplastics and waterborne parasites</td><td>The stage behind the 99% microplastics claim</td></tr>
+            <tr>
+            <td>Absorption filtration</td><td>Heavy metals and chlorine</td><td>Taste, odour and the metals people actually ask about</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4ae0hZ7UQfUat28_bZ3N0S9rVNKjNYW3xMvFJtyihEs9N8FbiFBTG1OjBBF1edPhxwCUj5r9nPW3U3itY0HDm68ukh2rNo84pGvGQ9Q_c_c&new=https%3A%2F%2Fwww.everydropwater.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Everydropwater</a>.</p>
+        <h2>Read the asterisk on the 75-contaminant line</h2>
+        <p>The headline claim is a reduction of <strong>up to 75</strong> potentially harmful contaminants, including <strong>99% of microplastics</strong>, and the page lists lead, pharmaceuticals, VOCs, heavy metals and chlorine among them. Two footnotes do the real work. The first says contaminants reduced may vary by filter, with a pointer to the individual product page. The second says the filters are certified by an ANSI-accredited body to <strong>NSF/ANSI 42, 53, 401 and 372</strong> for the specified claims on the performance data sheet. If a specific contaminant is the reason you are buying, go to the data sheet for that filter number; the homepage number is a ceiling, not a promise for every cartridge.</p>
+        <h2>Six months is the interval, not a target</h2>
+        <p>The page is direct about replacement: change the refrigerator filter <strong>every six months</strong>. It is the single most useful sentence on the site, because the failure mode of a water filter is not a dramatic breakdown, it is a cartridge left in for two years while the flow slows and the taste quietly changes. Put the date in the calendar when the cartridge goes in, not when you notice the ice tasting odd. A reminder you set yourself is worth more than any indicator light.</p>
+        <h2>The subscription is a discount plus a schedule</h2>
+        <p>The subscribe-and-save offer is <strong>20% off</strong>, described as applying to the first order and every refill, which makes it the cheapest route if you are going to keep replacing the same cartridge. The mechanics are laid out in four lines: pick a delivery frequency, no charge until the order is on its way, a reminder before every delivery, and skip or cancel any time from the account. That last line is the one that decides whether a subscription is worth it, and it is unusually clear here. Two cartridges a year at 20% off is a real saving; a schedule you forget about is not.</p>
+        <h2>The checkout is US-only</h2>
+        <p>The site asks for a US ZIP code and states that it ships only within the United States, which is worth knowing before you spend time choosing. It also means the filter catalogue is built around US appliance models, so a fridge bought in another market may not appear in the Finder at all. If you are buying for a US address from abroad, the practical approach is to get the model number from the appliance first and search the cartridge number directly rather than working through the compatibility menus.</p>
+        <h2>What not to do</h2>
+        <ul>
+            <li>Do not buy by fridge brand alone; the number and colour identify the cartridge.</li>
+            <li>Do not assume every EveryDrop filter reduces the same contaminant list.</li>
+            <li>Do not subscribe before you have confirmed the number fits the appliance.</li>
+            <li>Do not leave a cartridge in past six months and expect the flow to recover.</li>
+            <li>Do not order from outside the US without a US delivery address.</li>
+        </ul>
+        <blockquote><p>The number on the box is the compatibility question and the certification sheet is the performance question. Neither one is answered by the brand on the fridge door.</p></blockquote>
+        <h2>The order to buy in</h2>
+        <p>Find the model number on the appliance, run it through the Filter Finder, open the performance data sheet for that specific cartridge, and only then decide whether the contaminant list answers your concern. If it does, the subscription at 20% is the sensible way to keep it current, with the frequency set to twice a year and a reminder on the calendar. If you are not sure of the number, buy one, fit it, and subscribe afterwards rather than committing to a schedule on a guess.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4ae0hZ7UQfUat28_bZ3N0S9rVNKjNYW3xMvFJtyihEs9N8FbiFBTG1OjBBF1edPhxwCUj5r9nPW3U3itY0HDm68ukh2rNo84pGvGQ9Q_c_c&new=https%3A%2F%2Fwww.everydropwater.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop EveryDrop</a></p>
+        </div>
+        <p>The range is small, the naming is clear and the only real risk is ordering the wrong number or forgetting the cartridge exists. Confirm the fit, read the data sheet for your contaminant, and let a twice-yearly reminder do the maintenance. Offers and subscription terms can change, so check the current discount at checkout.</p>
+        <p style="font-size:13px;color:#888;">Everydropwater 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4ae0hZ7UQfUat28_bZ3N0S9rVNKjNYW3xMvFJtyihEs9N8FbiFBTG1OjBBF1edPhxwCUj5r9nPW3U3itY0HDm68ukh2rNo84pGvGQ9Q_c_c&new=https%3A%2F%2Fwww.everydropwater.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Nordfield</h4>
+                <p>Considered, independent reviews for modern living. Written in Konstanz, read around the world.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Workspace</a>
+                <a href="../index.html#reads">Wardrobe</a>
+                <a href="../index.html#reads">Technology</a>
+                <a href="../index.html#reads">Living</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Nordfield. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Groomers Online Buying Guide: Clippers, Tables and Coat Care | Nordfield</title>
+    <meta name="description" content="How to buy dog grooming kit without wasting money: blades before clippers, one good table, drying that earns its space, and the shampoos worth a 5 L bottle.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F4F4F2;
+            --paper:#FFFFFF;
+            --ink:#141414;
+            --grey:#82827C;
+            --line:#DADAD4;
+            --accent:#E4342A;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Inter',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            line-height:1.1;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1100px; margin:0 auto; padding:0 40px; }
+        .eyebrow {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+        }
+        header {
+            border-bottom:1px solid var(--line);
+            background:rgba(244,244,242,.92);
+            backdrop-filter:blur(8px);
+            position:sticky;
+            top:0;
+            z-index:99;
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:84px; }
+        .logo {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:700;
+            font-size:22px;
+            letter-spacing:-0.03em;
+            text-decoration:none;
+            color:var(--ink);
+        }
+        .logo span { color:var(--accent); }
+        .nav-links a {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            font-weight:500;
+            letter-spacing:.04em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:var(--ink);
+            margin-left:34px;
+            padding-bottom:4px;
+            border-bottom:1px solid transparent;
+            transition:.2s;
+        }
+        .nav-links a:hover { border-color:var(--ink); }
+
+        article { max-width:760px; margin:0 auto; padding:80px 0 0; }
+        .top-meta {
+            display:flex;
+            justify-content:space-between;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:30px;
+        }
+        article h1 { font-size:52px; margin-bottom:28px; }
+        article p { font-size:17.5px; color:var(--grey); margin-bottom:22px; }
+        article h2 { font-size:28px; margin:44px 0 16px; color:var(--ink); }
+        article h3 { font-size:20px; margin:0 0 12px; }
+        article strong { color:var(--ink); }
+        article ul { margin:0 0 22px 20px; }
+        article li { margin-bottom:10px; font-size:16.5px; color:var(--grey); }
+
+        .note {
+            border-left:2px solid var(--accent);
+            padding:8px 0 8px 26px;
+            margin:32px 0;
+        }
+        .note h4 { font-family:'Space Grotesk',sans-serif; font-size:16px; margin-bottom:8px; }
+        .note p { margin:0; font-size:16px; }
+
+        table { width:100%; border-collapse:collapse; margin:30px 0; }
+        th,td { padding:15px 14px; text-align:left; font-size:15px; border-bottom:1px solid var(--line); }
+        th {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            color:var(--grey);
+            border-bottom:1px solid var(--ink);
+        }
+        th a, td a { color:inherit; text-decoration:none; border-bottom:1px solid var(--line); }
+        th a:hover, td a:hover { border-color:var(--accent); color:var(--accent); }
+
+        .verdict {
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            padding:40px 0;
+            margin:44px 0;
+        }
+        .verdict h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+            margin-bottom:14px;
+        }
+        .verdict .n {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:52px;
+            font-weight:500;
+            letter-spacing:-0.03em;
+        }
+        .verdict .n b { color:var(--accent); font-weight:500; }
+        .verdict p { font-size:17px; color:var(--ink); margin:16px 0 0; }
+
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:0;
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            margin:44px 0;
+        }
+        .pros,.cons { padding:34px 30px; }
+        .pros { border-right:1px solid var(--line); }
+        .pros h3,.cons h3 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.12em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+            color:var(--grey);
+        }
+        .pros li,.cons li { margin-left:18px; font-size:15.5px; margin-bottom:9px; }
+
+        .cta { border:1px solid var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--grey); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Space Grotesk',sans-serif;
+            font-size:14px;
+            font-weight:600;
+            letter-spacing:.06em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:#fff;
+            background:var(--ink);
+            padding:17px 40px;
+            transition:.25s;
+        }
+        .btn:hover { background:var(--accent); }
+
+        .related { margin:0 auto 80px; max-width:760px; }
+        .related h2 {
+            font-size:22px;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:8px;
+        }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            text-decoration:none;
+            color:var(--ink);
+            padding:20px 0;
+            border-bottom:1px solid var(--line);
+            transition:.2s;
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            font-size:17px;
+        }
+        .related a:hover { padding-left:12px; color:var(--accent); }
+        .related a span { color:var(--grey); font-weight:400; font-size:13px; }
+
+        footer { border-top:1px solid var(--ink); padding:56px 0 32px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:44px; }
+        .foot-col h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+        }
+        .foot-col p { color:var(--grey); font-size:14.5px; max-width:320px; }
+        .foot-col a {
+            display:block;
+            text-decoration:none;
+            color:var(--grey);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:.2s;
+        }
+        .foot-col a:hover { color:var(--ink); }
+        .copyright { color:var(--grey); font-size:13px; border-top:1px solid var(--line); padding-top:24px; }
+
+        @media(max-width:768px){
+            .container{padding:0 24px;}
+            article h1{font-size:36px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .pros{border-right:none;border-bottom:1px solid var(--line);}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+        }
+        @media(max-width:560px){
+            .foot-grid{grid-template-columns:1fr;}
+            .related a span{display:none;}
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Nord<span>field</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="top-meta">
+        <span class="eyebrow">Grooming</span>
+        <span class="eyebrow">16 November 2026</span>
+    </div>
+    <h1>Groomers Online Buying Guide: Clippers, Tables and Coat Care</h1>
+        <p>Most grooming kit fails in the second year, not the first. A clipper that felt fine on a fortnight of dogs starts dragging; a table that was cheap starts wobbling; a shampoo bought by scent turns out to strip coats that needed moisture. Groomers Online has been supplying the trade since 1986 and has been family-owned since 1990, and the catalogue reads like a professional's wish list rather than a pet shop shelf. The trick is knowing which item to buy properly and which one to buy cheaply.</p>
+        <h2>Buy the blade, not the badge on the clipper</h2>
+        <p>Every clipper in the catalogue is only as good as the blade on the end of it. The Andis UltraEdge range is the clearest example of how the shop is organised: #30, #10, #7FC and #5FC detachable blades are listed as separate items because they do different jobs on different coats. If you are choosing your first clipper, budget for two or three blades alongside the machine rather than the most expensive body you can afford. A mid-range clipper with the right blade cuts better than a premium clipper running a blade that is wrong for the coat in front of you.</p>
+        <p>The Heiniger Opal appears here in three versions, including a cordless set with two batteries and a carry case. Cordless matters more than most new groomers expect: cables catch on tails and table edges, and a second battery turns a dead clipper into a fifteen-second swap instead of a twenty-minute wait.</p>
+        <h2>Tables and baths: the one place to spend</h2>
+        <p>Electric tables are the item people try to save money on and regret. The catalogue carries the Titan Extreme and the Metro II Extreme in standard and large sizes, plus the Vulcan Extreme hydraulic in both sizes, and the Neptune electric bath with a splashback in cream or grey. The logic is simple: a table lifts a dog to your working height for every single appointment, so a wobble or a slow lift costs you time twice a day, every day. Hydraulic and electric lifting also protect your back, which is the part of grooming nobody budgets for.</p>
+        <h2>Drying is where most setups under-spend</h2>
+        <p>A stand dryer is the difference between a finish that photographs well and one that looks flat. The Aeolus PRO Brushless stand dryer and the Groomforce Oasis Ionic stand dryer are both listed as free-standing units, which lets you work with two hands while the air does the lifting. If you are moving from home grooming into a salon, this is the upgrade that changes your day more than a new clipper will.</p>
+        <h2>Coat care, matched to the dog in front of you</h2>
+        <table>
+            <thead><tr><th>Coat or situation</th><th>Product to reach for</th><th>Why it earns shelf space</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Knots and heavy undercoat</td><td>Performance Detangle Shampoo 5 L</td><td>detangling first means less clipping and less coat damage</td></tr>
+            <tr>
+            <td>Greasy, dull coats</td><td>Performance Deep Clean Shampoo 5 L</td><td>strips build-up before styling so product actually sits on clean coat</td></tr>
+            <tr>
+            <td>Outdoor dogs in summer</td><td>Performance Ridasect Citronella Shampoo 5 L</td><td>a citronella wash built for dogs that live outside</td></tr>
+            <tr>
+            <td>Puppies and sensitive skin</td><td>Everyday Banana & Mango Shampoo</td><td>a gentler everyday wash for coats that react to strong formulas</td></tr>
+            <tr>
+            <td>Between baths</td><td>Coat Management Spray 300 ml</td><td>light detangling and a finished look without a full wet-down</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=94a9Oshi_ao2VEXlMg_bfCOk5rMUbkaVhvgPTH0DDiPtYAuNRYdzD8J2nbDLupct_aZbGSlm_agQ0ElU7z31VZpQFb1_btc67l0BjUxOVBA_c_c&new=https%3A%2F%2Fwww.groomers-online.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Groomers Online</a>.</p>
+        <p>Buying shampoo in 5 L changes the economics completely, and the Groomers Pump Dispenser exists for exactly that reason: a 5 L bottle with a pump doses consistently, which stops the slow drift into using twice as much product per dog as you actually need.</p>
+        <h2>Consumables that quietly decide your week</h2>
+        <p>The unglamorous items are the ones that stop a groom mid-dog. Keep a short standing list:</p>
+        <ul>
+            <li>Blade spray, such as Andis Cool Care Plus, so a hot blade never becomes a burn.</li>
+            <li>Two towels per dog plus the Simply G Aquasorb towel for the soaking stage.</li>
+            <li>Simply G Aqua Matting under the dog so the table is not a skating rink.</li>
+            <li>Nail clippers that are sharp: the Simply G small and medium size covers most pets.</li>
+            <li>Coat spray and a finisher, so the last five minutes look deliberate rather than rushed.</li>
+        </ul>
+        <h2>Where the money actually goes</h2>
+        <p>A new groomer's budget usually goes almost entirely into the clipper and almost nothing into drying, tables and coat prep. Reverse that. Clippers are replaced every few years; a good table and a stand dryer stay for a decade. The free UK delivery threshold of £100 also quietly shapes ordering: consumables and shampoo refills are the natural way to top up an order, and they are the things you will need again next month anyway.</p>
+        <h2>What to skip on a first order</h2>
+        <p>Skip the specialist breed attachments until a client actually asks for that finish. Skip the largest shampoo size of a formula you have not tested on three different coats. Skip a second clipper before you own a second blade set. And skip anything you cannot name a use for in a normal week: the catalogue is deep, and depth is exactly what makes a first order expensive if you shop it like a wish list.</p>
+        <h2>Training and support are part of the product</h2>
+        <blockquote><p>Really good scissors, got on offer as a starter set and no complaints.</p></blockquote>
+        <p>That line comes from a customer review on the site, and it points at something useful: starter sets are a legitimate way in, as long as you know which single piece you will upgrade first. The shop also runs a Dedicated Student Hub and a Pawsome Perks loyalty scheme, both aimed at people who are still building a kit rather than replacing one.</p>
+        <h2>A workable first order</h2>
+        <p>One clipper with two blades, one stand dryer, a 5 L shampoo matched to your most common coat type, a pump dispenser, blade spray, towels and matting. Add the table when the budget allows, and buy it once. That order covers the majority of appointments, and every later purchase becomes an upgrade rather than a gap.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=94a9Oshi_ao2VEXlMg_bfCOk5rMUbkaVhvgPTH0DDiPtYAuNRYdzD8J2nbDLupct_aZbGSlm_agQ0ElU7z31VZpQFb1_btc67l0BjUxOVBA_c_c&new=https%3A%2F%2Fwww.groomers-online.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Groomers Online</a></p>
+        </div>
+        <p>Start with the items you touch every single dog, then add the ones that save your back and your drying time. The catalogue rewards that order far more than it rewards buying the most expensive clipper on the page.</p>
+        <p style="font-size:13px;color:#888;">Groomers Online 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=94a9Oshi_ao2VEXlMg_bfCOk5rMUbkaVhvgPTH0DDiPtYAuNRYdzD8J2nbDLupct_aZbGSlm_agQ0ElU7z31VZpQFb1_btc67l0BjUxOVBA_c_c&new=https%3A%2F%2Fwww.groomers-online.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Nordfield</h4>
+                <p>Considered, independent reviews for modern living. Written in Konstanz, read around the world.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Workspace</a>
+                <a href="../index.html#reads">Wardrobe</a>
+                <a href="../index.html#reads">Technology</a>
+                <a href="../index.html#reads">Living</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Nordfield. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

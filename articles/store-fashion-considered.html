@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evolution saws: one blade cuts all, until it doesn't | Nordfield</title>
+    <meta name="description" content="S14MCS, S14CPS, R255SMS-DB+, the EVOMAX blades and the concrete saw range, with the prices, warranty terms and blade choices that decide the bill.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F4F4F2;
+            --paper:#FFFFFF;
+            --ink:#141414;
+            --grey:#82827C;
+            --line:#DADAD4;
+            --accent:#E4342A;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Inter',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            line-height:1.1;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1100px; margin:0 auto; padding:0 40px; }
+        .eyebrow {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+        }
+        header {
+            border-bottom:1px solid var(--line);
+            background:rgba(244,244,242,.92);
+            backdrop-filter:blur(8px);
+            position:sticky;
+            top:0;
+            z-index:99;
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:84px; }
+        .logo {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:700;
+            font-size:22px;
+            letter-spacing:-0.03em;
+            text-decoration:none;
+            color:var(--ink);
+        }
+        .logo span { color:var(--accent); }
+        .nav-links a {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            font-weight:500;
+            letter-spacing:.04em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:var(--ink);
+            margin-left:34px;
+            padding-bottom:4px;
+            border-bottom:1px solid transparent;
+            transition:.2s;
+        }
+        .nav-links a:hover { border-color:var(--ink); }
+
+        article { max-width:760px; margin:0 auto; padding:80px 0 0; }
+        .top-meta {
+            display:flex;
+            justify-content:space-between;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:30px;
+        }
+        article h1 { font-size:52px; margin-bottom:28px; }
+        article p { font-size:17.5px; color:var(--grey); margin-bottom:22px; }
+        article h2 { font-size:28px; margin:44px 0 16px; color:var(--ink); }
+        article h3 { font-size:20px; margin:0 0 12px; }
+        article strong { color:var(--ink); }
+        article ul { margin:0 0 22px 20px; }
+        article li { margin-bottom:10px; font-size:16.5px; color:var(--grey); }
+
+        .note {
+            border-left:2px solid var(--accent);
+            padding:8px 0 8px 26px;
+            margin:32px 0;
+        }
+        .note h4 { font-family:'Space Grotesk',sans-serif; font-size:16px; margin-bottom:8px; }
+        .note p { margin:0; font-size:16px; }
+
+        table { width:100%; border-collapse:collapse; margin:30px 0; }
+        th,td { padding:15px 14px; text-align:left; font-size:15px; border-bottom:1px solid var(--line); }
+        th {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            color:var(--grey);
+            border-bottom:1px solid var(--ink);
+        }
+        th a, td a { color:inherit; text-decoration:none; border-bottom:1px solid var(--line); }
+        th a:hover, td a:hover { border-color:var(--accent); color:var(--accent); }
+
+        .verdict {
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            padding:40px 0;
+            margin:44px 0;
+        }
+        .verdict h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+            margin-bottom:14px;
+        }
+        .verdict .n {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:52px;
+            font-weight:500;
+            letter-spacing:-0.03em;
+        }
+        .verdict .n b { color:var(--accent); font-weight:500; }
+        .verdict p { font-size:17px; color:var(--ink); margin:16px 0 0; }
+
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:0;
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            margin:44px 0;
+        }
+        .pros,.cons { padding:34px 30px; }
+        .pros { border-right:1px solid var(--line); }
+        .pros h3,.cons h3 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.12em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+            color:var(--grey);
+        }
+        .pros li,.cons li { margin-left:18px; font-size:15.5px; margin-bottom:9px; }
+
+        .cta { border:1px solid var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--grey); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Space Grotesk',sans-serif;
+            font-size:14px;
+            font-weight:600;
+            letter-spacing:.06em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:#fff;
+            background:var(--ink);
+            padding:17px 40px;
+            transition:.25s;
+        }
+        .btn:hover { background:var(--accent); }
+
+        .related { margin:0 auto 80px; max-width:760px; }
+        .related h2 {
+            font-size:22px;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:8px;
+        }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            text-decoration:none;
+            color:var(--ink);
+            padding:20px 0;
+            border-bottom:1px solid var(--line);
+            transition:.2s;
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            font-size:17px;
+        }
+        .related a:hover { padding-left:12px; color:var(--accent); }
+        .related a span { color:var(--grey); font-weight:400; font-size:13px; }
+
+        footer { border-top:1px solid var(--ink); padding:56px 0 32px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:44px; }
+        .foot-col h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+        }
+        .foot-col p { color:var(--grey); font-size:14.5px; max-width:320px; }
+        .foot-col a {
+            display:block;
+            text-decoration:none;
+            color:var(--grey);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:.2s;
+        }
+        .foot-col a:hover { color:var(--ink); }
+        .copyright { color:var(--grey); font-size:13px; border-top:1px solid var(--line); padding-top:24px; }
+
+        @media(max-width:768px){
+            .container{padding:0 24px;}
+            article h1{font-size:36px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .pros{border-right:none;border-bottom:1px solid var(--line);}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+        }
+        @media(max-width:560px){
+            .foot-grid{grid-template-columns:1fr;}
+            .related a span{display:none;}
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Nord<span>field</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="top-meta">
+        <span class="eyebrow">Tools</span>
+        <span class="eyebrow">28 November 2026</span>
+    </div>
+    <h1>Evolution saws: one blade cuts all, until it doesn't</h1>
+        <p>Evolution's store leads with a claim that sounds like marketing and is actually the whole purchase decision: <strong>One Saw. One Blade. Cuts All.</strong> For a multi-material saw that is broadly true, and it is the reason the range is popular with people who cut steel, aluminium and wood in the same week. It is also the reason people buy the wrong saw, because the metal-cutting tools on the same site are a different family with a different logic, and the two are easy to confuse when the photos all show a blade guard.</p>
+        <h2>Two families, two different answers</h2>
+        <p>The catalogue splits cleanly. <strong>Multi-material</strong> tools run one TCT blade across steel, aluminium, plastic and wood, which is why the <strong>R255SMS-DB+</strong> dual bevel sliding miter saw and the <strong>R185CCS</strong> circular saw are sold on convenience. <strong>Metal-cutting</strong> tools are the industrial line: chop saws and circular saws built around a dedicated ferrous or aluminium blade, with the <strong>EVOMAX</strong> blade generation as the current flagship. The choice between them is not quality, it is how often you change material in a day.</p>
+        <h2>The prices that matter, in one place</h2>
+        <table>
+            <thead><tr><th>Tool</th><th>Type</th><th>Blade</th><th>Price shown</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>S14MCS mitering chop saw</td><td>Metal cutting</td><td>14 in. EVOMAX14ST</td><td>$1,000.00</td></tr>
+            <tr>
+            <td>S15CPS chop saw</td><td>Metal cutting</td><td>14 in., takes 15 in.</td><td>$600.00</td></tr>
+            <tr>
+            <td>S14CPS chop saw</td><td>Metal cutting</td><td>14 in. EVOMAX14ST</td><td>$500.00</td></tr>
+            <tr>
+            <td>S210CCS circular saw</td><td>Metal cutting</td><td>8-1/4 in., chip collection</td><td>$295.00</td></tr>
+            <tr>
+            <td>R255SMS-DB+ miter saw</td><td>Multi-material</td><td>10 in. TCT</td><td>$299.00</td></tr>
+            <tr>
+            <td>R185CCS circular saw</td><td>Multi-material</td><td>7-1/4 in. TCT</td><td>$80.00</td></tr>
+            <tr>
+            <td>R12DCT concrete saw</td><td>Concrete</td><td>12 in. diamond, water fed</td><td>$240.00</td></tr>
+            <tr>
+            <td>EVOMAX14ST blade</td><td>Blade only</td><td>14 in., 80T cermet</td><td>$150.00</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1890YyYiemQUBbvd6OAdovfVo24wKlzQw7aRYs4oadbp8f_b3_arjq7vJhjKOtO8He4aR0cPGDE1u95rxXVC2QVTcxaRHzPektw_a2F4Q_c_c&new=https%3A%2F%2Fstore.evolutionpowertools.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Store</a>.</p>
+        <h2>What the top of the range actually buys</h2>
+        <p>The <strong>S14MCS</strong> is the product the page puts first, described as an award-winning metal cutting mitering chop saw, rated <strong>4.9</strong> from <strong>223 reviews</strong>. The specification is where the money goes: a <strong>4-3/4 x 4-3/4 inch</strong> maximum cut capacity, a mitre range of <strong>plus or minus 46 degrees</strong>, and a <strong>3-year warranty</strong>. That capacity is what separates it from the chop saws below it in the range, which are built for straight cuts in smaller stock. If you are mitring box section for a frame, the capacity is the specification that decides the purchase, not the wattage.</p>
+        <h2>Buy the blade with the saw, not after it</h2>
+        <p>The blade list is the most confusing part of the store, and it repays ten minutes of reading. The <strong>EVOMAX14ST</strong> is an 80-tooth cermet blade for mild steel at <strong>$150.00</strong>; the <strong>EVOMAX14AL</strong> is a 100-tooth aluminium blade at <strong>$164.00</strong>; the <strong>14BLADEST</strong> is a 66-tooth ferrous blade at <strong>$95.00</strong>; the <strong>RAGE355BLADE</strong> is the 36-tooth multi-material blade at <strong>$85.00</strong>. Tooth count and material are the whole story. A multi-material blade in a saw cutting stainless all day will do the job and wear faster than the correct blade would, which is why the blade is a purchase decision rather than an accessory.</p>
+        <h2>The concrete saws are a separate job</h2>
+        <p>The <strong>R12DCT</strong> at <strong>$240.00</strong> and the <strong>R6DCT</strong> at <strong>$125.00</strong> are water-fed concrete saws with dust suppression, and the page's framing is right: they are not metal tools with a different blade. Water feed and dust suppression are the features that make cutting masonry tolerable indoors, and the 6-inch model is marketed on compact size and control rather than raw depth. If the job is a single lintel or a paving slab, the small one is the sensible buy; the 12-inch earns its price on repeated work.</p>
+        <h2>Warranty, shipping and the free-driver offer</h2>
+        <p>Most of the tools listed carry a <strong>3-year warranty</strong>, and free shipping is flagged on a large share of the listings, including the blades and the magnetic drills. The current promotion adds a <strong>free Bare Impact Driver worth $55</strong> to the Loaded Combi Drill, which is a genuine add-on rather than a discount in disguise if you needed a driver. The <strong>MCS Stand</strong> with power lift assist is the other purchase worth planning: a chop saw at this weight is unpleasant to move without one, and buying it later costs the same as buying it now.</p>
+        <h2>What not to buy</h2>
+        <ul>
+            <li>Do not buy a multi-material saw for production stainless work; buy the metal-cutting line.</li>
+            <li>Do not buy a chop saw without checking the maximum cut capacity against your stock.</li>
+            <li>Do not buy a spare blade in the wrong tooth count to save a few dollars.</li>
+            <li>Do not skip the stand if the saw will move between sites.</li>
+            <li>Do not assume the concrete saws share blades with the metal range; they do not.</li>
+        </ul>
+        <blockquote><p>One blade cutting all is a real convenience and a poor production strategy. Decide whether you change material daily or cut one material all day, and the range sorts itself.</p></blockquote>
+        <h2>The order to buy in</h2>
+        <p>Write down the material, the largest section you will cut, and whether the saw stays in one place. Those three answers pick the family, the model and the stand. Then choose the blade by material and tooth count, and check whether the saw already ships with the right one, because the difference between a $500 chop saw and a $1,000 one is often the blade in the box. Add the stand and the driver only if they solve a problem you have.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1890YyYiemQUBbvd6OAdovfVo24wKlzQw7aRYs4oadbp8f_b3_arjq7vJhjKOtO8He4aR0cPGDE1u95rxXVC2QVTcxaRHzPektw_a2F4Q_c_c&new=https%3A%2F%2Fstore.evolutionpowertools.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Evolution Power Tools</a></p>
+        </div>
+        <p>Evolution sells the same idea at several levels, and the level is set by capacity and blade rather than by badge. Match the capacity to the stock, match the blade to the material, and take the stand seriously. Prices, promotions and the free-driver offer rotate, so confirm the bundle and the shipping line in the cart.</p>
+        <p style="font-size:13px;color:#888;">Store 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1890YyYiemQUBbvd6OAdovfVo24wKlzQw7aRYs4oadbp8f_b3_arjq7vJhjKOtO8He4aR0cPGDE1u95rxXVC2QVTcxaRHzPektw_a2F4Q_c_c&new=https%3A%2F%2Fstore.evolutionpowertools.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Nordfield</h4>
+                <p>Considered, independent reviews for modern living. Written in Konstanz, read around the world.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Workspace</a>
+                <a href="../index.html#reads">Wardrobe</a>
+                <a href="../index.html#reads">Technology</a>
+                <a href="../index.html#reads">Living</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Nordfield. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

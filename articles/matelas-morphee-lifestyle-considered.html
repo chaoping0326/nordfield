@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matelas Morphée : choisir le garnissage avant le prix | Nordfield</title>
+    <meta name="description" content="Mousse, latex, coco ou hybride : comment choisir un matelas Morphée selon le dormeur, ce que change l’atelier de Tourcoing, et quels accessoires commander.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F4F4F2;
+            --paper:#FFFFFF;
+            --ink:#141414;
+            --grey:#82827C;
+            --line:#DADAD4;
+            --accent:#E4342A;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Inter',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            line-height:1.1;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1100px; margin:0 auto; padding:0 40px; }
+        .eyebrow {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+        }
+        header {
+            border-bottom:1px solid var(--line);
+            background:rgba(244,244,242,.92);
+            backdrop-filter:blur(8px);
+            position:sticky;
+            top:0;
+            z-index:99;
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:84px; }
+        .logo {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:700;
+            font-size:22px;
+            letter-spacing:-0.03em;
+            text-decoration:none;
+            color:var(--ink);
+        }
+        .logo span { color:var(--accent); }
+        .nav-links a {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            font-weight:500;
+            letter-spacing:.04em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:var(--ink);
+            margin-left:34px;
+            padding-bottom:4px;
+            border-bottom:1px solid transparent;
+            transition:.2s;
+        }
+        .nav-links a:hover { border-color:var(--ink); }
+
+        article { max-width:760px; margin:0 auto; padding:80px 0 0; }
+        .top-meta {
+            display:flex;
+            justify-content:space-between;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:30px;
+        }
+        article h1 { font-size:52px; margin-bottom:28px; }
+        article p { font-size:17.5px; color:var(--grey); margin-bottom:22px; }
+        article h2 { font-size:28px; margin:44px 0 16px; color:var(--ink); }
+        article h3 { font-size:20px; margin:0 0 12px; }
+        article strong { color:var(--ink); }
+        article ul { margin:0 0 22px 20px; }
+        article li { margin-bottom:10px; font-size:16.5px; color:var(--grey); }
+
+        .note {
+            border-left:2px solid var(--accent);
+            padding:8px 0 8px 26px;
+            margin:32px 0;
+        }
+        .note h4 { font-family:'Space Grotesk',sans-serif; font-size:16px; margin-bottom:8px; }
+        .note p { margin:0; font-size:16px; }
+
+        table { width:100%; border-collapse:collapse; margin:30px 0; }
+        th,td { padding:15px 14px; text-align:left; font-size:15px; border-bottom:1px solid var(--line); }
+        th {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            color:var(--grey);
+            border-bottom:1px solid var(--ink);
+        }
+        th a, td a { color:inherit; text-decoration:none; border-bottom:1px solid var(--line); }
+        th a:hover, td a:hover { border-color:var(--accent); color:var(--accent); }
+
+        .verdict {
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            padding:40px 0;
+            margin:44px 0;
+        }
+        .verdict h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+            margin-bottom:14px;
+        }
+        .verdict .n {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:52px;
+            font-weight:500;
+            letter-spacing:-0.03em;
+        }
+        .verdict .n b { color:var(--accent); font-weight:500; }
+        .verdict p { font-size:17px; color:var(--ink); margin:16px 0 0; }
+
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:0;
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            margin:44px 0;
+        }
+        .pros,.cons { padding:34px 30px; }
+        .pros { border-right:1px solid var(--line); }
+        .pros h3,.cons h3 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.12em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+            color:var(--grey);
+        }
+        .pros li,.cons li { margin-left:18px; font-size:15.5px; margin-bottom:9px; }
+
+        .cta { border:1px solid var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--grey); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Space Grotesk',sans-serif;
+            font-size:14px;
+            font-weight:600;
+            letter-spacing:.06em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:#fff;
+            background:var(--ink);
+            padding:17px 40px;
+            transition:.25s;
+        }
+        .btn:hover { background:var(--accent); }
+
+        .related { margin:0 auto 80px; max-width:760px; }
+        .related h2 {
+            font-size:22px;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:8px;
+        }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            text-decoration:none;
+            color:var(--ink);
+            padding:20px 0;
+            border-bottom:1px solid var(--line);
+            transition:.2s;
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            font-size:17px;
+        }
+        .related a:hover { padding-left:12px; color:var(--accent); }
+        .related a span { color:var(--grey); font-weight:400; font-size:13px; }
+
+        footer { border-top:1px solid var(--ink); padding:56px 0 32px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:44px; }
+        .foot-col h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+        }
+        .foot-col p { color:var(--grey); font-size:14.5px; max-width:320px; }
+        .foot-col a {
+            display:block;
+            text-decoration:none;
+            color:var(--grey);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:.2s;
+        }
+        .foot-col a:hover { color:var(--ink); }
+        .copyright { color:var(--grey); font-size:13px; border-top:1px solid var(--line); padding-top:24px; }
+
+        @media(max-width:768px){
+            .container{padding:0 24px;}
+            article h1{font-size:36px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .pros{border-right:none;border-bottom:1px solid var(--line);}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+        }
+        @media(max-width:560px){
+            .foot-grid{grid-template-columns:1fr;}
+            .related a span{display:none;}
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Nord<span>field</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="top-meta">
+        <span class="eyebrow">Beauty</span>
+        <span class="eyebrow">1 October 2026</span>
+    </div>
+    <h1>Matelas Morphée : choisir le garnissage avant le prix</h1>
+        <p>Un matelas ne s’achète pas comme une chaise : on ne l’essaie pas dix minutes dans un magasin, on dort dessus huit heures par nuit pendant dix ans. Chez Matelas Morphée, cette contrainte est prise au sérieux, puisque les matelas sont confectionnés sur commande dans un atelier de Tourcoing, avec des garnissages qui vont de la mousse haute résilience à la fibre de coco. La bonne question n’est donc pas « quel est le meilleur matelas », mais « quel garnissage correspond à la façon dont je dors ».</p>
+        <h2>Le garnissage décide du confort, pas le prix</h2>
+        <p>La plupart des sites de literie vendent une épaisseur et un nombre de zones. Ici, la variable réelle est le garnissage : la matière qui compose l’âme du matelas. Elle détermine l’accueil, le soutien et la façon dont le matelas vieillit. Un matelas à mémoire de forme et un matelas en latex peuvent afficher la même épaisseur et se comporter comme deux objets différents. Commencez donc par la matière, puis ajustez la fermeté, puis regardez les dimensions.</p>
+        <h2>Quatre familles d’âmes, quatre dormeurs</h2>
+        <p>Le catalogue s’organise autour de quatre familles principales, auxquelles s’ajoutent des matelas hybrides qui couplent deux âmes pour combiner leurs qualités. Chacune répond à un profil de dormeur assez net, et c’est le seul classement qui compte au moment de commander.</p>
+        <table>
+            <thead><tr><th>Garnissage</th><th>Ce qu’il apporte</th><th>Le dormeur qui le choisit</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Mousse haute résilience</td><td>Un soutien ferme et durable, peu de creux</td><td>Un dormeur lourd ou qui change souvent de position</td></tr>
+            <tr>
+            <td>Mousse à mémoire de forme</td><td>Un accueil enveloppant, les points de pression absorbés</td><td>Quelqu’un qui a mal aux épaules ou aux hanches</td></tr>
+            <tr>
+            <td>Latex naturel ou synthétique</td><td>Du tonus, un retour rapide, une bonne ventilation</td><td>Un dormeur qui trouve la mousse trop molle</td></tr>
+            <tr>
+            <td>Fibre de coco</td><td>Une assise très ferme, peu d’enfoncement</td><td>Un dormeur qui veut du ferme, ou une literie d’appoint</td></tr>
+            <tr>
+            <td>Hybride, deux âmes</td><td>Le compromis entre accueil et soutien</td><td>Un couple aux besoins différents, ou un dormeur indécis</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=df57BRYqrM2R_apMR04qWGtJ7xOVkirFt9IA9Ym2fUdh4BnaVSiM_blE5SM6vGxMxiLoaTeb29yXBc8I3hcb2hQAMpUV9m_atHcnag68w_c_c&new=http%3A%2F%2Fwww.matelas-morphee.fr" target="_blank" rel="sponsored nofollow noopener">Shop Matelas Morphee</a>.</p>
+        <h2>La fermeté se choisit en trois questions</h2>
+        <p>La gamme couvre des fermetés qui vont de souple à très ferme, et des conforts qui vont de moelleux à tonique. Trois questions suffisent à s’orienter. Dormez-vous sur le ventre, sur le dos ou sur le côté ? Un dormeur sur le ventre a besoin de ferme pour ne pas s’enfoncer au milieu ; un dormeur sur le côté a besoin d’accueil au niveau de l’épaule. Êtes-vous lourd ou léger ? À gabarit égal, un dormeur lourd enfonce davantage et doit monter en fermeté. Et si vous vous réveillez avec une douleur, elle indique où le matelas pèche : lombaire, il manque de soutien ; épaule, il manque d’accueil.</p>
+        <h2>Le sur-mesure n’est pas réservé aux palaces</h2>
+        <p>Les tailles standards ne couvrent pas tout : un lit ancien, une chambre en angle, un camping-car ou un bateau imposent des dimensions qui n’existent pas en catalogue. L’atelier confectionne donc du sur-mesure, et pas seulement pour les matelas : les sommiers, les alèses, les surmatelas en latex et plusieurs articles de linge de lit peuvent être adaptés. La gamme comprend aussi des matelas de voyage et de camping-car, personnalisables en confort, soutien, épaisseur, garnissage et forme.</p>
+        <h2>Ce que l’atelier de Tourcoing change vraiment</h2>
+        <p>L’argument « fabrication française » est partout et ne veut souvent rien dire. Ici, il se traduit par des faits vérifiables : un atelier installé depuis plus de vingt-cinq ans dans une région textile, à Tourcoing, dans le Nord ; des matelas confectionnés uniquement sur commande, pour éviter le gaspillage de matière et permettre le sur-mesure ; et surtout <strong>90 % des matières premières</strong> achetées auprès de fournisseurs locaux situés dans un rayon de <strong>60 km</strong> autour de l’atelier. Tous les matelas sont recouverts d’un coutil en fibres de bambou, y compris les modèles semi-naturels.</p>
+        <h2>Les accessoires à commander en même temps</h2>
+        <p>Un matelas seul ne suffit pas, et les petites pièces sont l’occasion d’éviter une seconde commande. Les jeux de quatre pieds de sommier coûtent 35,00 € pour un diamètre de 58 mm et 38,00 € pour les modèles coniques, avec une hauteur de 15 cm, ou en bois vernis jusqu’à 30 cm. Les draps housses en 100 % coton sont à 27,00 € et existent en plusieurs imprimés.</p>
+        <h2>Ce qu’il ne faut pas commander</h2>
+        <p>N’achetez pas un matelas d’enfant dans la taille où l’enfant est aujourd’hui si vous comptez le garder cinq ans : le sur-mesure existe précisément pour absorber ce genre d’écart. N’achetez pas de surmatelas pour corriger un matelas trop mou, car il ne fait que retarder le remplacement. N’achetez pas un garnissage très ferme par principe : « ferme » n’est pas synonyme de « meilleur ». Enfin, ne commandez pas dans l’urgence sans regarder le délai : la fabrication à la demande a un coût de temps, et les avis mentionnent parfois une livraison plus longue qu’espéré.</p>
+        <h2>Cinq vérifications avant de commander</h2>
+        <ul>
+            <li>Partez du garnissage et de la position de sommeil, pas de l’épaisseur.</li>
+            <li>Vérifiez les dimensions réelles du lit, sommier compris, avant de choisir une taille.</li>
+            <li>Demandez le sur-mesure si la mesure sort du catalogue, plutôt qu’un matelas trop petit.</li>
+            <li>Ajoutez les pieds de sommier et un drap housse au même panier, pour ne pas payer deux livraisons.</li>
+            <li>Regardez le délai de fabrication, et l’option express si la date compte.</li>
+        </ul>
+        <blockquote><p>Un matelas se choisit sur trois critères : la position dans laquelle vous dormez, votre poids, et l’endroit où vous avez mal au réveil. Le reste est du décor.</p></blockquote>
+        <h2>L’ordre d’achat qui évite les erreurs</h2>
+        <p>Commencez par identifier votre famille de garnissage, puis la fermeté, puis la taille. Si la taille n’existe pas, passez directement au sur-mesure plutôt que de rogner sur les dimensions. Ajoutez les accessoires indispensables au montage, et gardez les parures et les lits cabanes pour plus tard, quand la literie principale sera réglée. La livraison offerte et la satisfaction ou remboursement rendent le premier achat moins risqué, mais elles ne remplacent pas une mesure prise avec un mètre ruban.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=df57BRYqrM2R_apMR04qWGtJ7xOVkirFt9IA9Ym2fUdh4BnaVSiM_blE5SM6vGxMxiLoaTeb29yXBc8I3hcb2hQAMpUV9m_atHcnag68w_c_c&new=http%3A%2F%2Fwww.matelas-morphee.fr" target="_blank" rel="sponsored nofollow noopener">Découvrir la literie Matelas Morphée</a></p>
+        </div>
+        <p>Matelas Morphée est un atelier avant d’être une boutique : les matelas sont faits à la commande, les tailles peuvent être non standard, et une bonne partie de la valeur se trouve dans les détails de fabrication plutôt que dans la page d’accueil. Prenez le temps de choisir le garnissage, mesurez votre lit, et commandez les accessoires en même temps. C’est moins spectaculaire qu’un matelas à la mode, et c’est ce qui fait la différence au bout de la troisième année.</p>
+        <p style="font-size:13px;color:#888;">Matelas Morphee 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=df57BRYqrM2R_apMR04qWGtJ7xOVkirFt9IA9Ym2fUdh4BnaVSiM_blE5SM6vGxMxiLoaTeb29yXBc8I3hcb2hQAMpUV9m_atHcnag68w_c_c&new=http%3A%2F%2Fwww.matelas-morphee.fr" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Nordfield</h4>
+                <p>Considered, independent reviews for modern living. Written in Konstanz, read around the world.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Workspace</a>
+                <a href="../index.html#reads">Wardrobe</a>
+                <a href="../index.html#reads">Technology</a>
+                <a href="../index.html#reads">Living</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Nordfield. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

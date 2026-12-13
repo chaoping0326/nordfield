@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Misook Capsule Guide: Which Pieces to Buy First | Nordfield</title>
+    <meta name="description" content="A price-by-price guide to Misook's crepe and soft-knit capsule: the two layers that anchor it, the knit pieces worth the money, and what to skip.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F4F4F2;
+            --paper:#FFFFFF;
+            --ink:#141414;
+            --grey:#82827C;
+            --line:#DADAD4;
+            --accent:#E4342A;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Inter',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            line-height:1.1;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1100px; margin:0 auto; padding:0 40px; }
+        .eyebrow {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+        }
+        header {
+            border-bottom:1px solid var(--line);
+            background:rgba(244,244,242,.92);
+            backdrop-filter:blur(8px);
+            position:sticky;
+            top:0;
+            z-index:99;
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:84px; }
+        .logo {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:700;
+            font-size:22px;
+            letter-spacing:-0.03em;
+            text-decoration:none;
+            color:var(--ink);
+        }
+        .logo span { color:var(--accent); }
+        .nav-links a {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            font-weight:500;
+            letter-spacing:.04em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:var(--ink);
+            margin-left:34px;
+            padding-bottom:4px;
+            border-bottom:1px solid transparent;
+            transition:.2s;
+        }
+        .nav-links a:hover { border-color:var(--ink); }
+
+        article { max-width:760px; margin:0 auto; padding:80px 0 0; }
+        .top-meta {
+            display:flex;
+            justify-content:space-between;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:30px;
+        }
+        article h1 { font-size:52px; margin-bottom:28px; }
+        article p { font-size:17.5px; color:var(--grey); margin-bottom:22px; }
+        article h2 { font-size:28px; margin:44px 0 16px; color:var(--ink); }
+        article h3 { font-size:20px; margin:0 0 12px; }
+        article strong { color:var(--ink); }
+        article ul { margin:0 0 22px 20px; }
+        article li { margin-bottom:10px; font-size:16.5px; color:var(--grey); }
+
+        .note {
+            border-left:2px solid var(--accent);
+            padding:8px 0 8px 26px;
+            margin:32px 0;
+        }
+        .note h4 { font-family:'Space Grotesk',sans-serif; font-size:16px; margin-bottom:8px; }
+        .note p { margin:0; font-size:16px; }
+
+        table { width:100%; border-collapse:collapse; margin:30px 0; }
+        th,td { padding:15px 14px; text-align:left; font-size:15px; border-bottom:1px solid var(--line); }
+        th {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            color:var(--grey);
+            border-bottom:1px solid var(--ink);
+        }
+        th a, td a { color:inherit; text-decoration:none; border-bottom:1px solid var(--line); }
+        th a:hover, td a:hover { border-color:var(--accent); color:var(--accent); }
+
+        .verdict {
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            padding:40px 0;
+            margin:44px 0;
+        }
+        .verdict h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+            margin-bottom:14px;
+        }
+        .verdict .n {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:52px;
+            font-weight:500;
+            letter-spacing:-0.03em;
+        }
+        .verdict .n b { color:var(--accent); font-weight:500; }
+        .verdict p { font-size:17px; color:var(--ink); margin:16px 0 0; }
+
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:0;
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            margin:44px 0;
+        }
+        .pros,.cons { padding:34px 30px; }
+        .pros { border-right:1px solid var(--line); }
+        .pros h3,.cons h3 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.12em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+            color:var(--grey);
+        }
+        .pros li,.cons li { margin-left:18px; font-size:15.5px; margin-bottom:9px; }
+
+        .cta { border:1px solid var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--grey); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Space Grotesk',sans-serif;
+            font-size:14px;
+            font-weight:600;
+            letter-spacing:.06em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:#fff;
+            background:var(--ink);
+            padding:17px 40px;
+            transition:.25s;
+        }
+        .btn:hover { background:var(--accent); }
+
+        .related { margin:0 auto 80px; max-width:760px; }
+        .related h2 {
+            font-size:22px;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:8px;
+        }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            text-decoration:none;
+            color:var(--ink);
+            padding:20px 0;
+            border-bottom:1px solid var(--line);
+            transition:.2s;
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            font-size:17px;
+        }
+        .related a:hover { padding-left:12px; color:var(--accent); }
+        .related a span { color:var(--grey); font-weight:400; font-size:13px; }
+
+        footer { border-top:1px solid var(--ink); padding:56px 0 32px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:44px; }
+        .foot-col h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+        }
+        .foot-col p { color:var(--grey); font-size:14.5px; max-width:320px; }
+        .foot-col a {
+            display:block;
+            text-decoration:none;
+            color:var(--grey);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:.2s;
+        }
+        .foot-col a:hover { color:var(--ink); }
+        .copyright { color:var(--grey); font-size:13px; border-top:1px solid var(--line); padding-top:24px; }
+
+        @media(max-width:768px){
+            .container{padding:0 24px;}
+            article h1{font-size:36px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .pros{border-right:none;border-bottom:1px solid var(--line);}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+        }
+        @media(max-width:560px){
+            .foot-grid{grid-template-columns:1fr;}
+            .related a span{display:none;}
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Nord<span>field</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="top-meta">
+        <span class="eyebrow">Lifestyle</span>
+        <span class="eyebrow">10 November 2026</span>
+    </div>
+    <h1>Misook Capsule Guide: Which Pieces to Buy First</h1>
+        <p>Misook's clothing page reads like a price ladder. A ribbed knit tank sits at $148, a single-button crepe jacket at $398, and between them are wide-leg crepe trousers, a tie-neck blouse and a pointelle sweater and skirt set. That spread is the most useful thing on the page, because it shows which pieces the label expects to sell on their own and which ones exist mainly to support a jacket. Shop it in the wrong order and you finish with four statement layers and nothing to wear underneath them.</p>
+        <h2>The two crepe pieces that carry the wardrobe</h2>
+        <p>Start at the top and the bottom, not the middle. The <strong>Single-Button Crepe Jacket</strong> at $398 is the piece the rest of the crepe range is built around: one button, a clean front, no collar to fight with. Underneath it, the <strong>Naomi Wide Leg Crepe de Chine Pant</strong> comes in two colourways at two different prices, $228 in Spruce and $278 in Biscotti. Same cut, same fabric, fifty dollars apart, so decide on the colour first and the budget second rather than the other way round.</p>
+        <p>The supporting layer is where most people overspend. A <strong>Tie-Neck Crepe de Chine Blouse</strong> at $258 and a <strong>Split V-Neck Crepe Tank</strong> at $158 do much the same job under a jacket, and the tank costs a hundred dollars less. Buy the tank if the jacket will be closed most of the time; pay for the blouse only if you plan to wear it alone with the wide-leg pant, where the tie neck is the whole point.</p>
+        <h2>Where the knit side earns its money</h2>
+        <p>The soft-knit half of the range is more interesting than the crepe half, and also easier to get wrong. The <strong>Basketweave Ribbed Soft Knit Tank</strong> at $148 is the cheapest way into that texture, and the <strong>Scallop Trim Basketweave Soft Knit Jacket</strong> at $398 is the same idea with sleeves and a scalloped edge. Having both is redundant unless you wear the shape constantly; having one plus the crepe jacket gives you two genuinely different silhouettes for the same money.</p>
+        <p>The <strong>Diamond Pointelle Soft Knit Sweater</strong> at $258 and the matching <strong>Diamond Pointelle Soft Knit Straight Skirt</strong> at $268 are sold as a pair for a reason. Bought together they read as a considered set; bought separately the skirt is hard to place, because the pointelle pattern is busy enough that it wants a plain partner. If you only want one, take the sweater, which works over the crepe trouser and under the crepe jacket in the same week.</p>
+        <h2>The capsule maths the page is already doing</h2>
+        <p>One section of the site advertises <em>10 Pieces, 25 Outfits</em>, which is a neat way of saying that the range is designed to be combined rather than collected. That is worth taking literally. Ten pieces built from two trousers, two jackets, three tops and a knit set will produce far more wearable combinations than ten pieces bought one at a time because each looked good on its own. The <strong>Hepburn High-Rise Wide Leg Vintage Jean</strong> in Stream Wash at $229 belongs in that ten, since it is the one item that pulls the crepe and knit pieces out of office territory.</p>
+        <h2>What to skip, or at least postpone</h2>
+        <p>Three things can wait. A second jacket in the same fabric family is the classic mistake here: the crepe jacket and the basketweave knit jacket are different enough to justify both, but two crepe jackets are not. The pointelle skirt without the sweater is the second. The third is any marked-down piece bought purely because it is marked down, including the crepe tank that appears on the page at $28.99, which is only a bargain if you already own the trousers it was cut to sit with.</p>
+        <h2>Sizing before the sale closes</h2>
+        <p>The site runs a <em>True Fit</em> section, which is the sensible first stop if you have never bought the label before, because these are tailored cuts rather than relaxed ones and the wide-leg trousers will read long on a shorter frame. Check the size chart on the product page rather than assuming your usual number carries across from the knitwear to the crepe: a ribbed knit tank and a structured crepe jacket are not forgiving in the same places.</p>
+        <table>
+            <thead><tr><th>Piece</th><th>Price</th><th>Job in the capsule</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Single-Button Crepe Jacket</td><td>$398</td><td>The anchor layer; everything else is judged against it</td></tr>
+            <tr>
+            <td>Naomi Wide Leg Crepe de Chine Pant</td><td>$228 Spruce / $278 Biscotti</td><td>The trouser that makes the jacket look intentional</td></tr>
+            <tr>
+            <td>Split V-Neck Crepe Tank</td><td>$158</td><td>Cheapest working layer under the jacket</td></tr>
+            <tr>
+            <td>Tie-Neck Crepe de Chine Blouse</td><td>$258</td><td>Wear-alone piece, not a hidden layer</td></tr>
+            <tr>
+            <td>Diamond Pointelle Soft Knit Sweater</td><td>$258</td><td>Texture for the middle of the week</td></tr>
+            <tr>
+            <td>Hepburn High-Rise Wide Leg Jean</td><td>$229</td><td>The off-duty piece that keeps the rest casual</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=9272BB_bb53UOHdpCf9nkSyYuKnoYq13ppxXtkKkXvMfXhsWd5S1cVcBfn3w1sqaJbDzG6Uy1pwoKFSiyWGez_aNfoF6gsFK6znaXYHg_c_c&new=https%3A%2F%2Fwww.misook.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Misook</a>.</p>
+        <h2>Shipping, exchanges and the holiday code</h2>
+        <p>The store advertises complimentary standard shipping on all orders, and complimentary shipping and exchanges, which matters more than the discount if you are ordering two sizes of a tailored jacket to try at home. A holiday flash sale currently takes 25% off almost everything with the code FLASHJOY, and taxes and discount codes are calculated at checkout, so the figure you see on the product page is not always the figure you pay. If you are near the top of your budget, the discount is what makes the $398 pieces reasonable; without it, the $228 trouser and the $158 tank are the better-value entry point.</p>
+        <ul>
+            <li>Decide the trouser colour before the jacket, because the $50 gap between Spruce and Biscotti is the easiest place to overspend.</li>
+            <li>Count how many layers you already own that will sit under a one-button jacket; if the answer is one, buy a second top before a second jacket.</li>
+            <li>Treat the pointelle set as one purchase, not two.</li>
+            <li>Use the True Fit section once, then keep the number, because the crepe and knit ranges do not size identically.</li>
+        </ul>
+        <blockquote><p>The jacket is the piece you will be judged on and the tank is the piece you will actually wear; budget for both, and the rest of the capsule falls into place.</p></blockquote>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=9272BB_bb53UOHdpCf9nkSyYuKnoYq13ppxXtkKkXvMfXhsWd5S1cVcBfn3w1sqaJbDzG6Uy1pwoKFSiyWGez_aNfoF6gsFK6znaXYHg_c_c&new=https%3A%2F%2Fwww.misook.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Misook</a></p>
+        </div>
+        <p>The short version: one crepe jacket, one wide-leg crepe trouser, one knit layer with real texture and the vintage jean. That is four purchases, roughly $1,000 before any discount, and it covers the office, the holiday dinner and the weekend without a single piece that only works once. Everything else on the page is an extension of that core, not a substitute for it.</p>
+        <p style="font-size:13px;color:#888;">Misook 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=9272BB_bb53UOHdpCf9nkSyYuKnoYq13ppxXtkKkXvMfXhsWd5S1cVcBfn3w1sqaJbDzG6Uy1pwoKFSiyWGez_aNfoF6gsFK6znaXYHg_c_c&new=https%3A%2F%2Fwww.misook.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Nordfield</h4>
+                <p>Considered, independent reviews for modern living. Written in Konstanz, read around the world.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Workspace</a>
+                <a href="../index.html#reads">Wardrobe</a>
+                <a href="../index.html#reads">Technology</a>
+                <a href="../index.html#reads">Living</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Nordfield. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

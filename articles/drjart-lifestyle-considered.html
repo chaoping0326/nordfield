@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr.Jart+: build the routine by concern, not by set | Nordfield</title>
+    <meta name="description" content="Cicapair, Ceramidin and the Cryo masks explained, plus which sets are worth it at $159.50, $42 and $36.40 and which step to add first.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F4F4F2;
+            --paper:#FFFFFF;
+            --ink:#141414;
+            --grey:#82827C;
+            --line:#DADAD4;
+            --accent:#E4342A;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Inter',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            line-height:1.1;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1100px; margin:0 auto; padding:0 40px; }
+        .eyebrow {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+        }
+        header {
+            border-bottom:1px solid var(--line);
+            background:rgba(244,244,242,.92);
+            backdrop-filter:blur(8px);
+            position:sticky;
+            top:0;
+            z-index:99;
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:84px; }
+        .logo {
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:700;
+            font-size:22px;
+            letter-spacing:-0.03em;
+            text-decoration:none;
+            color:var(--ink);
+        }
+        .logo span { color:var(--accent); }
+        .nav-links a {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            font-weight:500;
+            letter-spacing:.04em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:var(--ink);
+            margin-left:34px;
+            padding-bottom:4px;
+            border-bottom:1px solid transparent;
+            transition:.2s;
+        }
+        .nav-links a:hover { border-color:var(--ink); }
+
+        article { max-width:760px; margin:0 auto; padding:80px 0 0; }
+        .top-meta {
+            display:flex;
+            justify-content:space-between;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:30px;
+        }
+        article h1 { font-size:52px; margin-bottom:28px; }
+        article p { font-size:17.5px; color:var(--grey); margin-bottom:22px; }
+        article h2 { font-size:28px; margin:44px 0 16px; color:var(--ink); }
+        article h3 { font-size:20px; margin:0 0 12px; }
+        article strong { color:var(--ink); }
+        article ul { margin:0 0 22px 20px; }
+        article li { margin-bottom:10px; font-size:16.5px; color:var(--grey); }
+
+        .note {
+            border-left:2px solid var(--accent);
+            padding:8px 0 8px 26px;
+            margin:32px 0;
+        }
+        .note h4 { font-family:'Space Grotesk',sans-serif; font-size:16px; margin-bottom:8px; }
+        .note p { margin:0; font-size:16px; }
+
+        table { width:100%; border-collapse:collapse; margin:30px 0; }
+        th,td { padding:15px 14px; text-align:left; font-size:15px; border-bottom:1px solid var(--line); }
+        th {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            color:var(--grey);
+            border-bottom:1px solid var(--ink);
+        }
+        th a, td a { color:inherit; text-decoration:none; border-bottom:1px solid var(--line); }
+        th a:hover, td a:hover { border-color:var(--accent); color:var(--accent); }
+
+        .verdict {
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            padding:40px 0;
+            margin:44px 0;
+        }
+        .verdict h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:12px;
+            letter-spacing:.18em;
+            text-transform:uppercase;
+            color:var(--grey);
+            margin-bottom:14px;
+        }
+        .verdict .n {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:52px;
+            font-weight:500;
+            letter-spacing:-0.03em;
+        }
+        .verdict .n b { color:var(--accent); font-weight:500; }
+        .verdict p { font-size:17px; color:var(--ink); margin:16px 0 0; }
+
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:0;
+            border-top:1px solid var(--ink);
+            border-bottom:1px solid var(--ink);
+            margin:44px 0;
+        }
+        .pros,.cons { padding:34px 30px; }
+        .pros { border-right:1px solid var(--line); }
+        .pros h3,.cons h3 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.12em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+            color:var(--grey);
+        }
+        .pros li,.cons li { margin-left:18px; font-size:15.5px; margin-bottom:9px; }
+
+        .cta { border:1px solid var(--ink); padding:48px 40px; margin:48px 0; text-align:center; }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--grey); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Space Grotesk',sans-serif;
+            font-size:14px;
+            font-weight:600;
+            letter-spacing:.06em;
+            text-transform:uppercase;
+            text-decoration:none;
+            color:#fff;
+            background:var(--ink);
+            padding:17px 40px;
+            transition:.25s;
+        }
+        .btn:hover { background:var(--accent); }
+
+        .related { margin:0 auto 80px; max-width:760px; }
+        .related h2 {
+            font-size:22px;
+            border-bottom:1px solid var(--ink);
+            padding-bottom:14px;
+            margin-bottom:8px;
+        }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            text-decoration:none;
+            color:var(--ink);
+            padding:20px 0;
+            border-bottom:1px solid var(--line);
+            transition:.2s;
+            font-family:'Space Grotesk',sans-serif;
+            font-weight:500;
+            font-size:17px;
+        }
+        .related a:hover { padding-left:12px; color:var(--accent); }
+        .related a span { color:var(--grey); font-weight:400; font-size:13px; }
+
+        footer { border-top:1px solid var(--ink); padding:56px 0 32px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:44px; }
+        .foot-col h4 {
+            font-family:'Space Grotesk',sans-serif;
+            font-size:13px;
+            letter-spacing:.1em;
+            text-transform:uppercase;
+            margin-bottom:18px;
+        }
+        .foot-col p { color:var(--grey); font-size:14.5px; max-width:320px; }
+        .foot-col a {
+            display:block;
+            text-decoration:none;
+            color:var(--grey);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:.2s;
+        }
+        .foot-col a:hover { color:var(--ink); }
+        .copyright { color:var(--grey); font-size:13px; border-top:1px solid var(--line); padding-top:24px; }
+
+        @media(max-width:768px){
+            .container{padding:0 24px;}
+            article h1{font-size:36px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .pros{border-right:none;border-bottom:1px solid var(--line);}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+        }
+        @media(max-width:560px){
+            .foot-grid{grid-template-columns:1fr;}
+            .related a span{display:none;}
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Nord<span>field</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="top-meta">
+        <span class="eyebrow">Beauty</span>
+        <span class="eyebrow">11 October 2026</span>
+    </div>
+    <h1>Dr.Jart+: build the routine by concern, not by set</h1>
+        <p>Dr.Jart+ names itself after a sentence rather than a founder: <strong>Doctor Joins Art</strong>. That is not just brand copy, it explains how the shelf is arranged. Every product belongs to a clinical idea first and a texture second, which is why the site sorts by redness, by barrier and by hydration instead of by product type. If you shop it that way, the routine assembles itself; if you shop by best seller, you end up with three moisturisers and no cleanser.</p>
+        <h2>Two collections carry almost everything</h2>
+        <p><strong>Cicapair</strong> is the redness and sensitivity line, built on Centella Asiatica extracts. <strong>Ceramidin</strong> is the barrier line, built on ceramides, and the page is specific about the formulas: the <strong>Skin Barrier Cream</strong> carries <strong>5 Ceramides plus Panthenol</strong>, and the <strong>Serum Milky Toner</strong> carries Ceramide NP and Panthenol. <strong>Vital Hydra Solution</strong> covers hydration with hyaluronic acid. Three collections, three different jobs, and almost every routine question on the site resolves into picking one of them as the spine and adding to it.</p>
+        <h2>The order is the product</h2>
+        <p>The FAQ gives the sequence plainly: <strong>cleanser, toner, serum, moisturiser, SPF</strong>. It looks like a formality until you try to place the milky toner, which is a serum-like step that preps skin for what follows rather than cleaning it. Once that is in the right slot, the rest of the page makes sense: the cream goes last at night, the BB cream goes where the SPF would go in the morning, and the masks sit outside the sequence entirely because they are a 20-minute intervention rather than a daily step.</p>
+        <h2>Masks are three formats on three clocks</h2>
+        <p>This is the part of the catalogue people get wrong, because the masks are not variations on a sheet mask. The <strong>Cryo Rubber</strong> masks are a two-part serum-and-rubber treatment that the page says delivers a glass skin finish in <strong>20 minutes</strong>; the moisturising version at <strong>$16.50</strong> and the firming peptide version at <strong>$16.50</strong> do different jobs at the same price. The <strong>Cryo Sorbet</strong> four-pack at <strong>$26.00</strong> is a powder-to-sorbet mix that works in <strong>10 minutes</strong> and is aimed at depuffing. The <strong>Hydro Firming</strong> collagen mask at <strong>$10.50</strong> goes from opaque to clear over about an hour, which makes it the one you wear while doing something else.</p>
+        <table>
+            <thead><tr><th>Format</th><th>Time on skin</th><th>Job</th><th>Price shown</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Cryo Rubber Moisturizing</td><td>20 minutes</td><td>Hydration and water-loss reduction</td><td>$16.50</td></tr>
+            <tr>
+            <td>Cryo Rubber Firming Peptide</td><td>20 minutes</td><td>Firming and visible pores</td><td>$16.50</td></tr>
+            <tr>
+            <td>Cryo Sorbet 4-pack</td><td>10 minutes</td><td>Cooling and depuffing</td><td>$26.00</td></tr>
+            <tr>
+            <td>Hydro Firming collagen</td><td>About 1 hour</td><td>Elasticity and barrier support</td><td>$10.50</td></tr>
+            <tr>
+            <td>10 Mask Mega Haul</td><td>One per use</td><td>Ten masks plus a sample, $117 value</td><td>$42.00</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2ca7RCo8MC2_aWeUd4VQ_a1ez67HCJ3a_aOu9Z5x7L2_bEin_bZSXMmkqzjo_bja942t4iCy9jeLgA212hR1mpDzB_bpY6EEjz3UODs2ElaFA_c_c&new=https%3A%2F%2Fus.drjart.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Drjart</a>.</p>
+        <h2>The sets are priced against the singles</h2>
+        <p>The <strong>Pop Star Glow K-Beauty Essentials Set</strong> is listed at <strong>$159.50</strong> and bundles a BB cream, a cream, a toner and a mask. The page runs two offers side by side: <strong>50% off the set</strong>, or <strong>25% off any item in the bundle</strong> bought individually. Those are not the same deal, and the tie-breaker is whether you want all four items. If you would only use the cream and the toner, the individual discount wins even though the percentage looks smaller. The smaller sets are simpler: <strong>10 Mask Mega Haul</strong> at <strong>$42.00</strong> against a stated <strong>$117</strong> value, the <strong>Hyper Hydrating Mask Trio</strong> at <strong>$20.00</strong> against a stated <strong>$37.50</strong> value, and <strong>Mega Moisture Moment</strong> at <strong>$36.40</strong> against a stated <strong>$78.50</strong> value.</p>
+        <h2>BB cream and Camo Drops are makeup, not skincare</h2>
+        <p>Two of the most reviewed products on the page are hybrid colour products, and they should be budgeted separately. The <strong>Premium Korean BB Cream</strong> is <strong>$49.00</strong>, rated <strong>4.7/5</strong> across <strong>872 reviews</strong>, with SPF 30 and a non-acnegenic claim. The <strong>Cicapair Camo Drops</strong> are also <strong>$49.00</strong> and are a green-tinted serum that neutralises redness with sheer-to-light coverage. If your goal is a calmer-looking face, these do more per dollar than another essence. If your goal is barrier repair, they do nothing, and buying them instead of the cream is the classic substitution mistake in this range.</p>
+        <h2>What to buy in what order</h2>
+        <ul>
+            <li>Start with one spine: Ceramidin if the barrier is the problem, Cicapair if redness is.</li>
+            <li>Add the milky toner before you add a second serum, because it is the step that makes the rest layer.</li>
+            <li>Buy one mask format, not three, and match it to the time you actually have.</li>
+            <li>Take the set only if you would use three of its four items at full price.</li>
+            <li>Leave the BB cream and Camo Drops out of the skincare budget; they are makeup with a treatment story.</li>
+        </ul>
+        <blockquote><p>A Korean routine is a stack of small steps, and the order does more work than any single bottle. Get the slot right and the product choice becomes easy.</p></blockquote>
+        <h2>A basket that does not waste money</h2>
+        <p>One cream or one treatment from the collection that matches your concern, one toner, one SPF step, and one mask format. That is a complete routine, and it costs less than the four-item set. Once it has run for a few weeks, add the next step with the money you saved rather than buying the whole sequence on day one. The <strong>free Korean face mask with qualifying orders</strong> is worth noting at checkout, but it should never be the reason for the order.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2ca7RCo8MC2_aWeUd4VQ_a1ez67HCJ3a_aOu9Z5x7L2_bEin_bZSXMmkqzjo_bja942t4iCy9jeLgA212hR1mpDzB_bpY6EEjz3UODs2ElaFA_c_c&new=https%3A%2F%2Fus.drjart.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Dr.Jart+</a></p>
+        </div>
+        <p>The range is coherent enough that almost any two products work together, which is exactly why it is easy to overbuy. Pick the collection, respect the order, choose the mask by the clock, and treat the sets as a discount question rather than a shortcut. Offers and bundle prices rotate, so confirm the final figure in the cart.</p>
+        <p style="font-size:13px;color:#888;">Drjart 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2ca7RCo8MC2_aWeUd4VQ_a1ez67HCJ3a_aOu9Z5x7L2_bEin_bZSXMmkqzjo_bja942t4iCy9jeLgA212hR1mpDzB_bpY6EEjz3UODs2ElaFA_c_c&new=https%3A%2F%2Fus.drjart.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Nordfield</h4>
+                <p>Considered, independent reviews for modern living. Written in Konstanz, read around the world.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Workspace</a>
+                <a href="../index.html#reads">Wardrobe</a>
+                <a href="../index.html#reads">Technology</a>
+                <a href="../index.html#reads">Living</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Nordfield. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>
